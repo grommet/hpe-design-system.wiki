@@ -1,7 +1,10 @@
 
 A high-level document that outlines the goals for the HPE Design System by identifying some initiatives and timing that can help it get there. This is a blueprint for action that aligns the Design System with short and longer term business objectives.
 
-## MVP (Minimum Viable Product) 
+## MVP (Minimum Viable Product) Nov - April 2020
+
+### Website 
+https://design-system.hpe.design/
 
 ### HPE Theme 1.0  
 https://github.com/grommet/grommet-theme-hpe
@@ -32,7 +35,7 @@ https://www.figma.com/files/815326206297160627/team/809540909651933422/HPE-Desig
 - Moving back (hierarchically)  
 
 
-## Prioritized Backlog  
+## Prioritized Backlog: April - Ongoing  
 For a more detailed view take a look at:  
 https://github.com/orgs/hpe-design/projects/1  
 https://github.com/hpe-design/design-system  
