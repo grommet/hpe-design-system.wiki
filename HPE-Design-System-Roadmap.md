@@ -1,65 +1,126 @@
 
 A high-level document that outlines the goals for the HPE Design System by identifying some initiatives and timing that can help it get there. This is a blueprint for action that aligns the Design System with short and longer term business objectives.
 
-## MVP (Minimum Viable Product) Nov - April 2020
+# MVP (Minimum Viable Product) Nov - April 2020
 
-### Website 
+## Website 
 https://design-system.hpe.design/
 
-### HPE Theme 1.0  
+## HPE Theme 1.0  
 https://github.com/grommet/grommet-theme-hpe
 
-### Community  
+## Community  
 Support email: hpedesignsystem@hpe.com  
 Slack: https://grommet.slack.com/archives/G04LMJWQT  
 Github: https://github.com/hpe-design/design-system/issues  
 
-### Figma Library
+## Design resources 
+**Figma library**  
 https://www.figma.com/files/815326206297160627/team/809540909651933422/HPE-Design-System
 
-### Templates 
+**Stickersheet**  
+
+## Components
+- Accordion
+- Anchor
+- Box
+- Button 
+- Checkbox  
+- Grid
+- Layer
+- MaskedInput
+- Menu
+- RadioButtonGroup
+- RangeInput
+- Select
+- Stack
+- Tabs
+- TextArea
+- TextInput  
+
+## Foundation
+- Branding
+- Color
+- Typography
+
+## Templates 
 **Header**  
+- Branding 
+- App context
+- Search
+- Actions
+- Navigation
+- Responsiveness 
+
 **Footer**  
-**Tile**  
+- Content 
+- Responsiveness 
+
 **Dashboard**  
-**List**  
-**Forms**    
-- Sign in  
-- Sign up  
-- Checkout  
-- Account creation  	
+- Tile 
+- Information density 
+- Interaction 
+
+**Forms** 
+- Input components
+- Validation/failure
+- Help/guidance     	
 
 **Navigation**  
-- Lateral navigation  
-- Forward navigation  
-- Moving back (hierarchically)  
-
+- Persistant menu
+- Hub and spoke 
+- Global nav
+- App nav
+- Responsiveness 
 
 ## Prioritized Backlog: April - Ongoing  
 For a more detailed view take a look at:  
 https://github.com/orgs/hpe-design/projects/1  
 https://github.com/hpe-design/design-system  
 
-**Table**  
-**Layout**  
-- Global   
-- App  
-- Page   
-- Section  
+**List**  
+- Search/sort/filter
+- Selection 
+- List navigation
+- Embedded actions
+- Summary 
+- Information density 
 
+**Table**  
+- End user configuration 
+- Search/sort/filter
+- Selection 
+- List navigation
+- Embedded actions
+- Summary 
+- Information density 
+
+**Page layouts**  
+- Table centric 
+- List centric
+- Grid centric
+- Document centric 
+ 
 **Data visualization**  
 - Chart
 - Meter  
+- Legend
+- Information density 
+- Interaction 
+ 
+**Tile**  
+- Information density 
+- Interaction 
 
-**Card**  
 **Modal/drop**  
-**Notifications**  
-- Field validation  
-- Form validation  
-- Confirmation / double confirmation  
+TBD
+
+**Asynchronous notifications**   
 - API/task validation  
 - API/task completion/failure  
 - Asynchronous events  
+
+**In-app marketing**  
 - Messages (mailbox)  
 - Advertising   
 
