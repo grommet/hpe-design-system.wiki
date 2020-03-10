@@ -15,4 +15,5 @@ The HPE Design System is a research-validated design language that is responsive
 ## Stakeholder Listening Sessions
 * February 2020 - Stakeholder Listening Session
   * 8 stakeholders interviews were conducted by Greg Furuiye and Mike Walrath
+  * Transcripts of each session are in progress and located [here](https://hpe.sharepoint.com/teams/hpe-design/Shared%20Documents/HPExs%20Research/Projects/HPE%20Design%20System/022020%20Stakeholder%20Interviews)
   * Results and outcomes are currently WIP
