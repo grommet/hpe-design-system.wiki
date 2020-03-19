@@ -1,7 +1,7 @@
 
 A high-level document that outlines the goals for the HPE Design System by identifying some initiatives and timing that can help it get there. This is a blueprint for action that aligns the Design System with short and longer term business objectives.
 
-# MVP (Minimum Viable Product) Nov - April 2020
+# MVP (Minimum Viable Product) Target: April 2020
 
 ## Website 
 https://design-system.hpe.design/
