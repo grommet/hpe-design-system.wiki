@@ -6,7 +6,7 @@ A high-level document that outlines the goals for the HPE Design System by ident
 ## Website 
 https://design-system.hpe.design/
 
-## HPE Theme 1.0  
+## HPE Theme 
 https://github.com/grommet/grommet-theme-hpe
 
 ## Community  
