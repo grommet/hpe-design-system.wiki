@@ -73,11 +73,17 @@ https://www.figma.com/files/815326206297160627/team/809540909651933422/HPE-Desig
 - App nav
 - Responsiveness 
 
-## Prioritized Backlog: April - Ongoing  
+## Prioritized Backlog: May - Ongoing  
 For a more detailed view take a look at:  
 https://github.com/orgs/hpe-design/projects/1  
 https://github.com/hpe-design/design-system  
 
+**Page layouts**  
+- Table centric 
+- List centric
+- Grid centric
+- Document centric 
+ 
 **List**  
 - Search/sort/filter
 - Selection 
@@ -95,12 +101,6 @@ https://github.com/hpe-design/design-system
 - Summary 
 - Information density 
 
-**Page layouts**  
-- Table centric 
-- List centric
-- Grid centric
-- Document centric 
- 
 **Data visualization**  
 - Chart
 - Meter  
