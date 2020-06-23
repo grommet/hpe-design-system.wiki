@@ -26,6 +26,27 @@ The HPE Design System is a research-validated design language that is responsive
 * [Study Shareout](https://www.figma.com/proto/hAvkYKJSjqamkbKOJq51bW/hpe-design-system-02192020-study-results?node-id=1%3A2&scaling=min-zoom)
 * Next unmoderated usability study planned for April 27-30, 2020
 
+**May 2020 - Unmoderated usability study**
+- 12 Total Participants
+  - 1 Developer
+  - 11 Designers
+  - 4 screened out with no Figma account
+  - 2 abandoned at the form task
+- Teams Contributing
+  - 3 - GreenLake Central
+  - 1 - Storage
+  - 5 - The Experience Studio
+  - 3 - PointNext
+- Familiarity Scale
+  - 6 Use it everyday
+  - 2 Most days
+  - 3 Sometimes
+  - 1 Heard of it before
+  - 0 What is it?
+- [Share out](https://publisher.grommet.io/?id=2020-Q2-HPE-Design-System-Study-greg-furuiye-hpe-com)  
+[Video recording](https://hpe.sharepoint.com/:v:/t/hpe-design/ETAhDOOguwNHk4pbcWB-YjoBYv1PPZ6JQVJQmSP4i7NZ9w?e=UvoD9I) 
+- Next usability will be a Moderated usability study conducted in July, 2020
+
 ***
 
 ## Stakeholder Listening Sessions
