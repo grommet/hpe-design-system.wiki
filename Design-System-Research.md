@@ -53,4 +53,4 @@ The HPE Design System is a research-validated design language that is responsive
 **February 2020 - Stakeholder Listening Session**  
 * 8 stakeholders interviews were conducted by Greg Furuiye and Mike Walrath
 * Transcripts of each session are in progress and located [here](https://hpe.sharepoint.com/teams/hpe-design/Shared%20Documents/HPExs%20Research/Projects/HPE%20Design%20System/022020%20Stakeholder%20Interviews)
-* Results and outcomes are currently WIP
+* Results and outcomes are in a Figma File here:[Insights](https://www.figma.com/file/hAvkYKJSjqamkbKOJq51bW/hpe-design-system-02192020-study-results?node-id=0%3A1https://www.figma.com/file/hAvkYKJSjqamkbKOJq51bW/hpe-design-system-02192020-study-results?node-id=0%3A1)
