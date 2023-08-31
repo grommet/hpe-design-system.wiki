@@ -33,12 +33,12 @@ Message to fill the inline notification
 
 ## When to notify users 
 * Notify users when
-** a section or new information has been updated
-** information has been changed 
-** a new component has been added 
-** a section has been deleted
+* * a section or new information has been updated
+* * information has been changed 
+* * a new component has been added 
+* * a section has been deleted
 * Do not notify users when
-** there’s a change to grammar or spelling mistakes
+* * there’s a change to grammar or spelling mistakes
 
 ![image](https://github.com/grommet/hpe-design-system/assets/137263626/0a1f3333-4d37-4013-b3c9-00d5d5838bc5)
 ![image](https://github.com/grommet/hpe-design-system/assets/137263626/82284448-d27d-4346-ae60-f1cfc29e1217)
