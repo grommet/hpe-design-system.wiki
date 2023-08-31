@@ -10,7 +10,7 @@
 ## Internal Formatting of Inline Notifications
 * When sending out an update, enter the notification you would like to notify the users at the bottom of the description for the PR in the Notifications section. Write the notifications in the following format: 
 
-#### Notifications
+#### #### Notifications
 
 [Update/New tag]Exact name of component/template
 
