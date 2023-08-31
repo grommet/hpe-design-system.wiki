@@ -16,7 +16,7 @@
 
 [name of the updated section within the guidance][Another update section]
 
-Message to fill the inline notification
+[Message to fill the inline notification]
 
 * there is an empty line between #### Notifications, the component name, name of updated sections and the message.
 * The component name is not case sensitive, however it must match the name on Design Systems website.
