@@ -29,7 +29,8 @@
 * Write message continuously from one line, do not hit ‘return” to start a new paragraph. 
 * For New components/templates, leave the sections and description as empty brackets.
 
-![image](https://github.com/grommet/hpe-design-system/assets/137263626/e92a6276-fc00-4f8d-9052-0fb878ffdfac)
+![image](https://github.com/grommet/hpe-design-system/assets/137263626/2a36672a-c825-409a-9819-fb9527042b14)
+
 ![image](https://github.com/grommet/hpe-design-system/assets/137263626/49bb0ebc-e6ac-4c39-a143-65701e60c092)
 
 ## When to notify users 
