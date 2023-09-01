@@ -25,6 +25,7 @@
 * You can report updates to multiple sections by listing out the section names with no spaces between the brackets.
 * * Similar to component name, keep the section name exactly same as the design systems site reports.
 * Only write one message per tag. This messages needs to include all updates for that component. Try to limit it to 180 characters.
+* Write the entire message in brackets. 
 * Write message continuously from one line, do not hit ‘return” to start a new paragraph. 
 * For New components/templates, leave the sections and description as empty brackets.
 
