@@ -19,7 +19,7 @@
 [Message to fill the inline notification]
 
 * there is an empty line between #### Notifications, the component name, name of updated sections and the message.
-* The component name is not case sensitive, however it must match the name on Design Systems website.
+* The component name must match the name on Design Systems website.
 * This notifications pattern can continue indefinitely to enter updates to multiple components.
 * Updates to different sections of the same component should be written as one message. 
 * You can report updates to multiple sections by listing out the section names with no spaces between the brackets.
