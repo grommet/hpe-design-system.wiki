@@ -24,7 +24,7 @@ This release flow largely follows the usual [release steps for grommet](https://
 1. Push the tag to Github `git push origin hpe-design-tokens@X.Y.Z`
 1. In Github, [draft a new release](https://github.com/grommet/hpe-design-system/releases).
 1. Title the release `hpe-design-tokens@X.Y.Z`.
-1. Paste the content from [CHANGELOG.md](https://github.com/grommet/hpe-design-system/blob/master/design-tokens/CHANGELOG.md?plain=1) into the release notes.
+1. Paste the content for this release from [CHANGELOG.md](https://github.com/grommet/hpe-design-system/blob/master/design-tokens/CHANGELOG.md?plain=1) into the release notes.
 1. Hit publish 👏 . (NOTE: This will only publish the release on Github. See next steps for publishing the NPM package).
 
 ## NPM release
