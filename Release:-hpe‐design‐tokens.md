@@ -11,7 +11,7 @@ This release flow largely follows the usual [release steps for grommet](https://
 1. `yarn changeset version` - This takes any [changesets](https://github.com/changesets/changesets) and:
    - Consolidates the changes into CHANGELOG.md
    - Bumps the hpe-design-tokens `package.json` version to the appropriate value based on the changesets.
-1. `git checkout update-version` - Switch to a branch (e.g. update-version).
+1. `git checkout -b update-version` - Switch to a branch (e.g. update-version).
 1. `git add . && git commit -m "Update version"` - Commit the changes.
 1. `git push --set-upstream origin update-version` - Push the changes.
 1. Create a PR and have one other developer review the CHANGELOG and version number change.
