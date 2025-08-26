@@ -15,6 +15,7 @@ This release flow largely follows the usual [release steps for grommet](https://
 1. `git add . && git commit -m "Update version"` - Commit the changes.
 1. `git push --set-upstream origin update-version` - Push the changes.
 1. Create a PR and have one other developer review the CHANGELOG and version number change.
+   - PR description: `yarn changeset version`
 1. Merge the PR and :warning: check that ["Update design-tokens-stable" Github action](https://github.com/grommet/hpe-design-system/actions/workflows/update-design-tokens-stable.yml) passes before continuing.
 
 ## Github release
