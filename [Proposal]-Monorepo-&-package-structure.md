@@ -38,6 +38,7 @@ hpe-design-system/
 |   |   |   |-- vite.config.ts
 |   |-- linter/           (static code analysis and quality)
 |   |-- ui-components/
+|   |   |-- react/        (React-based W
 |   |-- ...
 |-- shared/               (utilities to share across local projects)
 |   |-- hooks/
@@ -52,4 +53,13 @@ hpe-design-system/
 |-- ...
 ```
 
-> fsadfads
+## Packages
+
+```
+@hpe-design/design-tokens
+@hpe-design/icons-svg
+@hpe-design/icons-grommet
+@hpe-design/icons-webfont
+@hpe-design/ui-components-react
+@hpe-design/ui-components-wc
+```
