@@ -13,7 +13,7 @@ hpe-design-system/
 |   |-- docs/             (documentation, guidance, and examples)
 |   |-- mcp-client/       (MCP client agent)
 |   |-- mcp-server/       (MCP server with tools to interact with DS)
-|   |-- pocketbase/       (realtime database server, schema builder, validations, subscriptions, REST API, JavaScript SDK, admin app, auth-n, auth-z, )
+|   |-- pocketbase-app/   (realtime database server, schema builder, validations, subscriptions, REST API, JavaScript SDK, admin app, auth-n, auth-z, )
 |   |-- storybook/        (public storybook)
 |   |-- system-manager/   (asset manager, workflows, dashboards, adoption tracker)
 |   |-- tokens-manager/   (design tokens admin)
@@ -48,6 +48,12 @@ hpe-design-system/
 |   |-- ui-components/    (UI libraries targeting Web frameworks)
 |   |   |-- core/         (Web Component UI library)
 |   |   |-- react/        (React-based UI library)
+|   |-- ...
+|   sandbox/              (demo apps and prototypes)
+|   |-- grommet-app/
+|   |-- native-web/
+|   |-- tailwind-app/
+|   |-- proto-manage-saved-views/
 |   |-- ...
 |-- shared/               (utilities to share across local projects)
 |   |-- hooks/
