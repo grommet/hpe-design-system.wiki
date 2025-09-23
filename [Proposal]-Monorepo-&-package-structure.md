@@ -5,8 +5,9 @@ The following proposes a future state for the hpe-design-system monorepo.
 ```
 hpe-design-system/
 |-- apps/
-|   |-- copilot/          (interactive agent)
+|   |-- copilot/          (chat interface for AI assistant)
 |   |-- docs/             (documentation, guidance, and examples)
+|   |-- mcp-client/       (MCP client agent)
 |   |-- mcp-server/       (MCP server with tools to interact with DS)
 |   |-- pocketbase/       (realtime database server, schema builder, validations, subscriptions, REST API, JavaScript SDK, admin app, auth-n, auth-z, )
 |   |-- system-manager/   (asset manager, workflows, dashboards, adoption tracker)
@@ -37,8 +38,9 @@ hpe-design-system/
 |   |   |   |-- package.json
 |   |   |   |-- vite.config.ts
 |   |-- linter/           (static code analysis and quality)
-|   |-- ui-components/
-|   |   |-- react/        (React-based W
+|   |-- ui-components/    (UI libraries targeting Web frameworks)
+|   |   |-- core/         (Web Component UI library)
+|   |   |-- react/        (React-based UI library)
 |   |-- ...
 |-- shared/               (utilities to share across local projects)
 |   |-- hooks/
@@ -60,6 +62,6 @@ hpe-design-system/
 @hpe-design/icons-svg
 @hpe-design/icons-grommet
 @hpe-design/icons-webfont
+@hpe-design/ui-components-core
 @hpe-design/ui-components-react
-@hpe-design/ui-components-wc
 ```
