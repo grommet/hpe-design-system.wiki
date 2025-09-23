@@ -5,7 +5,7 @@ The following proposes a future state for the hpe-design-system monorepo.
 ```
 hpe-design-system/
 |-- apps/
-|   |-- copilot/          (chat interface)
+|   |-- copilot/          (interactive agent)
 |   |-- docs/             (documentation, guidance, and examples)
 |   |-- mcp-server/       (MCP server with tools to interact with DS)
 |   |-- pocketbase/       (realtime database server, schema builder, validations, subscriptions, REST API, JavaScript SDK, admin app, auth-n, auth-z, )
@@ -51,3 +51,5 @@ hpe-design-system/
 |-- pnpm-workspace.yaml   (or lerna.json)
 |-- ...
 ```
+
+> fsadfads
