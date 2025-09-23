@@ -9,8 +9,8 @@ hpe-design-system/
 |   |-- docs/            (documentation, guidance, and examples)
 |   |-- mcp-server/      (MCP server with tools to interact with DS)
 |   |-- pocketbase/      (realtime database server, schema builder, validations, subscriptions, REST API, JavaScript SDK, admin app, auth-n, auth-z, )
-|   |-- system-manager/  (admin management
-|   |-- tokens-manager/
+|   |-- system-manager/  (asset manager, workflows, dashboards, adoption tracker)
+|   |-- tokens-manager/  (design tokens admin)
 |-- packages/
 |   |-- codemods/
 |   |   |-- __tests__
@@ -18,16 +18,24 @@ hpe-design-system/
 |   |   |-- transforms/
 |   |   |-- package.json
 |   |   |-- ...
-|   |-- icons/
-|   |   |-- font/
-|   |   |-- grommet/
+|   |-- design-tokens/
+|   |   |-- src/
+|   |   |-- tokens/
+|   |   |-- package.json
+|   |   |-- ...
+|   |-- icons/       (HPE icons)
+|   |   |-- core/        (svg files)
+|   |   |-- font/        (web fonts .woff, .ttf, .eot, + CSS)
+|   |   |   |-- src/
+|   |   |   |-- package.json
+|   |   |   |-- ...
+|   |   |-- grommet/     ()
 |   |   |   |-- src/
 |   |   |   |   |-- icons/
 |   |   |   |   |   |-- ...
 |   |   |   |   |-- index.ts
 |   |   |   |-- package.json
 |   |   |   |-- vite.config.ts
-|   |   |-- svg/
 |   |-- ui-components/
 |   |-- ...
 |-- shared/
