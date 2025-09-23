@@ -1,5 +1,9 @@
 The following proposes a future state for the hpe-design-system monorepo.
 
+**Contents**
+- [Monorepo structure](#monorepo-structure)
+- [Packages](#packages)
+
 ## Monorepo structure
 
 ```
@@ -10,8 +14,11 @@ hpe-design-system/
 |   |-- mcp-client/       (MCP client agent)
 |   |-- mcp-server/       (MCP server with tools to interact with DS)
 |   |-- pocketbase/       (realtime database server, schema builder, validations, subscriptions, REST API, JavaScript SDK, admin app, auth-n, auth-z, )
+|   |-- storybook/        (public storybook)
 |   |-- system-manager/   (asset manager, workflows, dashboards, adoption tracker)
 |   |-- tokens-manager/   (design tokens admin)
+|-- core/
+|   |-- aries-core/       (Internal UI library. Code examples which can be consumed across repo's projects, especially from /apps dir)
 |-- packages/
 |   |-- codemods/         (code transforms to assist migrations)
 |   |   |-- __tests__
@@ -65,3 +72,9 @@ hpe-design-system/
 @hpe-design/ui-components-core
 @hpe-design/ui-components-react
 ```
+
+
+
+
+
+.
