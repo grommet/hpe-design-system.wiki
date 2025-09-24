@@ -45,7 +45,10 @@ hpe-design-system/
 |   |   |   |-- package.json
 |   |   |   |-- vite.config.ts
 |   |-- linter/           (static code analysis and quality)
-|   |-- ui-components/    (UI libraries targeting Web frameworks)
+|   |-- themes/           (hpe themes for targeted UI libraries)
+|   |   |-- core/
+|   |   |-- react/
+|   |-- ui-components/    (UI libraries for targeted Web frameworks)
 |   |   |-- core/         (Web Component UI library)
 |   |   |-- react/        (React-based UI library)
 |   |-- ...
@@ -71,10 +74,14 @@ hpe-design-system/
 ## Packages
 
 ```
+@hpe-design/codemods
 @hpe-design/design-tokens
+@hpe-design/eslint-plugin-hpe
 @hpe-design/icons-svg
 @hpe-design/icons-grommet
 @hpe-design/icons-webfont
+@hpe-design/theme-core
+@hpe-design/theme-react
 @hpe-design/ui-components-core
 @hpe-design/ui-components-react
 ```
