@@ -2,15 +2,19 @@ Tokens v2 (Landmark) provides designers and developers greater alignment with HP
 
 ## Contents
 
-* [Key benefits]()
+* [Key benefits](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#key-benefits)
 
-* []
+* [New primitive colors](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#new-primitive-colors)
 
-* []
+* [Brand-Aligned Color Strategy]
 
-* []
+* [Data visualisations colors]
 
-* []
+* [Status color update]
+
+* [New Semantic color]
+
+* [New primary button treatment]
 
 ## Key benefits 
 
