@@ -1,8 +1,8 @@
-
+Tokens v2 (Landmark) provides designers and developers greater alignment with HPE’s refreshed visual identity by introducing an updated set of design tokens that reflect the new base color palette and design language.
 
 ## Contents
 
-* [Key benefits]
+* [Key benefits]()
 
 * []
 
