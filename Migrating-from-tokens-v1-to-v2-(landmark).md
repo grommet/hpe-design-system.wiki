@@ -51,3 +51,70 @@ Text, icons and borders are using the new cooler greys.
 We’ve introduced an improved data visualization palette, developed in collaboration with our brand and product design teams. This updated set features more vibrant, brand-aligned colors that enhance clarity and usability across charts and visual components.
 
 The new palette is designed to reduce visual conflict with status colors, making it easier to distinguish between data and system feedback. Overall, it brings a more cohesive and accessible visual experience to our products.
+
+<img width="808" height="80" alt="Frame 2131328911" src="https://github.com/user-attachments/assets/b6d02d09-4334-417d-94cb-fe317f062293" />
+
+<img width="387" height="172" alt="Frame 1087793" src="https://github.com/user-attachments/assets/d1c14deb-5a06-4d49-a8b4-468429181ea6" />
+
+## Status color update
+
+Status colors remain an essential part of the design token system, used to help communicate key states such as success, warning, error, and information. The most notable change is the info status color, which now uses the new brand blue, ensuring consistency with the refreshed visual identity.
+
+### Status backgrounds
+
+<img width="502" height="101" alt="Frame 2131328685" src="https://github.com/user-attachments/assets/25db24da-f137-4a60-969e-eda6e028592e" />
+
+<img width="502" height="261" alt="Frame 2131328910" src="https://github.com/user-attachments/assets/ff51ea95-fbf8-4e1f-835e-6387152e4a94" />
+
+## New Semantic color
+A new color `color.background.neutral.xstrong.hover` has been added. This is for use in our new Primary buttons’ hover state.
+
+<img width="304" height="85" alt="Frame 2131328942" src="https://github.com/user-attachments/assets/e2c8f468-9097-4eab-8a06-660b2a362d5c" />
+
+## New primary button treatment
+The primary button now features dark tones from the updated neutral palette.
+
+<img width="512" height="505" alt="Button - primary" src="https://github.com/user-attachments/assets/c3e3b6eb-dfd2-49f0-9f5b-7a7702a9876b" />
+
+## Typography Update: Introducing Graphik
+
+One of the most significant changes in the Landmark update is the introduction of a new typeface: Graphik, which replaces HPE Metric as the primary font across the design system.
+
+All design tokens and styles, headings and paragraph text, have been updated to include the new font, and are immediately available for use. The component library is also using these styles. This change ensures visual consistency and alignment with the refreshed brand identity.
+
+<img width="316" height="239" alt="Headings" src="https://github.com/user-attachments/assets/38adb5ea-e433-42bd-82de-138e0849fc64" />
+
+<img width="880" height="130" alt="Frame 2131328943" src="https://github.com/user-attachments/assets/524d7821-93f0-48de-93b0-0e6a2b447a4f" />
+
+## HPE icons
+The updated theme now features the newly introduced set of rounded HPE icons, enhancing visual consistency and modern appeal. To achieve landmark styling, in addition to upgrading to tokens v2, users of grommet-icons should migrate to @hpe-design/icons-grommet.
+
+<img width="224" height="33" alt="HPE Icons" src="https://github.com/user-attachments/assets/28da983b-e2be-454e-9dc9-b93ede87fff3" />
+
+## Decorative colors
+While likely less utilized by product designers, the new Landmark theme introduces a more streamlined palette for decorative colors. Since decorative colors are true-to-brand, several previously available options have been deprecated to maintain brand integrity. As a result, the following semantic colors have been removed.
+
+- `color.deco.red`
+- `color.deco.yellow`
+- `color.deco.orange`
+- `color.deco.teal`
+
+## Substituting decorative colors
+If you used red as a critical status color you can use these tokens instead:
+
+`color.border.critical`
+`color.icon.critical`
+`color.text.critical`
+`color.background.critical`
+`color.foreground.critical`
+
+If you used decorative yellow or orange as a warning color you can use these color tokens instead:
+
+`color.border.warning`
+`color.icon.warning`
+`color.background.warning`
+`color.foreground.warning`
+
+For all other colors, please make sure to substitute the removed colors with another appropriate color from the decorative set that suits the use case.
+
+<img width="496" height="81" alt="Colors" src="https://github.com/user-attachments/assets/c004caa8-a6c1-4a38-9716-b9a3f459f46a" />
