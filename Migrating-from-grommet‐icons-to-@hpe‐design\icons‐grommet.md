@@ -35,29 +35,37 @@ Icon naming convention follows `[entity | concept] - [action | context] - [style
 
 ### Summary
 
-### Package migration
+### Replace library package
 
-Remove `grommet-icons` as a dependency.
+Remove `grommet-icons` as a dependency. Install `@hpe-design/icons-grommet`.
 ```bash
 # NPM
 npm uninstall grommet-icons
-
-# Yarn
-yarn remove grommet-icons
-
-# Pnpm
-pnpm uninstall grommet icons
-
-```
-
-Install `@hpe-design/icons-grommet`.
-```
-# NPM
 npm install @hpe-design/icons-grommet
 
 # Yarn
+yarn remove grommet-icons
 yarn add @hpe-design/icons-grommet
 
 # Pnpm
+pnpm uninstall grommet icons
 pnpm install @hpe-design/icons-grommet
+
+```
+
+
+### Update library imports
+
+Replace `grommet-icons` with `@hpe-design/icons-grommet` for all imports.
+```diff
+- import { Alert } from 'grommet-icons';
++ import { Alert } from '@hpe-design/icons-grommet';
+```
+
+### Replace remapped or deprecated icon names
+
+Use the mapping reference tables for suitable replacements.
+```diff
+- import { StatusCriticalSmall } from 'grommet-icons';
++ import { StatusCritical } from `@hpe-design/icons-gromme`;
 ```
