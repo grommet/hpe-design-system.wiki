@@ -2,12 +2,29 @@ HPE Icons are HPE specific icons complimenting HPE's new logo, typeface, and col
 
 `@hpe-design/icons-grommet` provides HPE Icons for React applications built with Grommet and target HPE specific use cases.
 
+## Overview
+
+**From:** `grommet-icons`<br />
+**To:** `@hpe-design/icons-grommet`
+
+This migration introduces an updated icon library with improved naming consistency, clearer semantics, and refined visual alignment.
+Some icons remain unchanged, others are deprecated, and several have been remapped to new names for consistency.
+
 ## Contents
 
 * [Key benefits](#key-benefits)
 * [Notable differences](#notable-differences)
 * [Naming convention](#naming-convention)
 * [Migration](#migration)
+  * [Change types](#change-types)
+  * [Update libraries](#update-libraries)
+  * [Update library imports](#update-library-imports)
+  * [Update remapped icon names](#update-remapped-icon-names)
+* [Mapping reference](#mapping-reference)
+  * [New](#new)
+  * [Remapped](#remapped)
+  * [Deprecated](#deprecated)
+  * [Unchanged](#unchanged)
 
 ## Key benefits
 
@@ -33,9 +50,9 @@ Icon naming convention follows `[entity | concept] - [action | context] - [style
 
 ## Migration
 
-### Summary
+### Change types
 
-### Replace library package
+### Update libraries
 
 Remove `grommet-icons` as a dependency. Install `@hpe-design/icons-grommet`.
 ```bash
@@ -62,10 +79,20 @@ Replace `grommet-icons` with `@hpe-design/icons-grommet` for all imports.
 + import { Alert } from '@hpe-design/icons-grommet';
 ```
 
-### Replace remapped or deprecated icon names
+### Update remapped icon names
 
 Use the mapping reference tables for suitable replacements.
 ```diff
 - import { StatusCriticalSmall } from 'grommet-icons';
 + import { StatusCritical } from `@hpe-design/icons-gromme`;
 ```
+
+## Mapping reference
+
+### New
+
+### Remapped
+
+### Deprecated
+
+### Unchanged
