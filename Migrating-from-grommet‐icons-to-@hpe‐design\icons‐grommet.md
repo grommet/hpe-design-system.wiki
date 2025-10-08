@@ -111,6 +111,13 @@ Legacy name | New name
 -- | BatteryEmpty
 -- | BatteryFull
 -- | BatteryLow
+-- | Bulb
+-- | CaretLeft 
+-- | ChartBar 
+-- | ChartLine 
+-- | ChartPie 
+-- | ChatConversation 
+-- | CaretRight 
 
 
 ### Remapped
@@ -150,47 +157,19 @@ Attraction | Attraction | ✅ Unchanged |  
 Baby | Baby | ✅ Unchanged |  
 BackTen | BackTen | ✅ Unchanged |  
 Bar | Bar | ✅ Unchanged |  
-
-
-Legacy Name | New Name | Status | Remap Name
--- | -- | -- | --
-AddCircle |   | 🔁 Remapped | Add
-AdobeCreativeCloud |   | ⚠️ Deprecated - Logo |  
-AidOption |   | 🔁 Remapped | Aid
-  | AIGen | 🌟 New |  
-  | AIGenFill | 🌟 New |  
-  | AISystems | 🌟 New |  
-Amazon |   | ⚠️ Deprecated - Logo |  
-Amex |   | ⚠️ Deprecated - Logo |  
-Android |   | ⚠️ Deprecated - Logo |  
-  | App | 🌟 New |  
-Apple |   | ⚠️ Deprecated - Logo |  
-AppleAppStore |   | ⚠️ Deprecated - Logo |  
-AppleMusic |   | ⚠️ Deprecated - Logo |  
-ApplePodcasts |   | ⚠️ Deprecated - Logo |  
-AppsRounded |   | 🔁 Remapped | Apps
-Archlinux |   | ⚠️ Deprecated - Logo |  
-Aruba |   | ⚠️ Deprecated - Logo |  
-BarChart |   | 🔁 Remapped | ChartBar
-Basket |   | 🔁 Remapped | Cart
 Beacon | Beacon | ✅ Unchanged |  
 Bike | Bike | ✅ Unchanged |  
-Bitcoin |   | ⚠️ Deprecated - Logo |  
 BladesHorizontal | BladesHorizontal | ✅ Unchanged |  
 BladesVertical | BladesVertical | ✅ Unchanged |  
-BlockQuote |   | ⚠️ Deprecated - Glyph |  
 Blog | Blog | ✅ Unchanged |  
 Bluetooth | Bluetooth | ✅ Unchanged |  
-Bold |   | ⚠️ Deprecated - Glyph |  
 Book | Book | ✅ Unchanged |  
 Bookmark | Bookmark | ✅ Unchanged |  
-BottomCorner |   | ⚠️ Deprecated - Glyph |  
 Braille | Braille | ✅ Unchanged |  
 Briefcase | Briefcase | ✅ Unchanged |  
 Brush | Brush | ✅ Unchanged |  
 Bucket | Bucket | ✅ Unchanged |  
 Bug | Bug | ✅ Unchanged |  
-  | Bulb | 🌟 New |  
 Bundle | Bundle | ✅ Unchanged |  
 Bus | Bus | ✅ Unchanged |  
 BusinessService | BusinessService | ✅ Unchanged |  
@@ -198,65 +177,32 @@ Cafeteria | Cafeteria | ✅ Unchanged |  
 Calculator | Calculator | ✅ Unchanged |  
 Calendar | Calendar | ✅ Unchanged |  
 Camera | Camera | ✅ Unchanged |  
-Capacity |   | ⚠️ Deprecated - Glyph |  
 Car | Car | ✅ Unchanged |  
 CaretDown | CaretDown | ✅ Unchanged |  
-CaretDownFill |   | 🔁 Remapped | CaretDown
-  | CaretLeft | 🌟 New |  
-CaretLeftFill |   | 🔁 Remapped | CaretLeft
-CaretNext |   | 🔁 Remapped | CaretRight
-CaretPrevious |   | 🔁 Remapped | CaretLeft
-  | CaretRight | 🌟 New |  
-CaretRightFill |   | 🔁 Remapped | CaretRight
 CaretUp | CaretUp | ✅ Unchanged |  
-CaretUpFill |   | 🔁 Remapped | CaretUp
 Cart | Cart | ✅ Unchanged |  
 Catalog | Catalog | ✅ Unchanged |  
-CatalogOption |   | 🔁 Remapped | Catalog
-Centos |   | ⚠️ Deprecated - Logo |  
 Certificate | Certificate | ✅ Unchanged |  
 Channel | Channel | ✅ Unchanged |  
 ChapterAdd | ChapterAdd | ✅ Unchanged |  
 ChapterNext | ChapterNext | ✅ Unchanged |  
 ChapterPrevious | ChapterPrevious | ✅ Unchanged |  
-  | ChartBar | 🌟 New |  
-  | ChartLine | 🌟 New |  
-  | ChartPie | 🌟 New |  
 Chat | Chat | ✅ Unchanged |  
-  | ChatConversation | 🌟 New |  
-ChatOption |   | 🔁 Remapped | ChatConversation
-Checkbox |   | ⚠️ Deprecated - Glyph |  
-CheckboxSelected |   | ⚠️ Deprecated - Glyph |  
 Checkmark | Checkmark | ✅ Unchanged |  
-Chrome |   | ⚠️ Deprecated - Logo |  
-CircleAlert |   | 🔁 Remapped | Alert
-  | CircleEmpty | 🌟 New |  
-  | CircleFill | 🌟 New |  
-CircleInformation |   | 🔁 Remapped | Info
-CirclePlay |   | 🔁 Remapped | Play
-CircleQuestion |   | 🔁 Remapped | Help
 Clear | Clear | ✅ Unchanged |  
-ClearOption |   | 🔁 Remapped | Erase
-Cli |   | 🔁 Remapped | Console
 Clipboard | Clipboard | ✅ Unchanged |  
 Clock | Clock | ✅ Unchanged |  
 Clone | Clone | ✅ Unchanged |  
 Close | Close | ✅ Unchanged |  
 ClosedCaption | ClosedCaption | ✅ Unchanged |  
 Cloud | Cloud | ✅ Unchanged |  
-  | CloudAdd | 🌟 New |  
 CloudComputer | CloudComputer | ✅ Unchanged |  
 CloudDownload | CloudDownload | ✅ Unchanged |  
-Cloudlinux |   | ⚠️ Deprecated - Logo |  
-  | CloudLocked | 🌟 New |  
-  | CloudOffline | 🌟 New |  
 CloudSoftware | CloudSoftware | ✅ Unchanged |  
 CloudUpload | CloudUpload | ✅ Unchanged |  
 Cluster | Cluster | ✅ Unchanged |  
 CoatCheck | CoatCheck | ✅ Unchanged |  
 Code | Code | ✅ Unchanged |  
-Codepen |   | ⚠️ Deprecated - Logo |  
-CodeSandbox |   | ⚠️ Deprecated - Logo |  
 Coffee | Coffee | ✅ Unchanged |  
 Columns | Columns | ✅ Unchanged |  
 Command | Command | ✅ Unchanged |  
@@ -268,14 +214,10 @@ Connect | Connect | ✅ Unchanged |  
 Connectivity | Connectivity | ✅ Unchanged |  
 Console | Console | ✅ Unchanged |  
 Contact | Contact | ✅ Unchanged |  
-ContactInfo |   | 🔁 Remapped | Contact
-ContextualHelp |   | 🔁 Remapped | Help
 Contract | Contract | ✅ Unchanged |  
 Copy | Copy | ✅ Unchanged |  
 Cpu | Cpu | ✅ Unchanged |  
-CreativeCommons |   | ⚠️ Deprecated - Logo |  
 CreditCard | CreditCard | ✅ Unchanged |  
-Css3 |   | ⚠️ Deprecated - Glyph |  
 Cube | Cube | ✅ Unchanged |  
 Cubes | Cubes | ✅ Unchanged |  
 Currency | Currency | ✅ Unchanged |  
@@ -284,7 +226,6 @@ Cut | Cut | ✅ Unchanged |  
 Cycle | Cycle | ✅ Unchanged |  
 Dashboard | Dashboard | ✅ Unchanged |  
 Database | Database | ✅ Unchanged |  
-Debian |   | ⚠️ Deprecated - Logo |  
 Deliver | Deliver | ✅ Unchanged |  
 Deploy | Deploy | ✅ Unchanged |  
 Descend | Descend | ✅ Unchanged |  
@@ -292,14 +233,11 @@ Descending | Descending | ✅ Unchanged |  
 Desktop | Desktop | ✅ Unchanged |  
 Detach | Detach | ✅ Unchanged |  
 Device | Device | ✅ Unchanged |  
-  | Dial | 🌟 New |  
 Diamond | Diamond | ✅ Unchanged |  
 Directions | Directions | ✅ Unchanged |  
-DisabledOutline |   | 🔁 Remapped | StatusDisabled
 Disc | Disc | ✅ Unchanged |  
 Dislike | Dislike | ✅ Unchanged |  
 DislikeFill | DislikeFill | ✅ Unchanged |  
-Docker |   | ⚠️ Deprecated - Logo |  
 Document | Document | ✅ Unchanged |  
 DocumentCloud | DocumentCloud | ✅ Unchanged |  
 DocumentConfig | DocumentConfig | ✅ Unchanged |  
@@ -328,48 +266,106 @@ DocumentUpload | DocumentUpload | ✅ Unchanged |  
 DocumentUser | DocumentUser | ✅ Unchanged |  
 DocumentVerified | DocumentVerified | ✅ Unchanged |  
 DocumentVideo | DocumentVideo | ✅ Unchanged |  
-  | DocumentWarning | 🌟 New |  
 DocumentWindows | DocumentWindows | ✅ Unchanged |  
 DocumentWord | DocumentWord | ✅ Unchanged |  
 DocumentZip | DocumentZip | ✅ Unchanged |  
 Domain | Domain | ✅ Unchanged |  
-Dos |   | ⚠️ Deprecated - Logo |  
 Down | Down | ✅ Unchanged |  
 Download | Download | ✅ Unchanged |  
-DownloadOption |   | 🔁 Remapped | Download
 Drag | Drag | ✅ Unchanged |  
-Drawer |   | 🔁 Remapped | Inbox
-Dribbble |   | ⚠️ Deprecated - Logo |  
 DriveCage | DriveCage | ✅ Unchanged |  
-Dropbox |   | ⚠️ Deprecated - Logo |  
 Duplicate | Duplicate | ✅ Unchanged |  
-Dxc |   | ⚠️ Deprecated - Logo |  
-Ebay |   | ⚠️ Deprecated - Logo |  
-Edge |   | ⚠️ Deprecated - Logo |  
 Edit | Edit | ✅ Unchanged |  
 Eject | Eject | ✅ Unchanged |  
 Elevator | Elevator | ✅ Unchanged |  
 Emergency | Emergency | ✅ Unchanged |  
-  | EmergencyFill | 🌟 New |  
-Emoji |   | ⚠️ Deprecated - Glyph |  
-EmptyCircle |   | 🔁 Remapped | CircleEmpty
 Erase | Erase | ✅ Unchanged |  
 Escalator | Escalator | ✅ Unchanged |  
 Expand | Expand | ✅ Unchanged |  
+Fan | Fan | ✅ Unchanged |  
+FastForward | FastForward | ✅ Unchanged |  
+Favorite | Favorite | ✅ Unchanged |  
+Filter | Filter | ✅ Unchanged |  
+FingerPrint | FingerPrint | ✅ Unchanged |  
+Firewall | Firewall | ✅ Unchanged |  
+
+
+Legacy Name | New Name | Status | Remap Name
+-- | -- | -- | --
+AddCircle |   | 🔁 Remapped | Add
+AdobeCreativeCloud |   | ⚠️ Deprecated - Logo |  
+AidOption |   | 🔁 Remapped | Aid
+Amazon |   | ⚠️ Deprecated - Logo |  
+Amex |   | ⚠️ Deprecated - Logo |  
+Android |   | ⚠️ Deprecated - Logo |  
+Apple |   | ⚠️ Deprecated - Logo |  
+AppleAppStore |   | ⚠️ Deprecated - Logo |  
+AppleMusic |   | ⚠️ Deprecated - Logo |  
+ApplePodcasts |   | ⚠️ Deprecated - Logo |  
+AppsRounded |   | 🔁 Remapped | Apps
+Archlinux |   | ⚠️ Deprecated - Logo |  
+Aruba |   | ⚠️ Deprecated - Logo |  
+BarChart |   | 🔁 Remapped | ChartBar
+Basket |   | 🔁 Remapped | Cart
+Bitcoin |   | ⚠️ Deprecated - Logo |  
+BlockQuote |   | ⚠️ Deprecated - Glyph |  
+Bold |   | ⚠️ Deprecated - Glyph |  
+BottomCorner |   | ⚠️ Deprecated - Glyph |  
+Capacity |   | ⚠️ Deprecated - Glyph |  
+CaretDownFill |   | 🔁 Remapped | CaretDown
+CaretLeftFill |   | 🔁 Remapped | CaretLeft
+CaretNext |   | 🔁 Remapped | CaretRight
+CaretPrevious |   | 🔁 Remapped | CaretLeft
+CaretRightFill |   | 🔁 Remapped | CaretRight
+CaretUpFill |   | 🔁 Remapped | CaretUp
+CatalogOption |   | 🔁 Remapped | Catalog
+Centos |   | ⚠️ Deprecated - Logo |  
+ChatOption |   | 🔁 Remapped | ChatConversation
+Checkbox |   | ⚠️ Deprecated - Glyph |  
+CheckboxSelected |   | ⚠️ Deprecated - Glyph |  
+Chrome |   | ⚠️ Deprecated - Logo |  
+CircleAlert |   | 🔁 Remapped | Alert
+  | CircleEmpty | 🌟 New |  
+  | CircleFill | 🌟 New |  
+CircleInformation |   | 🔁 Remapped | Info
+CirclePlay |   | 🔁 Remapped | Play
+CircleQuestion |   | 🔁 Remapped | Help
+ClearOption |   | 🔁 Remapped | Erase
+Cli |   | 🔁 Remapped | Console
+  | CloudAdd | 🌟 New |  
+Cloudlinux |   | ⚠️ Deprecated - Logo |  
+  | CloudLocked | 🌟 New |  
+  | CloudOffline | 🌟 New |  
+Codepen |   | ⚠️ Deprecated - Logo |  
+CodeSandbox |   | ⚠️ Deprecated - Logo |  
+ContactInfo |   | 🔁 Remapped | Contact
+ContextualHelp |   | 🔁 Remapped | Help
+CreativeCommons |   | ⚠️ Deprecated - Logo |  
+Css3 |   | ⚠️ Deprecated - Glyph |  
+Debian |   | ⚠️ Deprecated - Logo |  
+  | Dial | 🌟 New |  
+DisabledOutline |   | 🔁 Remapped | StatusDisabled
+Docker |   | ⚠️ Deprecated - Logo |  
+  | DocumentWarning | 🌟 New |  
+Dos |   | ⚠️ Deprecated - Logo |  
+DownloadOption |   | 🔁 Remapped | Download
+Drawer |   | 🔁 Remapped | Inbox
+Dribbble |   | ⚠️ Deprecated - Logo |  
+Dropbox |   | ⚠️ Deprecated - Logo |  
+Dxc |   | ⚠️ Deprecated - Logo |  
+Ebay |   | ⚠️ Deprecated - Logo |  
+Edge |   | ⚠️ Deprecated - Logo |  
+  | EmergencyFill | 🌟 New |  
+Emoji |   | ⚠️ Deprecated - Glyph |  
+EmptyCircle |   | 🔁 Remapped | CircleEmpty
 Ezmeral |   | ⚠️ Deprecated - Logo |  
 Facebook |   | ⚠️ Deprecated - Logo |  
 FacebookOption |   | ⚠️ Deprecated - Logo |  
-Fan | Fan | ✅ Unchanged |  
 FanOption |   | 🔁 Remapped | Fan
-FastForward | FastForward | ✅ Unchanged |  
-Favorite | Favorite | ✅ Unchanged |  
 Fedora |   | ⚠️ Deprecated - Logo |  
 Figma |   | ⚠️ Deprecated - Logo |  
-Filter | Filter | ✅ Unchanged |  
-FingerPrint | FingerPrint | ✅ Unchanged |  
 Fireball |   | ⚠️ Deprecated - Glyph |  
 Firefox |   | ⚠️ Deprecated - Logo |  
-Firewall | Firewall | ✅ Unchanged |  
   | FiveG | 🌟 New |  
 Flag | Flag | ✅ Unchanged |  
 FlagFill |   | 🔁 Remapped | Flag
