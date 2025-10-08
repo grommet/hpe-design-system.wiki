@@ -127,6 +127,10 @@ Legacy name | New name
 -- | DocumentWarning
 -- | EmergencyFill
 -- | FiveG
+-- | Focus   
+-- | FolderAdd 
+-- | FolderSearch 
+-- | Gpu 
 
 
 
@@ -137,6 +141,67 @@ Legacy Name | New Name | Status | Remap Name
 Action |   | 🔁 Remapped | Connect
 
 ### Deprecated
+
+⚠️ Deprecated - Logo
+Legacy Name | New Name | Status | Remap Name
+-- | -- | -- | --
+AdobeCreativeCloud |   | ⚠️ Deprecated - Logo |  
+Amazon |   | ⚠️ Deprecated - Logo |  
+Amex |   | ⚠️ Deprecated - Logo |  
+Android |   | ⚠️ Deprecated - Logo |  
+Apple |   | ⚠️ Deprecated - Logo |  
+AppleAppStore |   | ⚠️ Deprecated - Logo |  
+AppleMusic |   | ⚠️ Deprecated - Logo |  
+ApplePodcasts |   | ⚠️ Deprecated - Logo |  
+Archlinux |   | ⚠️ Deprecated - Logo |  
+Aruba |   | ⚠️ Deprecated - Logo |  
+Bitcoin |   | ⚠️ Deprecated - Logo |  
+BlockQuote |   | ⚠️ Deprecated - Glyph |  
+Bold |   | ⚠️ Deprecated - Glyph |  
+BottomCorner |   | ⚠️ Deprecated - Glyph |  
+Capacity |   | ⚠️ Deprecated - Glyph |  
+Centos |   | ⚠️ Deprecated - Logo |  
+Checkbox |   | ⚠️ Deprecated - Glyph |  
+CheckboxSelected |   | ⚠️ Deprecated - Glyph |  
+Chrome |   | ⚠️ Deprecated - Logo |  
+Cloudlinux |   | ⚠️ Deprecated - Logo |  
+Codepen |   | ⚠️ Deprecated - Logo |  
+CodeSandbox |   | ⚠️ Deprecated - Logo |  
+CreativeCommons |   | ⚠️ Deprecated - Logo |  
+Css3 |   | ⚠️ Deprecated - Glyph |  
+Debian |   | ⚠️ Deprecated - Logo |  
+Docker |   | ⚠️ Deprecated - Logo |  
+Dos |   | ⚠️ Deprecated - Logo |  
+Dribbble |   | ⚠️ Deprecated - Logo |  
+Dropbox |   | ⚠️ Deprecated - Logo |  
+Dxc |   | ⚠️ Deprecated - Logo |  
+Ebay |   | ⚠️ Deprecated - Logo |  
+Edge |   | ⚠️ Deprecated - Logo |  
+Emoji |   | ⚠️ Deprecated - Glyph |  
+Ezmeral |   | ⚠️ Deprecated - Logo |  
+Facebook |   | ⚠️ Deprecated - Logo |  
+FacebookOption |   | ⚠️ Deprecated - Logo |  
+Fedora |   | ⚠️ Deprecated - Logo |  
+Figma |   | ⚠️ Deprecated - Logo |  
+Fireball |   | ⚠️ Deprecated - Glyph |  
+Firefox |   | ⚠️ Deprecated - Logo |  
+Freebsd |   | ⚠️ Deprecated - Logo |  
+Gatsbyjs |   | ⚠️ Deprecated - Logo |  
+Github |   | ⚠️ Deprecated - Logo |  
+Golang |   | ⚠️ Deprecated - Logo |  
+Google |   | ⚠️ Deprecated - Logo |  
+GooglePay |   | ⚠️ Deprecated - Logo |  
+GooglePlay |   | ⚠️ Deprecated - Logo |  
+GooglePlus |   | ⚠️ Deprecated - Logo |  
+GoogleWallet |   | ⚠️ Deprecated - Logo |  
+GraphQl |   | ⚠️ Deprecated - Logo |  
+Gremlin |   | ⚠️ Deprecated - Glyph |  
+Grommet |   | ⚠️ Deprecated - Logo |  
+Hadoop |   | ⚠️ Deprecated - Logo |  
+
+
+
+
 
 ### ✅ Unchanged
 
@@ -346,25 +411,10 @@ Language | Language | ✅ Unchanged |  
 Legacy Name | New Name | Status | Remap Name
 -- | -- | -- | --
 AddCircle |   | 🔁 Remapped | Add
-AdobeCreativeCloud |   | ⚠️ Deprecated - Logo |  
 AidOption |   | 🔁 Remapped | Aid
-Amazon |   | ⚠️ Deprecated - Logo |  
-Amex |   | ⚠️ Deprecated - Logo |  
-Android |   | ⚠️ Deprecated - Logo |  
-Apple |   | ⚠️ Deprecated - Logo |  
-AppleAppStore |   | ⚠️ Deprecated - Logo |  
-AppleMusic |   | ⚠️ Deprecated - Logo |  
-ApplePodcasts |   | ⚠️ Deprecated - Logo |  
 AppsRounded |   | 🔁 Remapped | Apps
-Archlinux |   | ⚠️ Deprecated - Logo |  
-Aruba |   | ⚠️ Deprecated - Logo |  
 BarChart |   | 🔁 Remapped | ChartBar
 Basket |   | 🔁 Remapped | Cart
-Bitcoin |   | ⚠️ Deprecated - Logo |  
-BlockQuote |   | ⚠️ Deprecated - Glyph |  
-Bold |   | ⚠️ Deprecated - Glyph |  
-BottomCorner |   | ⚠️ Deprecated - Glyph |  
-Capacity |   | ⚠️ Deprecated - Glyph |  
 CaretDownFill |   | 🔁 Remapped | CaretDown
 CaretLeftFill |   | 🔁 Remapped | CaretLeft
 CaretNext |   | 🔁 Remapped | CaretRight
@@ -372,49 +422,21 @@ CaretPrevious |   | 🔁 Remapped | CaretLeft
 CaretRightFill |   | 🔁 Remapped | CaretRight
 CaretUpFill |   | 🔁 Remapped | CaretUp
 CatalogOption |   | 🔁 Remapped | Catalog
-Centos |   | ⚠️ Deprecated - Logo |  
 ChatOption |   | 🔁 Remapped | ChatConversation
-Checkbox |   | ⚠️ Deprecated - Glyph |  
-CheckboxSelected |   | ⚠️ Deprecated - Glyph |  
-Chrome |   | ⚠️ Deprecated - Logo |  
 CircleAlert |   | 🔁 Remapped | Alert
 CircleInformation |   | 🔁 Remapped | Info
 CirclePlay |   | 🔁 Remapped | Play
 CircleQuestion |   | 🔁 Remapped | Help
 ClearOption |   | 🔁 Remapped | Erase
 Cli |   | 🔁 Remapped | Console
-Cloudlinux |   | ⚠️ Deprecated - Logo |  
-Codepen |   | ⚠️ Deprecated - Logo |  
-CodeSandbox |   | ⚠️ Deprecated - Logo |  
 ContactInfo |   | 🔁 Remapped | Contact
 ContextualHelp |   | 🔁 Remapped | Help
-CreativeCommons |   | ⚠️ Deprecated - Logo |  
-Css3 |   | ⚠️ Deprecated - Glyph |  
-Debian |   | ⚠️ Deprecated - Logo |  
 DisabledOutline |   | 🔁 Remapped | StatusDisabled
-Docker |   | ⚠️ Deprecated - Logo |  
-Dos |   | ⚠️ Deprecated - Logo |  
 DownloadOption |   | 🔁 Remapped | Download
 Drawer |   | 🔁 Remapped | Inbox
-Dribbble |   | ⚠️ Deprecated - Logo |  
-Dropbox |   | ⚠️ Deprecated - Logo |  
-Dxc |   | ⚠️ Deprecated - Logo |  
-Ebay |   | ⚠️ Deprecated - Logo |  
-Edge |   | ⚠️ Deprecated - Logo |  
-Emoji |   | ⚠️ Deprecated - Glyph |  
 EmptyCircle |   | 🔁 Remapped | CircleEmpty
-Ezmeral |   | ⚠️ Deprecated - Logo |  
-Facebook |   | ⚠️ Deprecated - Logo |  
-FacebookOption |   | ⚠️ Deprecated - Logo |  
 FanOption |   | 🔁 Remapped | Fan
-Fedora |   | ⚠️ Deprecated - Logo |  
-Figma |   | ⚠️ Deprecated - Logo |  
-Fireball |   | ⚠️ Deprecated - Glyph |  
-Firefox |   | ⚠️ Deprecated - Logo |  
 FlagFill |   | 🔁 Remapped | Flag
-  | Focus | 🌟 New |  
-  | FolderAdd | 🌟 New |  
-  | FolderSearch | 🌟 New |  
 FormAdd |   | 🔁 Remapped | Add
 FormAttachment |   | 🔁 Remapped | Attachment
 FormCalendar |   | 🔁 Remapped | Calendar
@@ -442,22 +464,8 @@ FormUp |   | 🔁 Remapped | Up
 FormUpload |   | 🔁 Remapped | Upload
 FormView |   | 🔁 Remapped | View
 FormViewHide |   | 🔁 Remapped | Hide
-Freebsd |   | ⚠️ Deprecated - Logo |  
-Gatsbyjs |   | ⚠️ Deprecated - Logo |  
 GenAI |   | 🔁 Remapped | AIGen
 GenAIFill |   | 🔁 Remapped | AIGenFill
-Github |   | ⚠️ Deprecated - Logo |  
-Golang |   | ⚠️ Deprecated - Logo |  
-Google |   | ⚠️ Deprecated - Logo |  
-GooglePay |   | ⚠️ Deprecated - Logo |  
-GooglePlay |   | ⚠️ Deprecated - Logo |  
-GooglePlus |   | ⚠️ Deprecated - Logo |  
-GoogleWallet |   | ⚠️ Deprecated - Logo |  
-  | Gpu | 🌟 New |  
-GraphQl |   | ⚠️ Deprecated - Logo |  
-Gremlin |   | ⚠️ Deprecated - Glyph |  
-Grommet |   | ⚠️ Deprecated - Logo |  
-Hadoop |   | ⚠️ Deprecated - Logo |  
 HelpOption |   | 🔁 Remapped | Help
 Heroku |   | ⚠️ Deprecated - Logo |  
 HomeOption |   | 🔁 Remapped | Home
