@@ -131,14 +131,95 @@ Legacy name | New name
 -- | FolderAdd 
 -- | FolderSearch 
 -- | Gpu 
-
-
+-- | Left 
+-- | LinkPrev 
+-- | ListOrdered 
+-- | ListUnordered 
+-- | Lodging   
+-- | MapAdd 
+-- | Mode 
+-- | Meeting 
+-- | NetworkSwitch 
 
 
 ### Remapped
 Legacy Name | New Name | Status | Remap Name
 -- | -- | -- | --
 Action |   | 🔁 Remapped | Connect
+AddCircle |   | 🔁 Remapped | Add
+AidOption |   | 🔁 Remapped | Aid
+AppsRounded |   | 🔁 Remapped | Apps
+BarChart |   | 🔁 Remapped | ChartBar
+Basket |   | 🔁 Remapped | Cart
+CaretDownFill |   | 🔁 Remapped | CaretDown
+CaretLeftFill |   | 🔁 Remapped | CaretLeft
+CaretNext |   | 🔁 Remapped | CaretRight
+CaretPrevious |   | 🔁 Remapped | CaretLeft
+CaretRightFill |   | 🔁 Remapped | CaretRight
+CaretUpFill |   | 🔁 Remapped | CaretUp
+CatalogOption |   | 🔁 Remapped | Catalog
+ChatOption |   | 🔁 Remapped | ChatConversation
+CircleAlert |   | 🔁 Remapped | Alert
+CircleInformation |   | 🔁 Remapped | Info
+CirclePlay |   | 🔁 Remapped | Play
+CircleQuestion |   | 🔁 Remapped | Help
+ClearOption |   | 🔁 Remapped | Erase
+Cli |   | 🔁 Remapped | Console
+ContactInfo |   | 🔁 Remapped | Contact
+ContextualHelp |   | 🔁 Remapped | Help
+DisabledOutline |   | 🔁 Remapped | StatusDisabled
+DownloadOption |   | 🔁 Remapped | Download
+Drawer |   | 🔁 Remapped | Inbox
+EmptyCircle |   | 🔁 Remapped | CircleEmpty
+FanOption |   | 🔁 Remapped | Fan
+FlagFill |   | 🔁 Remapped | Flag
+FormAdd |   | 🔁 Remapped | Add
+FormAttachment |   | 🔁 Remapped | Attachment
+FormCalendar |   | 🔁 Remapped | Calendar
+FormCheckmark |   | 🔁 Remapped | Checkmark
+FormClock |   | 🔁 Remapped | Clock
+FormClose |   | 🔁 Remapped | Close
+FormCut |   | 🔁 Remapped | Cut
+FormDown |   | 🔁 Remapped | Down
+FormEdit |   | 🔁 Remapped | Edit
+FormFilter |   | 🔁 Remapped | Filter
+FormFolder |   | 🔁 Remapped | Folder
+FormLocation |   | 🔁 Remapped | Location
+FormLock |   | 🔁 Remapped | Lock
+FormNext |   | 🔁 Remapped | Right
+FormNextLink |   | 🔁 Remapped | LinkNext
+FormPin |   | 🔁 Remapped | Pin
+FormPrevious |   | 🔁 Remapped | Left
+FormPreviousLink |   | 🔁 Remapped | LinkPrev
+FormRefresh |   | 🔁 Remapped | Refresh
+FormSchedule |   | 🔁 Remapped | Calendar
+FormSearch |   | 🔁 Remapped | Search
+FormSubtract |   | 🔁 Remapped | Subtract
+FormTrash |   | 🔁 Remapped | Trash
+FormUp |   | 🔁 Remapped | Up
+FormUpload |   | 🔁 Remapped | Upload
+FormView |   | 🔁 Remapped | View
+FormViewHide |   | 🔁 Remapped | Hide
+GenAI |   | 🔁 Remapped | AIGen
+GenAIFill |   | 🔁 Remapped | AIGenFill
+HelpOption |   | 🔁 Remapped | Help
+HomeOption |   | 🔁 Remapped | Home
+HomeRounded |   | 🔁 Remapped | Home
+Indicator |   | 🔁 Remapped | Location
+InstallOption |   | 🔁 Remapped | Install
+Launch |   | 🔁 Remapped | Deploy
+License |   | 🔁 Remapped | Certificate
+LineChart |   | 🔁 Remapped | ChartLine
+LinkDown |   | 🔁 Remapped | LinkBottom
+LinkPrevious |   | 🔁 Remapped | LinkPrev
+LinkUp |   | 🔁 Remapped | LinkTop
+MailOption |   | 🔁 Remapped | Mail
+MapLocation |   | 🔁 Remapped | Map
+Next |   | 🔁 Remapped | Right  
+OrderedList |   | 🔁 Remapped | ListOrdered
+PieChart |   | 🔁 Remapped | ChartPie
+
+
 
 ### Deprecated
 
@@ -198,8 +279,36 @@ GraphQl |   | ⚠️ Deprecated - Logo |  
 Gremlin |   | ⚠️ Deprecated - Glyph |  
 Grommet |   | ⚠️ Deprecated - Logo |  
 Hadoop |   | ⚠️ Deprecated - Logo |  
-
-
+Heroku |   | ⚠️ Deprecated - Logo |  
+Horton |   | ⚠️ Deprecated - Logo |  
+Hp |   | ⚠️ Deprecated - Logo |  
+Hpe |   | ⚠️ Deprecated - Logo |  
+HpeLabs |   | ⚠️ Deprecated - Logo |  
+Hpi |   | ⚠️ Deprecated - Logo |  
+Html5 |   | ⚠️ Deprecated - Glyph |  
+Instagram |   | ⚠️ Deprecated - Logo |  
+InternetExplorer |   | ⚠️ Deprecated - Logo |  
+Italic |   | ⚠️ Deprecated - Glyph |  
+Java |   | ⚠️ Deprecated - Glyph |  
+Js |   | ⚠️ Deprecated - Glyph |  
+Kubernetes |   | ⚠️ Deprecated - Logo |  
+Lastfm |   | ⚠️ Deprecated - Logo |  
+Linkedin |   | ⚠️ Deprecated - Logo |  
+LinkedinOption |   | ⚠️ Deprecated - Logo |  
+Mandriva |   | ⚠️ Deprecated - Logo |  
+Mastercard |   | ⚠️ Deprecated - Logo |  
+Medium |   | ⚠️ Deprecated - Logo |  
+Meta |   | ⚠️ Deprecated - Logo |  
+Microfocus |   | ⚠️ Deprecated - Logo |  
+Monospace |   | ⚠️ Deprecated - Glyph |  
+Mysql |   | ⚠️ Deprecated - Logo |  
+Node |   | ⚠️ Deprecated - Logo |
+Norton |   | ⚠️ Deprecated - Logo |  
+Npm |   | ⚠️ Deprecated - Logo | 
+Onedrive |   | ⚠️ Deprecated - Logo |  
+Opera |   | ⚠️ Deprecated - Logo |  
+Oracle |   | ⚠️ Deprecated - Logo |  
+Paypal |   | ⚠️ Deprecated - Logo |  
 
 
 
@@ -402,137 +511,30 @@ Iteration | Iteration | ✅ Unchanged |  
 Key | Key | ✅ Unchanged |  
 Keyboard | Keyboard | ✅ Unchanged |  
 Language | Language | ✅ Unchanged |  
-
-
-
-
-
-
-Legacy Name | New Name | Status | Remap Name
--- | -- | -- | --
-AddCircle |   | 🔁 Remapped | Add
-AidOption |   | 🔁 Remapped | Aid
-AppsRounded |   | 🔁 Remapped | Apps
-BarChart |   | 🔁 Remapped | ChartBar
-Basket |   | 🔁 Remapped | Cart
-CaretDownFill |   | 🔁 Remapped | CaretDown
-CaretLeftFill |   | 🔁 Remapped | CaretLeft
-CaretNext |   | 🔁 Remapped | CaretRight
-CaretPrevious |   | 🔁 Remapped | CaretLeft
-CaretRightFill |   | 🔁 Remapped | CaretRight
-CaretUpFill |   | 🔁 Remapped | CaretUp
-CatalogOption |   | 🔁 Remapped | Catalog
-ChatOption |   | 🔁 Remapped | ChatConversation
-CircleAlert |   | 🔁 Remapped | Alert
-CircleInformation |   | 🔁 Remapped | Info
-CirclePlay |   | 🔁 Remapped | Play
-CircleQuestion |   | 🔁 Remapped | Help
-ClearOption |   | 🔁 Remapped | Erase
-Cli |   | 🔁 Remapped | Console
-ContactInfo |   | 🔁 Remapped | Contact
-ContextualHelp |   | 🔁 Remapped | Help
-DisabledOutline |   | 🔁 Remapped | StatusDisabled
-DownloadOption |   | 🔁 Remapped | Download
-Drawer |   | 🔁 Remapped | Inbox
-EmptyCircle |   | 🔁 Remapped | CircleEmpty
-FanOption |   | 🔁 Remapped | Fan
-FlagFill |   | 🔁 Remapped | Flag
-FormAdd |   | 🔁 Remapped | Add
-FormAttachment |   | 🔁 Remapped | Attachment
-FormCalendar |   | 🔁 Remapped | Calendar
-FormCheckmark |   | 🔁 Remapped | Checkmark
-FormClock |   | 🔁 Remapped | Clock
-FormClose |   | 🔁 Remapped | Close
-FormCut |   | 🔁 Remapped | Cut
-FormDown |   | 🔁 Remapped | Down
-FormEdit |   | 🔁 Remapped | Edit
-FormFilter |   | 🔁 Remapped | Filter
-FormFolder |   | 🔁 Remapped | Folder
-FormLocation |   | 🔁 Remapped | Location
-FormLock |   | 🔁 Remapped | Lock
-FormNext |   | 🔁 Remapped | Right
-FormNextLink |   | 🔁 Remapped | LinkNext
-FormPin |   | 🔁 Remapped | Pin
-FormPrevious |   | 🔁 Remapped | Left
-FormPreviousLink |   | 🔁 Remapped | LinkPrev
-FormRefresh |   | 🔁 Remapped | Refresh
-FormSchedule |   | 🔁 Remapped | Calendar
-FormSearch |   | 🔁 Remapped | Search
-FormSubtract |   | 🔁 Remapped | Subtract
-FormTrash |   | 🔁 Remapped | Trash
-FormUp |   | 🔁 Remapped | Up
-FormUpload |   | 🔁 Remapped | Upload
-FormView |   | 🔁 Remapped | View
-FormViewHide |   | 🔁 Remapped | Hide
-GenAI |   | 🔁 Remapped | AIGen
-GenAIFill |   | 🔁 Remapped | AIGenFill
-HelpOption |   | 🔁 Remapped | Help
-Heroku |   | ⚠️ Deprecated - Logo |  
-HomeOption |   | 🔁 Remapped | Home
-HomeRounded |   | 🔁 Remapped | Home
-Horton |   | ⚠️ Deprecated - Logo |  
-Hp |   | ⚠️ Deprecated - Logo |  
-Hpe |   | ⚠️ Deprecated - Logo |  
-HpeLabs |   | ⚠️ Deprecated - Logo |  
-Hpi |   | ⚠️ Deprecated - Logo |  
-Html5 |   | ⚠️ Deprecated - Glyph |  
-Indicator |   | 🔁 Remapped | Location
-Instagram |   | ⚠️ Deprecated - Logo |  
-InstallOption |   | 🔁 Remapped | Install
-InternetExplorer |   | ⚠️ Deprecated - Logo |  
-Italic |   | ⚠️ Deprecated - Glyph |  
-Java |   | ⚠️ Deprecated - Glyph |  
-Js |   | ⚠️ Deprecated - Glyph |  
-Kubernetes |   | ⚠️ Deprecated - Logo |  
-Lastfm |   | ⚠️ Deprecated - Logo |  
-Launch |   | 🔁 Remapped | Deploy
 Layer | Layer | ✅ Unchanged |  
-  | Left | 🌟 New |  
-License |   | 🔁 Remapped | Certificate
 Like | Like | ✅ Unchanged |  
 LikeFill | LikeFill | ✅ Unchanged |  
-LineChart |   | 🔁 Remapped | ChartLine
 Link | Link | ✅ Unchanged |  
 LinkBottom | LinkBottom | ✅ Unchanged |  
-LinkDown |   | 🔁 Remapped | LinkBottom
-Linkedin |   | ⚠️ Deprecated - Logo |  
-LinkedinOption |   | ⚠️ Deprecated - Logo |  
 LinkNext | LinkNext | ✅ Unchanged |  
-  | LinkPrev | 🌟 New |  
-LinkPrevious |   | 🔁 Remapped | LinkPrev
 LinkTop | LinkTop | ✅ Unchanged |  
-LinkUp |   | 🔁 Remapped | LinkTop
 List | List | ✅ Unchanged |  
-  | ListOrdered | 🌟 New |  
-  | ListUnordered | 🌟 New |  
 Local | Local | ✅ Unchanged |  
 Location | Location | ✅ Unchanged |  
 LocationPin | LocationPin | ✅ Unchanged |  
 Lock | Lock | ✅ Unchanged |  
-  | Lodging | 🌟 New |  
 Login | Login | ✅ Unchanged |  
 Logout | Logout | ✅ Unchanged |  
 Lounge | Lounge | ✅ Unchanged |  
 Magic | Magic | ✅ Unchanged |  
 Mail | Mail | ✅ Unchanged |  
-MailOption |   | 🔁 Remapped | Mail
-Mandriva |   | ⚠️ Deprecated - Logo |  
 Manual | Manual | ✅ Unchanged |  
 Map | Map | ✅ Unchanged |  
-  | MapAdd | 🌟 New |  
-MapLocation |   | 🔁 Remapped | Map
-Mastercard |   | ⚠️ Deprecated - Logo |  
-Medium |   | ⚠️ Deprecated - Logo |  
-  | Meeting | 🌟 New |  
 Memory | Memory | ✅ Unchanged |  
 Menu | Menu | ✅ Unchanged |  
-Meta |   | ⚠️ Deprecated - Logo |  
-Microfocus |   | ⚠️ Deprecated - Logo |  
 Microphone | Microphone | ✅ Unchanged |  
-  | Mode | 🌟 New |  
 Money | Money | ✅ Unchanged |  
 Monitor | Monitor | ✅ Unchanged |  
-Monospace |   | ⚠️ Deprecated - Glyph |  
 Moon | Moon | ✅ Unchanged |  
 More | More | ✅ Unchanged |  
 MoreVertical | MoreVertical | ✅ Unchanged |  
@@ -540,29 +542,19 @@ Mouse | Mouse | ✅ Unchanged |  
 Multimedia | Multimedia | ✅ Unchanged |  
 Multiple | Multiple | ✅ Unchanged |  
 Music | Music | ✅ Unchanged |  
-Mysql |   | ⚠️ Deprecated - Logo |  
 Navigate | Navigate | ✅ Unchanged |  
 Network | Network | ✅ Unchanged |  
 NetworkDrive | NetworkDrive | ✅ Unchanged |  
-  | NetworkSwitch | 🌟 New |  
 New | New | ✅ Unchanged |  
 NewWindow | NewWindow | ✅ Unchanged |  
-Next |   | 🔁 Remapped | Right
-Node |   | ⚠️ Deprecated - Logo |  
 Nodes | Nodes | ✅ Unchanged |  
-Norton |   | ⚠️ Deprecated - Logo |  
 Note | Note | ✅ Unchanged |  
 Notes | Notes | ✅ Unchanged |  
-Notification | Notification | ✅ Unchanged |  
-Npm |   | ⚠️ Deprecated - Logo |  
+Notification | Notification | ✅ Unchanged |   
 ObjectGroup | ObjectGroup | ✅ Unchanged |  
 ObjectUngroup | ObjectUngroup | ✅ Unchanged |  
 OfflineStorage | OfflineStorage | ✅ Unchanged |  
-Onedrive |   | ⚠️ Deprecated - Logo |  
-Opera |   | ⚠️ Deprecated - Logo |  
 Optimize | Optimize | ✅ Unchanged |  
-Oracle |   | ⚠️ Deprecated - Logo |  
-OrderedList |   | 🔁 Remapped | ListOrdered
 Organization | Organization | ✅ Unchanged |  
 Overview | Overview | ✅ Unchanged |  
 Package | Package | ✅ Unchanged |  
@@ -570,21 +562,25 @@ Paint | Paint | ✅ Unchanged |  
 Pan | Pan | ✅ Unchanged |  
 Pause | Pause | ✅ Unchanged |  
 PauseFill | PauseFill | ✅ Unchanged |  
-Paypal |   | ⚠️ Deprecated - Logo |  
 Performance | Performance | ✅ Unchanged |  
 PersonalComputer | PersonalComputer | ✅ Unchanged |  
 Phone | Phone | ✅ Unchanged |  
 PhoneFlip | PhoneFlip | ✅ Unchanged |  
 PhoneHorizontal | PhoneHorizontal | ✅ Unchanged |  
 PhoneVertical | PhoneVertical | ✅ Unchanged |  
-PieChart |   | 🔁 Remapped | ChartPie
-PiedPiper |   | ⚠️ Deprecated - Logo |  
 Pin | Pin | ✅ Unchanged |  
+
+
+
+
+Legacy Name | New Name | Status | Remap Name
+-- | -- | -- | --
+PiedPiper |   | ⚠️ Deprecated - Logo |  
 Pinterest |   | ⚠️ Deprecated - Logo |  
 Plan |   | 🔁 Remapped | Calendar
+Plug |   | 🔁 Remapped | Connect
 Play | Play | ✅ Unchanged |  
 PlayFill | PlayFill | ✅ Unchanged |  
-Plug |   | 🔁 Remapped | Connect
 Pocket |   | ⚠️ Deprecated - Logo |  
 Power | Power | ✅ Unchanged |  
 PowerCycle | PowerCycle | ✅ Unchanged |  
