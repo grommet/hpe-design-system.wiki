@@ -118,6 +118,17 @@ Legacy name | New name
 -- | ChartPie 
 -- | ChatConversation 
 -- | CaretRight 
+-- | CircleEmpty 
+-- | CircleFill
+-- | CloudAdd
+-- | CloudLocked 
+-- | CloudOffline
+-- | Dial
+-- | DocumentWarning
+-- | EmergencyFill
+-- | FiveG
+
+
 
 
 ### Remapped
@@ -127,9 +138,9 @@ Action |   | 🔁 Remapped | Connect
 
 ### Deprecated
 
-### Unchanged
+### ✅ Unchanged
 
-
+✅ 
 Legacy Name | New Name | Status | Remap Name
 -- | -- | -- | --
 Accessibility | Accessibility | ✅ Unchanged |  
@@ -288,6 +299,48 @@ Favorite | Favorite | ✅ Unchanged |  
 Filter | Filter | ✅ Unchanged |  
 FingerPrint | FingerPrint | ✅ Unchanged |  
 Firewall | Firewall | ✅ Unchanged |  
+Flag | Flag | ✅ Unchanged |  
+Flows | Flows | ✅ Unchanged |  
+Folder | Folder | ✅ Unchanged |  
+FolderCycle | FolderCycle | ✅ Unchanged |  
+FolderOpen | FolderOpen | ✅ Unchanged |  
+ForwardTen | ForwardTen | ✅ Unchanged |  
+Gallery | Gallery | ✅ Unchanged |  
+Gamepad | Gamepad | ✅ Unchanged |  
+Gateway | Gateway | ✅ Unchanged |  
+Gem | Gem | ✅ Unchanged |  
+Gift | Gift | ✅ Unchanged |  
+Globe | Globe | ✅ Unchanged |  
+Grid | Grid | ✅ Unchanged |  
+Group | Group | ✅ Unchanged |  
+Grow | Grow | ✅ Unchanged |  
+Halt | Halt | ✅ Unchanged |  
+Help | Help | ✅ Unchanged |  
+HelpBook | HelpBook | ✅ Unchanged |  
+Hide | Hide | ✅ Unchanged |  
+History | History | ✅ Unchanged |  
+Home | Home | ✅ Unchanged |  
+Host | Host | ✅ Unchanged |  
+HostMaintenance | HostMaintenance | ✅ Unchanged |  
+IceCream | IceCream | ✅ Unchanged |  
+Image | Image | ✅ Unchanged |  
+Impact | Impact | ✅ Unchanged |  
+Inbox | Inbox | ✅ Unchanged |  
+Info | Info | ✅ Unchanged |  
+Inherit | Inherit | ✅ Unchanged |  
+InProgress | InProgress | ✅ Unchanged |  
+Insecure | Insecure | ✅ Unchanged |  
+Inspect | Inspect | ✅ Unchanged |  
+Install | Install | ✅ Unchanged |  
+Integration | Integration | ✅ Unchanged |  
+Iteration | Iteration | ✅ Unchanged |  
+Key | Key | ✅ Unchanged |  
+Keyboard | Keyboard | ✅ Unchanged |  
+Language | Language | ✅ Unchanged |  
+
+
+
+
 
 
 Legacy Name | New Name | Status | Remap Name
@@ -325,17 +378,12 @@ Checkbox |   | ⚠️ Deprecated - Glyph |  
 CheckboxSelected |   | ⚠️ Deprecated - Glyph |  
 Chrome |   | ⚠️ Deprecated - Logo |  
 CircleAlert |   | 🔁 Remapped | Alert
-  | CircleEmpty | 🌟 New |  
-  | CircleFill | 🌟 New |  
 CircleInformation |   | 🔁 Remapped | Info
 CirclePlay |   | 🔁 Remapped | Play
 CircleQuestion |   | 🔁 Remapped | Help
 ClearOption |   | 🔁 Remapped | Erase
 Cli |   | 🔁 Remapped | Console
-  | CloudAdd | 🌟 New |  
 Cloudlinux |   | ⚠️ Deprecated - Logo |  
-  | CloudLocked | 🌟 New |  
-  | CloudOffline | 🌟 New |  
 Codepen |   | ⚠️ Deprecated - Logo |  
 CodeSandbox |   | ⚠️ Deprecated - Logo |  
 ContactInfo |   | 🔁 Remapped | Contact
@@ -343,10 +391,8 @@ ContextualHelp |   | 🔁 Remapped | Help
 CreativeCommons |   | ⚠️ Deprecated - Logo |  
 Css3 |   | ⚠️ Deprecated - Glyph |  
 Debian |   | ⚠️ Deprecated - Logo |  
-  | Dial | 🌟 New |  
 DisabledOutline |   | 🔁 Remapped | StatusDisabled
 Docker |   | ⚠️ Deprecated - Logo |  
-  | DocumentWarning | 🌟 New |  
 Dos |   | ⚠️ Deprecated - Logo |  
 DownloadOption |   | 🔁 Remapped | Download
 Drawer |   | 🔁 Remapped | Inbox
@@ -355,7 +401,6 @@ Dropbox |   | ⚠️ Deprecated - Logo |  
 Dxc |   | ⚠️ Deprecated - Logo |  
 Ebay |   | ⚠️ Deprecated - Logo |  
 Edge |   | ⚠️ Deprecated - Logo |  
-  | EmergencyFill | 🌟 New |  
 Emoji |   | ⚠️ Deprecated - Glyph |  
 EmptyCircle |   | 🔁 Remapped | CircleEmpty
 Ezmeral |   | ⚠️ Deprecated - Logo |  
@@ -366,15 +411,9 @@ Fedora |   | ⚠️ Deprecated - Logo |  
 Figma |   | ⚠️ Deprecated - Logo |  
 Fireball |   | ⚠️ Deprecated - Glyph |  
 Firefox |   | ⚠️ Deprecated - Logo |  
-  | FiveG | 🌟 New |  
-Flag | Flag | ✅ Unchanged |  
 FlagFill |   | 🔁 Remapped | Flag
-Flows | Flows | ✅ Unchanged |  
   | Focus | 🌟 New |  
-Folder | Folder | ✅ Unchanged |  
   | FolderAdd | 🌟 New |  
-FolderCycle | FolderCycle | ✅ Unchanged |  
-FolderOpen | FolderOpen | ✅ Unchanged |  
   | FolderSearch | 🌟 New |  
 FormAdd |   | 🔁 Remapped | Add
 FormAttachment |   | 🔁 Remapped | Attachment
@@ -403,18 +442,11 @@ FormUp |   | 🔁 Remapped | Up
 FormUpload |   | 🔁 Remapped | Upload
 FormView |   | 🔁 Remapped | View
 FormViewHide |   | 🔁 Remapped | Hide
-ForwardTen | ForwardTen | ✅ Unchanged |  
 Freebsd |   | ⚠️ Deprecated - Logo |  
-Gallery | Gallery | ✅ Unchanged |  
-Gamepad | Gamepad | ✅ Unchanged |  
-Gateway | Gateway | ✅ Unchanged |  
 Gatsbyjs |   | ⚠️ Deprecated - Logo |  
-Gem | Gem | ✅ Unchanged |  
 GenAI |   | 🔁 Remapped | AIGen
 GenAIFill |   | 🔁 Remapped | AIGenFill
-Gift | Gift | ✅ Unchanged |  
 Github |   | ⚠️ Deprecated - Logo |  
-Globe | Globe | ✅ Unchanged |  
 Golang |   | ⚠️ Deprecated - Logo |  
 Google |   | ⚠️ Deprecated - Logo |  
 GooglePay |   | ⚠️ Deprecated - Logo |  
@@ -424,52 +456,26 @@ GoogleWallet |   | ⚠️ Deprecated - Logo |  
   | Gpu | 🌟 New |  
 GraphQl |   | ⚠️ Deprecated - Logo |  
 Gremlin |   | ⚠️ Deprecated - Glyph |  
-Grid | Grid | ✅ Unchanged |  
 Grommet |   | ⚠️ Deprecated - Logo |  
-Group | Group | ✅ Unchanged |  
-Grow | Grow | ✅ Unchanged |  
 Hadoop |   | ⚠️ Deprecated - Logo |  
-Halt | Halt | ✅ Unchanged |  
-Help | Help | ✅ Unchanged |  
-HelpBook | HelpBook | ✅ Unchanged |  
 HelpOption |   | 🔁 Remapped | Help
 Heroku |   | ⚠️ Deprecated - Logo |  
-Hide | Hide | ✅ Unchanged |  
-History | History | ✅ Unchanged |  
-Home | Home | ✅ Unchanged |  
 HomeOption |   | 🔁 Remapped | Home
 HomeRounded |   | 🔁 Remapped | Home
 Horton |   | ⚠️ Deprecated - Logo |  
-Host | Host | ✅ Unchanged |  
-HostMaintenance | HostMaintenance | ✅ Unchanged |  
 Hp |   | ⚠️ Deprecated - Logo |  
 Hpe |   | ⚠️ Deprecated - Logo |  
 HpeLabs |   | ⚠️ Deprecated - Logo |  
 Hpi |   | ⚠️ Deprecated - Logo |  
 Html5 |   | ⚠️ Deprecated - Glyph |  
-IceCream | IceCream | ✅ Unchanged |  
-Image | Image | ✅ Unchanged |  
-Impact | Impact | ✅ Unchanged |  
-Inbox | Inbox | ✅ Unchanged |  
 Indicator |   | 🔁 Remapped | Location
-Info | Info | ✅ Unchanged |  
-Inherit | Inherit | ✅ Unchanged |  
-InProgress | InProgress | ✅ Unchanged |  
-Insecure | Insecure | ✅ Unchanged |  
-Inspect | Inspect | ✅ Unchanged |  
 Instagram |   | ⚠️ Deprecated - Logo |  
-Install | Install | ✅ Unchanged |  
 InstallOption |   | 🔁 Remapped | Install
-Integration | Integration | ✅ Unchanged |  
 InternetExplorer |   | ⚠️ Deprecated - Logo |  
 Italic |   | ⚠️ Deprecated - Glyph |  
-Iteration | Iteration | ✅ Unchanged |  
 Java |   | ⚠️ Deprecated - Glyph |  
 Js |   | ⚠️ Deprecated - Glyph |  
-Key | Key | ✅ Unchanged |  
-Keyboard | Keyboard | ✅ Unchanged |  
 Kubernetes |   | ⚠️ Deprecated - Logo |  
-Language | Language | ✅ Unchanged |  
 Lastfm |   | ⚠️ Deprecated - Logo |  
 Launch |   | 🔁 Remapped | Deploy
 Layer | Layer | ✅ Unchanged |  
