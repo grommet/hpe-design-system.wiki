@@ -53,8 +53,9 @@ Icon naming convention follows `[entity | concept] - [action | context] - [style
 ### Change types
 
 
-| Category | Description | Action Required |
+| <div style="width: 384px;">Category</div> | Description | Action Required |
 | -- | -- | -- |
+| 🌟 New | Icon is a new addition to the set. | No migration steps required. |
 | ✅ No change | Icon name and purpose are identical between libraries. | Repoint library — existing imports will continue to work. |
 | ⚠️ Deprecated | Icon is removed with no direct replacement. | Review each use; replace with a suitable semantic or visual alternative. |where appropriate. Request help from the DS team if no candidate is found. |
 | 🔁 Remapped | Icon name or glyph meaning has changed. | Update import paths and component references according to the mapping table provided. |
