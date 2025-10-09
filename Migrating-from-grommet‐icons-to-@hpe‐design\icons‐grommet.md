@@ -4,7 +4,7 @@ HPE Icons are HPE specific icons complimenting HPE's new logo, typeface, and col
 
 ## Overview
 
-**From:** `grommet-icons`<br />
+**From:** `grommet-icons`
 **To:** `@hpe-design/icons-grommet`
 
 This migration introduces an updated icon library with improved naming consistency, clearer semantics, and refined visual alignment.
