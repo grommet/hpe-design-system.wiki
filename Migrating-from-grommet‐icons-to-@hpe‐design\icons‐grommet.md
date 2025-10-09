@@ -1,4 +1,4 @@
-HPE Icons are HPE specific icons complimenting HPE's new logo, typeface, and colors introduced in [hpe-design-tokens, v2 - Landmark](link to v2.0.0 release notes).
+HPE Icons are HPE specific icons complimenting HPE's new logo, typeface, and colors introduced in [hpe-design-tokens, v2 - Landmark](https://github.com/grommet/hpe-design-system/releases/tag/hpe-design-tokens%402.0.0).
 
 `@hpe-design/icons-grommet` provides HPE Icons for React applications built with Grommet and target HPE specific use cases.
 
