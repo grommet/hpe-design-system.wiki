@@ -24,6 +24,8 @@ Some icons remain unchanged, others are deprecated, and several have been remapp
   * [New](#new)
   * [Remapped](#remapped)
   * [Deprecated](#deprecated)
+    * [Glyphs](#glyphs)
+    * [Logos](#logos)
   * [Unchanged](#unchanged)
 
 ## Key benefits
@@ -272,7 +274,49 @@ VolumeControl |   | 🔁 Remapped | Dial
 
 ### Deprecated
 
-⚠️ Deprecated - Logo
+#### Glyphs
+⚠️ 
+
+Legacy Name | New Name | Status | Remap Name
+-- | -- | -- | --
+BlockQuote |   | ⚠️ Deprecated - Glyph |  
+Bold |   | ⚠️ Deprecated - Glyph |  
+BottomCorner |   | ⚠️ Deprecated - Glyph |  
+Capacity |   | ⚠️ Deprecated - Glyph |  
+Centos |   | ⚠️ Deprecated - Logo |  
+Checkbox |   | ⚠️ Deprecated - Glyph |  
+CheckboxSelected |   | ⚠️ Deprecated - Glyph | 
+Css3 |   | ⚠️ Deprecated - Glyph |  
+Emoji |   | ⚠️ Deprecated - Glyph |   
+Fireball |   | ⚠️ Deprecated - Glyph |  
+Gremlin |   | ⚠️ Deprecated - Glyph |  
+Html5 |   | ⚠️ Deprecated - Glyph |  
+Italic |   | ⚠️ Deprecated - Glyph |  
+Java |   | ⚠️ Deprecated - Glyph |  
+Js |   | ⚠️ Deprecated - Glyph |  
+Monospace |   | ⚠️ Deprecated - Glyph | 
+Sort |   | ⚠️ Deprecated - Glyph | 
+ScheduleNew |   | ⚠️ Deprecated - Glyph |  
+SchedulePlay |   | ⚠️ Deprecated - Glyph |  
+Schedules |   | ⚠️ Deprecated - Glyph |   
+StatusPlaceholder |   | ⚠️ Deprecated - Glyph |  
+StatusPlaceholderSmall |   | ⚠️ Deprecated - Glyph | 
+StrikeThrough |   | ⚠️ Deprecated - Glyph |  
+Stripe |   | ⚠️ Deprecated - Logo |  
+Subscript |   | ⚠️ Deprecated - Glyph |  
+Superscript |   | ⚠️ Deprecated - Glyph |    
+TextAlignCenter |   | ⚠️ Deprecated - Glyph |  
+TextAlignFull |   | ⚠️ Deprecated - Glyph |  
+TextAlignLeft |   | ⚠️ Deprecated - Glyph |  
+TextAlignRight |   | ⚠️ Deprecated - Glyph |  
+Toast |   | ⚠️ Deprecated - Glyph | 
+TopCorner |   | ⚠️ Deprecated - Glyph |  
+Underline |   | ⚠️ Deprecated - Glyph |  
+
+#### Logos
+
+⚠️
+ 
 Legacy Name | New Name | Status | Remap Name
 -- | -- | -- | --
 AdobeCreativeCloud |   | ⚠️ Deprecated - Logo |  
@@ -286,19 +330,11 @@ ApplePodcasts |   | ⚠️ Deprecated - Logo |  
 Archlinux |   | ⚠️ Deprecated - Logo |  
 Aruba |   | ⚠️ Deprecated - Logo |  
 Bitcoin |   | ⚠️ Deprecated - Logo |  
-BlockQuote |   | ⚠️ Deprecated - Glyph |  
-Bold |   | ⚠️ Deprecated - Glyph |  
-BottomCorner |   | ⚠️ Deprecated - Glyph |  
-Capacity |   | ⚠️ Deprecated - Glyph |  
-Centos |   | ⚠️ Deprecated - Logo |  
-Checkbox |   | ⚠️ Deprecated - Glyph |  
-CheckboxSelected |   | ⚠️ Deprecated - Glyph |  
 Chrome |   | ⚠️ Deprecated - Logo |  
 Cloudlinux |   | ⚠️ Deprecated - Logo |  
 Codepen |   | ⚠️ Deprecated - Logo |  
 CodeSandbox |   | ⚠️ Deprecated - Logo |  
 CreativeCommons |   | ⚠️ Deprecated - Logo |  
-Css3 |   | ⚠️ Deprecated - Glyph |  
 Debian |   | ⚠️ Deprecated - Logo |  
 Docker |   | ⚠️ Deprecated - Logo |  
 Dos |   | ⚠️ Deprecated - Logo |  
@@ -307,13 +343,11 @@ Dropbox |   | ⚠️ Deprecated - Logo |  
 Dxc |   | ⚠️ Deprecated - Logo |  
 Ebay |   | ⚠️ Deprecated - Logo |  
 Edge |   | ⚠️ Deprecated - Logo |  
-Emoji |   | ⚠️ Deprecated - Glyph |  
 Ezmeral |   | ⚠️ Deprecated - Logo |  
 Facebook |   | ⚠️ Deprecated - Logo |  
 FacebookOption |   | ⚠️ Deprecated - Logo |  
 Fedora |   | ⚠️ Deprecated - Logo |  
-Figma |   | ⚠️ Deprecated - Logo |  
-Fireball |   | ⚠️ Deprecated - Glyph |  
+Figma |   | ⚠️ Deprecated - Logo | 
 Firefox |   | ⚠️ Deprecated - Logo |  
 Freebsd |   | ⚠️ Deprecated - Logo |  
 Gatsbyjs |   | ⚠️ Deprecated - Logo |  
@@ -325,7 +359,6 @@ GooglePlay |   | ⚠️ Deprecated - Logo |  
 GooglePlus |   | ⚠️ Deprecated - Logo |  
 GoogleWallet |   | ⚠️ Deprecated - Logo |  
 GraphQl |   | ⚠️ Deprecated - Logo |  
-Gremlin |   | ⚠️ Deprecated - Glyph |  
 Grommet |   | ⚠️ Deprecated - Logo |  
 Hadoop |   | ⚠️ Deprecated - Logo |  
 Heroku |   | ⚠️ Deprecated - Logo |  
@@ -334,12 +367,8 @@ Hp |   | ⚠️ Deprecated - Logo |  
 Hpe |   | ⚠️ Deprecated - Logo |  
 HpeLabs |   | ⚠️ Deprecated - Logo |  
 Hpi |   | ⚠️ Deprecated - Logo |  
-Html5 |   | ⚠️ Deprecated - Glyph |  
 Instagram |   | ⚠️ Deprecated - Logo |  
 InternetExplorer |   | ⚠️ Deprecated - Logo |  
-Italic |   | ⚠️ Deprecated - Glyph |  
-Java |   | ⚠️ Deprecated - Glyph |  
-Js |   | ⚠️ Deprecated - Glyph |  
 Kubernetes |   | ⚠️ Deprecated - Logo |  
 Lastfm |   | ⚠️ Deprecated - Logo |  
 Linkedin |   | ⚠️ Deprecated - Logo |  
@@ -348,8 +377,7 @@ Mandriva |   | ⚠️ Deprecated - Logo |  
 Mastercard |   | ⚠️ Deprecated - Logo |  
 Medium |   | ⚠️ Deprecated - Logo |  
 Meta |   | ⚠️ Deprecated - Logo |  
-Microfocus |   | ⚠️ Deprecated - Logo |  
-Monospace |   | ⚠️ Deprecated - Glyph |  
+Microfocus |   | ⚠️ Deprecated - Logo |   
 Mysql |   | ⚠️ Deprecated - Logo |  
 Node |   | ⚠️ Deprecated - Logo |
 Norton |   | ⚠️ Deprecated - Logo |  
@@ -361,8 +389,7 @@ Paypal |   | ⚠️ Deprecated - Logo |  
 Skype |   | ⚠️ Deprecated - Logo |  
 Slack |   | ⚠️ Deprecated - Logo |  
 Snapchat |   | ⚠️ Deprecated - Logo |  
-Solaris |   | ⚠️ Deprecated - Logo |  
-Sort |   | ⚠️ Deprecated - Glyph |  
+Solaris |   | ⚠️ Deprecated - Logo |   
 Soundcloud |   | ⚠️ Deprecated - Logo | 
 Spectrum |   | ⚠️ Deprecated - Logo |    
 Spotify |   | ⚠️ Deprecated - Logo |  
@@ -378,32 +405,16 @@ Reddit |   | ⚠️ Deprecated - Logo |  
 Redhat |   | ⚠️ Deprecated - Logo |  
 SafariOption |   | ⚠️ Deprecated - Logo |  
 SamsungPay |   | ⚠️ Deprecated - Logo |  
-ScheduleNew |   | ⚠️ Deprecated - Glyph |  
-SchedulePlay |   | ⚠️ Deprecated - Glyph |  
-Schedules |   | ⚠️ Deprecated - Glyph |  
 Sco |   | ⚠️ Deprecated - Logo |  
-StatusPlaceholder |   | ⚠️ Deprecated - Glyph |  
-StatusPlaceholderSmall |   | ⚠️ Deprecated - Glyph | 
-StrikeThrough |   | ⚠️ Deprecated - Glyph |  
-Stripe |   | ⚠️ Deprecated - Logo |  
-Subscript |   | ⚠️ Deprecated - Glyph |  
-Superscript |   | ⚠️ Deprecated - Glyph |  
 Suse |   | ⚠️ Deprecated - Logo |  
-Swift |   | ⚠️ Deprecated - Logo |  
-TextAlignCenter |   | ⚠️ Deprecated - Glyph |  
-TextAlignFull |   | ⚠️ Deprecated - Glyph |  
-TextAlignLeft |   | ⚠️ Deprecated - Glyph |  
-TextAlignRight |   | ⚠️ Deprecated - Glyph |  
+Swift |   | ⚠️ Deprecated - Logo |
 Threads |   | ⚠️ Deprecated - Logo |  
-Tiktok |   | ⚠️ Deprecated - Logo |  
-Toast |   | ⚠️ Deprecated - Glyph | 
-TopCorner |   | ⚠️ Deprecated - Glyph |   
+Tiktok |   | ⚠️ Deprecated - Logo |   
 Tumblr |   | ⚠️ Deprecated - Logo |  
 Turbolinux |   | ⚠️ Deprecated - Logo |  
 Twitch |   | ⚠️ Deprecated - Logo |  
 Twitter |   | ⚠️ Deprecated - Logo |  
 Ubuntu |   | ⚠️ Deprecated - Logo |  
-Underline |   | ⚠️ Deprecated - Glyph |  
 Venmo |   | ⚠️ Deprecated - Logo |  
 Vimeo |   | ⚠️ Deprecated - Logo |  
 Visa |   | ⚠️ Deprecated - Logo |  
