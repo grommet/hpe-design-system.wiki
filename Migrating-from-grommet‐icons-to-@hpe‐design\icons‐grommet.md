@@ -140,6 +140,23 @@ Legacy name | New name
 -- | Mode 
 -- | Meeting 
 -- | NetworkSwitch 
+  | Progress | 🌟 New |  
+  | RestroomUnisex | 🌟 New |  
+  | Right | 🌟 New |  
+  | Sensor | 🌟 New |  
+  | SensorLocked | 🌟 New |  
+  | SensorOff | 🌟 New |  
+  | Settings | 🌟 New |  
+  | ShieldCheck | 🌟 New |  
+  | ShieldEmergency | 🌟 New |  
+  | ShieldUnsecure | 🌟 New |  
+  | StarFill | 🌟 New |  
+  | StarHalfFill | 🌟 New |   
+  | TableAddColumn | 🌟 New |  
+  | TableSearch | 🌟 New |  
+  | Temperature | 🌟 New |  
+  | Theme | 🌟 New |  
+  | TreeNode | 🌟 New |  
 
 
 ### Remapped
@@ -218,7 +235,35 @@ MapLocation |   | 🔁 Remapped | Map
 Next |   | 🔁 Remapped | Right  
 OrderedList |   | 🔁 Remapped | ListOrdered
 PieChart |   | 🔁 Remapped | ChartPie
-
+Plan |   | 🔁 Remapped | Calendar
+Plug |   | 🔁 Remapped | Connect
+PowerShutdown |   | 🔁 Remapped | Power
+Previous |   | 🔁 Remapped | Left
+Radial |   | 🔁 Remapped | CircleEmpty
+RadialSelected |   | 🔁 Remapped | CircleFill
+Schedule |   | 🔁 Remapped | Calendar
+SettingsOption |   | 🔁 Remapped | Settings 
+ShareOption |   | 🔁 Remapped | Share
+ShareRounded |   | 🔁 Remapped | Share
+Star | Star | 🔁 Remapped | StarFill
+StarOutline |   | 🔁 Remapped | Star
+StatusCriticalSmall |   | 🔁 Remapped | StatusCritical
+StatusDisabledSmall |   | 🔁 Remapped | StatusDisabled
+StatusGoodSmall |   | 🔁 Remapped | StatusGood
+StatusInfoSmall |   | 🔁 Remapped | StatusInfo
+StatusUnknownSmall |   | 🔁 Remapped | StatusUnknown
+StatusWarningSmall |   | 🔁 Remapped | StatusWarning
+StepsOption |   | 🔁 Remapped | Steps
+SubtractCircle |   | 🔁 Remapped | Subtract
+TapeOption |   | 🔁 Remapped | Tape
+Tasks |   | 🔁 Remapped | Progress
+Terminal |   | 🔁 Remapped | Console
+Tip |   | 🔁 Remapped | ToolTip
+Tree | Tree | 🔁 Remapped | TreeNode
+TreeOption |   | 🔁 Remapped | Tree
+Troubleshoot |   | 🔁 Remapped | Tools
+UnorderedList |   | 🔁 Remapped | ListUnordered
+UploadOption |   | 🔁 Remapped | Upload
 
 
 ### Deprecated
@@ -309,10 +354,34 @@ Onedrive |   | ⚠️ Deprecated - Logo |  
 Opera |   | ⚠️ Deprecated - Logo |  
 Oracle |   | ⚠️ Deprecated - Logo |  
 Paypal |   | ⚠️ Deprecated - Logo |  
+Skype |   | ⚠️ Deprecated - Logo |  
+Slack |   | ⚠️ Deprecated - Logo |  
+Snapchat |   | ⚠️ Deprecated - Logo |  
+Solaris |   | ⚠️ Deprecated - Logo |  
+Sort |   | ⚠️ Deprecated - Glyph |  
+Soundcloud |   | ⚠️ Deprecated - Logo | 
+Spectrum |   | ⚠️ Deprecated - Logo |    
+Spotify |   | ⚠️ Deprecated - Logo |  
+Square |   | ⚠️ Deprecated - Logo |  
+StackOverflow |   | ⚠️ Deprecated - Logo |  
+PiedPiper |   | ⚠️ Deprecated - Logo |  
+Pinterest |   | ⚠️ Deprecated - Logo |  
+Pocket |   | ⚠️ Deprecated - Logo |  
+ProductHunt |   | ⚠️ Deprecated - Logo |  
+Raspberry |   | ⚠️ Deprecated - Logo |  
+Reactjs |   | ⚠️ Deprecated - Logo |  
+Reddit |   | ⚠️ Deprecated - Logo |  
+Redhat |   | ⚠️ Deprecated - Logo |  
+SafariOption |   | ⚠️ Deprecated - Logo |  
+SamsungPay |   | ⚠️ Deprecated - Logo |  
+ScheduleNew |   | ⚠️ Deprecated - Glyph |  
+SchedulePlay |   | ⚠️ Deprecated - Glyph |  
+Schedules |   | ⚠️ Deprecated - Glyph |  
+Sco |   | ⚠️ Deprecated - Logo |  
+StatusPlaceholder |   | ⚠️ Deprecated - Glyph |  
+StatusPlaceholderSmall |   | ⚠️ Deprecated - Glyph | 
 
-
-
-### ✅ Unchanged
+### Unchanged
 
 ✅ 
 Legacy Name | New Name | Status | Remap Name
@@ -569,66 +638,36 @@ PhoneFlip | PhoneFlip | ✅ Unchanged |  
 PhoneHorizontal | PhoneHorizontal | ✅ Unchanged |  
 PhoneVertical | PhoneVertical | ✅ Unchanged |  
 Pin | Pin | ✅ Unchanged |  
-
-
-
-
-Legacy Name | New Name | Status | Remap Name
--- | -- | -- | --
-PiedPiper |   | ⚠️ Deprecated - Logo |  
-Pinterest |   | ⚠️ Deprecated - Logo |  
-Plan |   | 🔁 Remapped | Calendar
-Plug |   | 🔁 Remapped | Connect
 Play | Play | ✅ Unchanged |  
 PlayFill | PlayFill | ✅ Unchanged |  
-Pocket |   | ⚠️ Deprecated - Logo |  
 Power | Power | ✅ Unchanged |  
 PowerCycle | PowerCycle | ✅ Unchanged |  
 PowerForceShutdown | PowerForceShutdown | ✅ Unchanged |  
 PowerReset | PowerReset | ✅ Unchanged |  
-PowerShutdown |   | 🔁 Remapped | Power
-Previous |   | 🔁 Remapped | Left
 Print | Print | ✅ Unchanged |  
-ProductHunt |   | ⚠️ Deprecated - Logo |  
-  | Progress | 🌟 New |  
 Projects | Projects | ✅ Unchanged |  
 Qr | Qr | ✅ Unchanged |  
-Radial |   | 🔁 Remapped | CircleEmpty
-RadialSelected |   | 🔁 Remapped | CircleFill
-Raspberry |   | ⚠️ Deprecated - Logo |  
-Reactjs |   | ⚠️ Deprecated - Logo |  
-Reddit |   | ⚠️ Deprecated - Logo |  
-Redhat |   | ⚠️ Deprecated - Logo |  
 Redo | Redo | ✅ Unchanged |  
 Refresh | Refresh | ✅ Unchanged |  
 Resources | Resources | ✅ Unchanged |  
 Restaurant | Restaurant | ✅ Unchanged |  
 Restroom | Restroom | ✅ Unchanged |  
 RestroomMen | RestroomMen | ✅ Unchanged |  
-  | RestroomUnisex | 🌟 New |  
 RestroomWomen | RestroomWomen | ✅ Unchanged |  
 Resume | Resume | ✅ Unchanged |  
 Return | Return | ✅ Unchanged |  
 Revert | Revert | ✅ Unchanged |  
 Rewind | Rewind | ✅ Unchanged |  
-  | Right | 🌟 New |  
 Risk | Risk | ✅ Unchanged |  
 Robot | Robot | ✅ Unchanged |  
 RotateLeft | RotateLeft | ✅ Unchanged |  
 RotateRight | RotateRight | ✅ Unchanged |  
 Rss | Rss | ✅ Unchanged |  
 Run | Run | ✅ Unchanged |  
-SafariOption |   | ⚠️ Deprecated - Logo |  
-SamsungPay |   | ⚠️ Deprecated - Logo |  
 Sans | Sans | ✅ Unchanged |  
 Satellite | Satellite | ✅ Unchanged |  
 Save | Save | ✅ Unchanged |  
 Scan | Scan | ✅ Unchanged |  
-Schedule |   | 🔁 Remapped | Calendar
-ScheduleNew |   | ⚠️ Deprecated - Glyph |  
-SchedulePlay |   | ⚠️ Deprecated - Glyph |  
-Schedules |   | ⚠️ Deprecated - Glyph |  
-Sco |   | ⚠️ Deprecated - Logo |  
 Scorecard | Scorecard | ✅ Unchanged |  
 Script | Script | ✅ Unchanged |  
 Sd | SD | ✅ Unchanged |  
@@ -639,141 +678,73 @@ Select | Select | ✅ Unchanged |  
 Selection | Selection | ✅ Unchanged |  
 Semantics | Semantics | ✅ Unchanged |  
 Send | Send | ✅ Unchanged |  
-  | Sensor | 🌟 New |  
-  | SensorLocked | 🌟 New |  
-  | SensorOff | 🌟 New |  
 Server | Server | ✅ Unchanged |  
 ServerCluster | ServerCluster | ✅ Unchanged |  
 Servers | Servers | ✅ Unchanged |  
 ServicePlay | ServicePlay | ✅ Unchanged |  
 Services | Services | ✅ Unchanged |  
-  | Settings | 🌟 New |  
-SettingsOption |   | 🔁 Remapped | Settings
-Share | Share | ✅ Unchanged |  
-ShareOption |   | 🔁 Remapped | Share
-ShareRounded |   | 🔁 Remapped | Share
+Share | Share | ✅ Unchanged | 
 Shield | Shield | ✅ Unchanged |  
-  | ShieldCheck | 🌟 New |  
-  | ShieldEmergency | 🌟 New |  
 ShieldSecurity | ShieldSecurity | ✅ Unchanged |  
-  | ShieldUnsecure | 🌟 New |  
 Shift | Shift | ✅ Unchanged |  
 Shop | Shop | ✅ Unchanged |  
 Sidebar | Sidebar | ✅ Unchanged |  
-Sign | Sign | ✅ Unchanged |  
-Skype |   | ⚠️ Deprecated - Logo |  
-Slack |   | ⚠️ Deprecated - Logo |  
-Snapchat |   | ⚠️ Deprecated - Logo |  
-Solaris |   | ⚠️ Deprecated - Logo |  
-Sort |   | ⚠️ Deprecated - Glyph |  
-Soundcloud |   | ⚠️ Deprecated - Logo |  
+Sign | Sign | ✅ Unchanged |   
 Spa | Spa | ✅ Unchanged |  
-Spectrum |   | ⚠️ Deprecated - Logo |  
 Split | Split | ✅ Unchanged |  
-Splits | Splits | ✅ Unchanged |  
-Spotify |   | ⚠️ Deprecated - Logo |  
-Square |   | ⚠️ Deprecated - Logo |  
-StackOverflow |   | ⚠️ Deprecated - Logo |  
+Splits | Splits | ✅ Unchanged |
 Stakeholder | Stakeholder | ✅ Unchanged |  
-Star | Star | 🔁 Remapped | StarFill
-  | StarFill | 🌟 New |  
 StarHalf | StarHalf | ✅ Unchanged |  
-  | StarHalfFill | 🌟 New |  
-StarOutline |   | 🔁 Remapped | Star
 StatusCritical | StatusCritical | ✅ Unchanged |  
-StatusCriticalSmall |   | 🔁 Remapped | StatusCritical
 StatusDisabled | StatusDisabled | ✅ Unchanged |  
-StatusDisabledSmall |   | 🔁 Remapped | StatusDisabled
 StatusGood | StatusGood | ✅ Unchanged |  
-StatusGoodSmall |   | 🔁 Remapped | StatusGood
 StatusInfo | StatusInfo | ✅ Unchanged |  
-StatusInfoSmall |   | 🔁 Remapped | StatusInfo
-StatusPlaceholder |   | ⚠️ Deprecated - Glyph |  
-StatusPlaceholderSmall |   | ⚠️ Deprecated - Glyph |  
 StatusUnknown | StatusUnknown | ✅ Unchanged |  
-StatusUnknownSmall |   | 🔁 Remapped | StatusUnknown
 StatusWarning | StatusWarning | ✅ Unchanged |  
-StatusWarningSmall |   | 🔁 Remapped | StatusWarning
 Steps | Steps | ✅ Unchanged |  
-StepsOption |   | 🔁 Remapped | Steps
 Stop | Stop | ✅ Unchanged |  
 StopFill | StopFill | ✅ Unchanged |  
 Storage | Storage | ✅ Unchanged |  
 StreetView | StreetView | ✅ Unchanged |  
-StrikeThrough |   | ⚠️ Deprecated - Glyph |  
-Stripe |   | ⚠️ Deprecated - Logo |  
-Subscript |   | ⚠️ Deprecated - Glyph |  
 Subtract | Subtract | ✅ Unchanged |  
-SubtractCircle |   | 🔁 Remapped | Subtract
 Sun | Sun | ✅ Unchanged |  
-Superscript |   | ⚠️ Deprecated - Glyph |  
 Support | Support | ✅ Unchanged |  
-Suse |   | ⚠️ Deprecated - Logo |  
-Swift |   | ⚠️ Deprecated - Logo |  
 Swim | Swim | ✅ Unchanged |  
 Switch | Switch | ✅ Unchanged |  
 Sync | Sync | ✅ Unchanged |  
 System | System | ✅ Unchanged |  
 Table | Table | ✅ Unchanged |  
 TableAdd | TableAdd | ✅ Unchanged |  
-  | TableAddColumn | 🌟 New |  
-  | TableSearch | 🌟 New |  
 Tag | Tag | ✅ Unchanged |  
 Tape | Tape | ✅ Unchanged |  
-TapeOption |   | 🔁 Remapped | Tape
 Target | Target | ✅ Unchanged |  
 Task | Task | ✅ Unchanged |  
-Tasks |   | 🔁 Remapped | Progress
 Technology | Technology | ✅ Unchanged |  
-  | Temperature | 🌟 New |  
 Template | Template | ✅ Unchanged |  
-Terminal |   | 🔁 Remapped | Console
 Test | Test | ✅ Unchanged |  
 TestDesktop | TestDesktop | ✅ Unchanged |  
-TextAlignCenter |   | ⚠️ Deprecated - Glyph |  
-TextAlignFull |   | ⚠️ Deprecated - Glyph |  
-TextAlignLeft |   | ⚠️ Deprecated - Glyph |  
-TextAlignRight |   | ⚠️ Deprecated - Glyph |  
 TextWrap | TextWrap | ✅ Unchanged |  
-  | Theme | 🌟 New |  
-Threads |   | ⚠️ Deprecated - Logo |  
 Threats | Threats | ✅ Unchanged |  
 ThreeD | ThreeD | ✅ Unchanged |  
 ThreeDffects | ThreeDffects | ✅ Unchanged |  
-Ticket | Ticket | ✅ Unchanged |  
-Tiktok |   | ⚠️ Deprecated - Logo |  
+Ticket | Ticket | ✅ Unchanged | 
 Time | Time | ✅ Unchanged |  
-Tip |   | 🔁 Remapped | ToolTip
-Toast |   | ⚠️ Deprecated - Glyph |  
 Tools | Tools | ✅ Unchanged |  
 Tooltip | Tooltip | ✅ Unchanged |  
-TopCorner |   | ⚠️ Deprecated - Glyph |  
 Train | Train | ✅ Unchanged |  
 Transaction | Transaction | ✅ Unchanged |  
 Trash | Trash | ✅ Unchanged |  
-Tree | Tree | 🔁 Remapped | TreeNode
-  | TreeNode | 🌟 New |  
-TreeOption |   | 🔁 Remapped | Tree
 Trigger | Trigger | ✅ Unchanged |  
 Trophy | Trophy | ✅ Unchanged |  
-Troubleshoot |   | 🔁 Remapped | Tools
 Tty | Tty | ✅ Unchanged |  
-Tumblr |   | ⚠️ Deprecated - Logo |  
-Turbolinux |   | ⚠️ Deprecated - Logo |  
-Twitch |   | ⚠️ Deprecated - Logo |  
-Twitter |   | ⚠️ Deprecated - Logo |  
-Ubuntu |   | ⚠️ Deprecated - Logo |  
-Underline |   | ⚠️ Deprecated - Glyph |  
 Undo | Undo | ✅ Unchanged |  
 Unlink | Unlink | ✅ Unchanged |  
 Unlock | Unlock | ✅ Unchanged |  
-UnorderedList |   | 🔁 Remapped | ListUnordered
 Unsorted | Unsorted | ✅ Unchanged |  
 Up | Up | ✅ Unchanged |  
 Update | Update | ✅ Unchanged |  
 Upgrade | Upgrade | ✅ Unchanged |  
 Upload | Upload | ✅ Unchanged |  
-UploadOption |   | 🔁 Remapped | Upload
 UsbKey | UsbKey | ✅ Unchanged |  
 User | User | ✅ Unchanged |  
 UserAdd | UserAdd | ✅ Unchanged |  
@@ -786,7 +757,33 @@ UserPolice | UserPolice | ✅ Unchanged |  
 UserSettings | UserSettings | ✅ Unchanged |  
 UserWorker | UserWorker | ✅ Unchanged |  
 Validate | Validate | ✅ Unchanged |  
-Vend | Vend | ✅ Unchanged |  
+Vend | Vend | ✅ Unchanged |   
+
+
+
+
+Legacy Name | New Name | Status | Remap Name
+-- | -- | -- | --
+StrikeThrough |   | ⚠️ Deprecated - Glyph |  
+Stripe |   | ⚠️ Deprecated - Logo |  
+Subscript |   | ⚠️ Deprecated - Glyph |  
+Superscript |   | ⚠️ Deprecated - Glyph |  
+Suse |   | ⚠️ Deprecated - Logo |  
+Swift |   | ⚠️ Deprecated - Logo |  
+TextAlignCenter |   | ⚠️ Deprecated - Glyph |  
+TextAlignFull |   | ⚠️ Deprecated - Glyph |  
+TextAlignLeft |   | ⚠️ Deprecated - Glyph |  
+TextAlignRight |   | ⚠️ Deprecated - Glyph |  
+Threads |   | ⚠️ Deprecated - Logo |  
+Tiktok |   | ⚠️ Deprecated - Logo |  
+Toast |   | ⚠️ Deprecated - Glyph | 
+TopCorner |   | ⚠️ Deprecated - Glyph |   
+Tumblr |   | ⚠️ Deprecated - Logo |  
+Turbolinux |   | ⚠️ Deprecated - Logo |  
+Twitch |   | ⚠️ Deprecated - Logo |  
+Twitter |   | ⚠️ Deprecated - Logo |  
+Ubuntu |   | ⚠️ Deprecated - Logo |  
+Underline |   | ⚠️ Deprecated - Glyph |  
 Venmo |   | ⚠️ Deprecated - Logo |  
 Video | Video | ✅ Unchanged |  
 View | View | ✅ Unchanged |  
