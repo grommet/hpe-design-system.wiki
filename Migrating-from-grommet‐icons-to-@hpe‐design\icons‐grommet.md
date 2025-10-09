@@ -278,41 +278,41 @@ VolumeControl | Dial
 #### Glyphs
 ⚠️ 
 
-Legacy Name | New Name | Status | Remap Name
--- | -- | -- | --
-BlockQuote |   | ⚠️ Deprecated - Glyph |  
-Bold |   | ⚠️ Deprecated - Glyph |  
-BottomCorner |   | ⚠️ Deprecated - Glyph |  
-Capacity |   | ⚠️ Deprecated - Glyph |  
-Centos |   | ⚠️ Deprecated - Logo |  
-Checkbox |   | ⚠️ Deprecated - Glyph |  
-CheckboxSelected |   | ⚠️ Deprecated - Glyph | 
-Css3 |   | ⚠️ Deprecated - Glyph |  
-Emoji |   | ⚠️ Deprecated - Glyph |   
-Fireball |   | ⚠️ Deprecated - Glyph |  
-Gremlin |   | ⚠️ Deprecated - Glyph |  
-Html5 |   | ⚠️ Deprecated - Glyph |  
-Italic |   | ⚠️ Deprecated - Glyph |  
-Java |   | ⚠️ Deprecated - Glyph |  
-Js |   | ⚠️ Deprecated - Glyph |  
-Monospace |   | ⚠️ Deprecated - Glyph | 
-Sort |   | ⚠️ Deprecated - Glyph | 
-ScheduleNew |   | ⚠️ Deprecated - Glyph |  
-SchedulePlay |   | ⚠️ Deprecated - Glyph |  
-Schedules |   | ⚠️ Deprecated - Glyph |   
-StatusPlaceholder |   | ⚠️ Deprecated - Glyph |  
-StatusPlaceholderSmall |   | ⚠️ Deprecated - Glyph | 
-StrikeThrough |   | ⚠️ Deprecated - Glyph |  
-Stripe |   | ⚠️ Deprecated - Logo |  
-Subscript |   | ⚠️ Deprecated - Glyph |  
-Superscript |   | ⚠️ Deprecated - Glyph |    
-TextAlignCenter |   | ⚠️ Deprecated - Glyph |  
-TextAlignFull |   | ⚠️ Deprecated - Glyph |  
-TextAlignLeft |   | ⚠️ Deprecated - Glyph |  
-TextAlignRight |   | ⚠️ Deprecated - Glyph |  
-Toast |   | ⚠️ Deprecated - Glyph | 
-TopCorner |   | ⚠️ Deprecated - Glyph |  
-Underline |   | ⚠️ Deprecated - Glyph |  
+Legacy Name | New Name 
+-- | -- 
+BlockQuote | --
+Bold | --
+BottomCorner | --
+Capacity | --
+Centos | --
+Checkbox | --
+CheckboxSelected | --
+Css3 | --
+Emoji | --
+Fireball | --
+Gremlin | --
+Html5 | --
+Italic | --
+Java | --
+Js | --
+Monospace | --
+Sort | --
+ScheduleNew | --
+SchedulePlay | --
+Schedules | --
+StatusPlaceholder | --
+StatusPlaceholderSmall | --
+StrikeThrough | --
+Stripe | --
+Subscript | --
+Superscript | --
+TextAlignCenter | --
+TextAlignFull | --
+TextAlignLeft | --
+TextAlignRight | --
+Toast | --
+TopCorner | --
+Underline | --
 
 #### Logos
 
