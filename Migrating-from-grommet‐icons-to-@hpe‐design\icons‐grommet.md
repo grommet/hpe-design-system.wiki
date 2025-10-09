@@ -140,23 +140,25 @@ Legacy name | New name
 -- | Mode 
 -- | Meeting 
 -- | NetworkSwitch 
-  | Progress | 🌟 New |  
-  | RestroomUnisex | 🌟 New |  
-  | Right | 🌟 New |  
-  | Sensor | 🌟 New |  
-  | SensorLocked | 🌟 New |  
-  | SensorOff | 🌟 New |  
-  | Settings | 🌟 New |  
-  | ShieldCheck | 🌟 New |  
-  | ShieldEmergency | 🌟 New |  
-  | ShieldUnsecure | 🌟 New |  
-  | StarFill | 🌟 New |  
-  | StarHalfFill | 🌟 New |   
-  | TableAddColumn | 🌟 New |  
-  | TableSearch | 🌟 New |  
-  | Temperature | 🌟 New |  
-  | Theme | 🌟 New |  
-  | TreeNode | 🌟 New |  
+-- | Progress
+-- | RestroomUnisex
+-- | Right
+-- | Sensor
+-- | SensorLocked
+-- | SensorOff
+-- | Settings
+-- | ShieldCheck
+-- | ShieldEmergency
+-- | ShieldUnsecure
+-- | StarFill
+-- | StarHalfFill
+-- | TableAddColumn
+-- | TableSearch
+-- | Temperature
+-- | Theme
+-- | TreeNode
+-- | WifiLocked
+-- | WifiOff 
 
 
 ### Remapped
@@ -264,6 +266,8 @@ TreeOption |   | 🔁 Remapped | Tree
 Troubleshoot |   | 🔁 Remapped | Tools
 UnorderedList |   | 🔁 Remapped | ListUnordered
 UploadOption |   | 🔁 Remapped | Upload
+VolumeControl |   | 🔁 Remapped | Dial
+
 
 
 ### Deprecated
@@ -380,6 +384,41 @@ Schedules |   | ⚠️ Deprecated - Glyph |  
 Sco |   | ⚠️ Deprecated - Logo |  
 StatusPlaceholder |   | ⚠️ Deprecated - Glyph |  
 StatusPlaceholderSmall |   | ⚠️ Deprecated - Glyph | 
+StrikeThrough |   | ⚠️ Deprecated - Glyph |  
+Stripe |   | ⚠️ Deprecated - Logo |  
+Subscript |   | ⚠️ Deprecated - Glyph |  
+Superscript |   | ⚠️ Deprecated - Glyph |  
+Suse |   | ⚠️ Deprecated - Logo |  
+Swift |   | ⚠️ Deprecated - Logo |  
+TextAlignCenter |   | ⚠️ Deprecated - Glyph |  
+TextAlignFull |   | ⚠️ Deprecated - Glyph |  
+TextAlignLeft |   | ⚠️ Deprecated - Glyph |  
+TextAlignRight |   | ⚠️ Deprecated - Glyph |  
+Threads |   | ⚠️ Deprecated - Logo |  
+Tiktok |   | ⚠️ Deprecated - Logo |  
+Toast |   | ⚠️ Deprecated - Glyph | 
+TopCorner |   | ⚠️ Deprecated - Glyph |   
+Tumblr |   | ⚠️ Deprecated - Logo |  
+Turbolinux |   | ⚠️ Deprecated - Logo |  
+Twitch |   | ⚠️ Deprecated - Logo |  
+Twitter |   | ⚠️ Deprecated - Logo |  
+Ubuntu |   | ⚠️ Deprecated - Logo |  
+Underline |   | ⚠️ Deprecated - Glyph |  
+Venmo |   | ⚠️ Deprecated - Logo |  
+Vimeo |   | ⚠️ Deprecated - Logo |  
+Visa |   | ⚠️ Deprecated - Logo |  
+Vmware |   | ⚠️ Deprecated - Logo |
+WeChat |   | ⚠️ Deprecated - Logo |  
+WhatsApp |   | ⚠️ Deprecated - Logo |  
+Windows |   | ⚠️ Deprecated - Logo |  
+WindowsLegacy |   | ⚠️ Deprecated - Logo |  
+Wordpress |   | ⚠️ Deprecated - Logo |  
+X |   | ⚠️ Deprecated - Logo |  
+Xing |   | ⚠️ Deprecated - Logo |  
+Youtube |   | ⚠️ Deprecated - Logo |  
+Zoom |   | ⚠️ Deprecated - Logo |  
+
+
 
 ### Unchanged
 
@@ -758,66 +797,31 @@ UserSettings | UserSettings | ✅ Unchanged |  
 UserWorker | UserWorker | ✅ Unchanged |  
 Validate | Validate | ✅ Unchanged |  
 Vend | Vend | ✅ Unchanged |   
-
-
-
-
-Legacy Name | New Name | Status | Remap Name
--- | -- | -- | --
-StrikeThrough |   | ⚠️ Deprecated - Glyph |  
-Stripe |   | ⚠️ Deprecated - Logo |  
-Subscript |   | ⚠️ Deprecated - Glyph |  
-Superscript |   | ⚠️ Deprecated - Glyph |  
-Suse |   | ⚠️ Deprecated - Logo |  
-Swift |   | ⚠️ Deprecated - Logo |  
-TextAlignCenter |   | ⚠️ Deprecated - Glyph |  
-TextAlignFull |   | ⚠️ Deprecated - Glyph |  
-TextAlignLeft |   | ⚠️ Deprecated - Glyph |  
-TextAlignRight |   | ⚠️ Deprecated - Glyph |  
-Threads |   | ⚠️ Deprecated - Logo |  
-Tiktok |   | ⚠️ Deprecated - Logo |  
-Toast |   | ⚠️ Deprecated - Glyph | 
-TopCorner |   | ⚠️ Deprecated - Glyph |   
-Tumblr |   | ⚠️ Deprecated - Logo |  
-Turbolinux |   | ⚠️ Deprecated - Logo |  
-Twitch |   | ⚠️ Deprecated - Logo |  
-Twitter |   | ⚠️ Deprecated - Logo |  
-Ubuntu |   | ⚠️ Deprecated - Logo |  
-Underline |   | ⚠️ Deprecated - Glyph |  
-Venmo |   | ⚠️ Deprecated - Logo |  
 Video | Video | ✅ Unchanged |  
 View | View | ✅ Unchanged |  
-Vimeo |   | ⚠️ Deprecated - Logo |  
 VirtualMachine | VirtualMachine | ✅ Unchanged |  
 VirtualStorage | VirtualStorage | ✅ Unchanged |  
-Visa |   | ⚠️ Deprecated - Logo |  
-VmMaintenance | VMMaintenance | ✅ Unchanged |  
-Vmware |   | ⚠️ Deprecated - Logo |  
+VmMaintenance | VMMaintenance | ✅ Unchanged |    
 Volume | Volume | ✅ Unchanged |  
-VolumeControl |   | 🔁 Remapped | Dial
 VolumeLow | VolumeLow | ✅ Unchanged |  
 VolumeMute | VolumeMute | ✅ Unchanged |  
 Vulnerability | Vulnerability | ✅ Unchanged |  
 Waypoint | Waypoint | ✅ Unchanged |  
 Webcam | Webcam | ✅ Unchanged |  
-WeChat |   | ⚠️ Deprecated - Logo |  
-WhatsApp |   | ⚠️ Deprecated - Logo |  
 Wheelchair | Wheelchair | ✅ Unchanged |  
 WheelchairActive | WheelchairActive | ✅ Unchanged |  
 Wifi | Wifi | ✅ Unchanged |  
-  | WifiLocked | 🌟 New |  
 WifiLow | WifiLow | ✅ Unchanged |  
 WifiMedium | WifiMedium | ✅ Unchanged |  
 WifiNone | WifiNone | ✅ Unchanged |  
-  | WifiOff | 🌟 New |  
-Windows |   | ⚠️ Deprecated - Logo |  
-WindowsLegacy |   | ⚠️ Deprecated - Logo |  
-Wordpress |   | ⚠️ Deprecated - Logo |  
 Workshop | Workshop | ✅ Unchanged |  
-X |   | ⚠️ Deprecated - Logo |  
-Xing |   | ⚠️ Deprecated - Logo |  
 Yoga | Yoga | ✅ Unchanged |  
-Youtube |   | ⚠️ Deprecated - Logo |  
-Zoom |   | ⚠️ Deprecated - Logo |  
 ZoomIn | ZoomIn | ✅ Unchanged |  
 ZoomOut | ZoomOut | ✅ Unchanged |  
+
+
+Legacy Name | New Name | Status | Remap Name
+-- | -- | -- | --
+
+
+
