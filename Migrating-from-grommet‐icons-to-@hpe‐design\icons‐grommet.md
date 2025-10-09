@@ -435,405 +435,403 @@ Zoom | --
 ### Unchanged
 
 ✅ 
-Legacy Name | New Name | Status | Remap Name
--- | -- | -- | --
-Accessibility | Accessibility | ✅ Unchanged |  
-Achievement | Achievement | ✅ Unchanged |  
-Actions | Actions | ✅ Unchanged |  
-Ad | Ad | ✅ Unchanged |  
-Add | Add | ✅ Unchanged |  
-Aed | Aed | ✅ Unchanged |  
-Aggregate | Aggregate | ✅ Unchanged |  
-Aid | Aid | ✅ Unchanged |  
-Alarm | Alarm | ✅ Unchanged |  
-Alert | Alert | ✅ Unchanged |  
-Analytics | Analytics | ✅ Unchanged |  
-Anchor | Anchor | ✅ Unchanged |  
-Announce | Announce | ✅ Unchanged |  
-Apps | Apps | ✅ Unchanged |  
-Archive | Archive | ✅ Unchanged |  
-Article | Article | ✅ Unchanged |  
-Ascend | Ascend | ✅ Unchanged |  
-Ascending | Ascending | ✅ Unchanged |  
-AssistListening | AssistListening | ✅ Unchanged |  
-Atm | Atm | ✅ Unchanged |  
-Attachment | Attachment | ✅ Unchanged |  
-Attraction | Attraction | ✅ Unchanged |  
-Baby | Baby | ✅ Unchanged |  
-BackTen | BackTen | ✅ Unchanged |  
-Bar | Bar | ✅ Unchanged |  
-Beacon | Beacon | ✅ Unchanged |  
-Bike | Bike | ✅ Unchanged |  
-BladesHorizontal | BladesHorizontal | ✅ Unchanged |  
-BladesVertical | BladesVertical | ✅ Unchanged |  
-Blog | Blog | ✅ Unchanged |  
-Bluetooth | Bluetooth | ✅ Unchanged |  
-Book | Book | ✅ Unchanged |  
-Bookmark | Bookmark | ✅ Unchanged |  
-Braille | Braille | ✅ Unchanged |  
-Briefcase | Briefcase | ✅ Unchanged |  
-Brush | Brush | ✅ Unchanged |  
-Bucket | Bucket | ✅ Unchanged |  
-Bug | Bug | ✅ Unchanged |  
-Bundle | Bundle | ✅ Unchanged |  
-Bus | Bus | ✅ Unchanged |  
-BusinessService | BusinessService | ✅ Unchanged |  
-Cafeteria | Cafeteria | ✅ Unchanged |  
-Calculator | Calculator | ✅ Unchanged |  
-Calendar | Calendar | ✅ Unchanged |  
-Camera | Camera | ✅ Unchanged |  
-Car | Car | ✅ Unchanged |  
-CaretDown | CaretDown | ✅ Unchanged |  
-CaretUp | CaretUp | ✅ Unchanged |  
-Cart | Cart | ✅ Unchanged |  
-Catalog | Catalog | ✅ Unchanged |  
-Certificate | Certificate | ✅ Unchanged |  
-Channel | Channel | ✅ Unchanged |  
-ChapterAdd | ChapterAdd | ✅ Unchanged |  
-ChapterNext | ChapterNext | ✅ Unchanged |  
-ChapterPrevious | ChapterPrevious | ✅ Unchanged |  
-Chat | Chat | ✅ Unchanged |  
-Checkmark | Checkmark | ✅ Unchanged |  
-Clear | Clear | ✅ Unchanged |  
-Clipboard | Clipboard | ✅ Unchanged |  
-Clock | Clock | ✅ Unchanged |  
-Clone | Clone | ✅ Unchanged |  
-Close | Close | ✅ Unchanged |  
-ClosedCaption | ClosedCaption | ✅ Unchanged |  
-Cloud | Cloud | ✅ Unchanged |  
-CloudComputer | CloudComputer | ✅ Unchanged |  
-CloudDownload | CloudDownload | ✅ Unchanged |  
-CloudSoftware | CloudSoftware | ✅ Unchanged |  
-CloudUpload | CloudUpload | ✅ Unchanged |  
-Cluster | Cluster | ✅ Unchanged |  
-CoatCheck | CoatCheck | ✅ Unchanged |  
-Code | Code | ✅ Unchanged |  
-Coffee | Coffee | ✅ Unchanged |  
-Columns | Columns | ✅ Unchanged |  
-Command | Command | ✅ Unchanged |  
-Compare | Compare | ✅ Unchanged |  
-Compass | Compass | ✅ Unchanged |  
-Compliance | Compliance | ✅ Unchanged |  
-Configure | Configure | ✅ Unchanged |  
-Connect | Connect | ✅ Unchanged |  
-Connectivity | Connectivity | ✅ Unchanged |  
-Console | Console | ✅ Unchanged |  
-Contact | Contact | ✅ Unchanged |  
-Contract | Contract | ✅ Unchanged |  
-Copy | Copy | ✅ Unchanged |  
-Cpu | Cpu | ✅ Unchanged |  
-CreditCard | CreditCard | ✅ Unchanged |  
-Cube | Cube | ✅ Unchanged |  
-Cubes | Cubes | ✅ Unchanged |  
-Currency | Currency | ✅ Unchanged |  
-Cursor | Cursor | ✅ Unchanged |  
-Cut | Cut | ✅ Unchanged |  
-Cycle | Cycle | ✅ Unchanged |  
-Dashboard | Dashboard | ✅ Unchanged |  
-Database | Database | ✅ Unchanged |  
-Deliver | Deliver | ✅ Unchanged |  
-Deploy | Deploy | ✅ Unchanged |  
-Descend | Descend | ✅ Unchanged |  
-Descending | Descending | ✅ Unchanged |  
-Desktop | Desktop | ✅ Unchanged |  
-Detach | Detach | ✅ Unchanged |  
-Device | Device | ✅ Unchanged |  
-Diamond | Diamond | ✅ Unchanged |  
-Directions | Directions | ✅ Unchanged |  
-Disc | Disc | ✅ Unchanged |  
-Dislike | Dislike | ✅ Unchanged |  
-DislikeFill | DislikeFill | ✅ Unchanged |  
-Document | Document | ✅ Unchanged |  
-DocumentCloud | DocumentCloud | ✅ Unchanged |  
-DocumentConfig | DocumentConfig | ✅ Unchanged |  
-DocumentCsv | DocumentCsv | ✅ Unchanged |  
-DocumentDownload | DocumentDownload | ✅ Unchanged |  
-DocumentExcel | DocumentExcel | ✅ Unchanged |  
-DocumentImage | DocumentImage | ✅ Unchanged |  
-DocumentLocked | DocumentLocked | ✅ Unchanged |  
-DocumentMissing | DocumentMissing | ✅ Unchanged |  
-DocumentNotes | DocumentNotes | ✅ Unchanged |  
-DocumentOutlook | DocumentOutlook | ✅ Unchanged |  
-DocumentPdf | DocumentPdf | ✅ Unchanged |  
-DocumentPerformance | DocumentPerformance | ✅ Unchanged |  
-DocumentPpt | DocumentPpt | ✅ Unchanged |  
-DocumentRtf | DocumentRtf | ✅ Unchanged |  
-DocumentSound | DocumentSound | ✅ Unchanged |  
-DocumentStore | DocumentStore | ✅ Unchanged |  
-DocumentTest | DocumentTest | ✅ Unchanged |  
-DocumentText | DocumentText | ✅ Unchanged |  
-DocumentThreat | DocumentThreat | ✅ Unchanged |  
-DocumentTime | DocumentTime | ✅ Unchanged |  
-DocumentTransfer | DocumentTransfer | ✅ Unchanged |  
-DocumentTxt | DocumentTxt | ✅ Unchanged |  
-DocumentUpdate | DocumentUpdate | ✅ Unchanged |  
-DocumentUpload | DocumentUpload | ✅ Unchanged |  
-DocumentUser | DocumentUser | ✅ Unchanged |  
-DocumentVerified | DocumentVerified | ✅ Unchanged |  
-DocumentVideo | DocumentVideo | ✅ Unchanged |  
-DocumentWindows | DocumentWindows | ✅ Unchanged |  
-DocumentWord | DocumentWord | ✅ Unchanged |  
-DocumentZip | DocumentZip | ✅ Unchanged |  
-Domain | Domain | ✅ Unchanged |  
-Down | Down | ✅ Unchanged |  
-Download | Download | ✅ Unchanged |  
-Drag | Drag | ✅ Unchanged |  
-DriveCage | DriveCage | ✅ Unchanged |  
-Duplicate | Duplicate | ✅ Unchanged |  
-Edit | Edit | ✅ Unchanged |  
-Eject | Eject | ✅ Unchanged |  
-Elevator | Elevator | ✅ Unchanged |  
-Emergency | Emergency | ✅ Unchanged |  
-Erase | Erase | ✅ Unchanged |  
-Escalator | Escalator | ✅ Unchanged |  
-Expand | Expand | ✅ Unchanged |  
-Fan | Fan | ✅ Unchanged |  
-FastForward | FastForward | ✅ Unchanged |  
-Favorite | Favorite | ✅ Unchanged |  
-Filter | Filter | ✅ Unchanged |  
-FingerPrint | FingerPrint | ✅ Unchanged |  
-Firewall | Firewall | ✅ Unchanged |  
-Flag | Flag | ✅ Unchanged |  
-Flows | Flows | ✅ Unchanged |  
-Folder | Folder | ✅ Unchanged |  
-FolderCycle | FolderCycle | ✅ Unchanged |  
-FolderOpen | FolderOpen | ✅ Unchanged |  
-ForwardTen | ForwardTen | ✅ Unchanged |  
-Gallery | Gallery | ✅ Unchanged |  
-Gamepad | Gamepad | ✅ Unchanged |  
-Gateway | Gateway | ✅ Unchanged |  
-Gem | Gem | ✅ Unchanged |  
-Gift | Gift | ✅ Unchanged |  
-Globe | Globe | ✅ Unchanged |  
-Grid | Grid | ✅ Unchanged |  
-Group | Group | ✅ Unchanged |  
-Grow | Grow | ✅ Unchanged |  
-Halt | Halt | ✅ Unchanged |  
-Help | Help | ✅ Unchanged |  
-HelpBook | HelpBook | ✅ Unchanged |  
-Hide | Hide | ✅ Unchanged |  
-History | History | ✅ Unchanged |  
-Home | Home | ✅ Unchanged |  
-Host | Host | ✅ Unchanged |  
-HostMaintenance | HostMaintenance | ✅ Unchanged |  
-IceCream | IceCream | ✅ Unchanged |  
-Image | Image | ✅ Unchanged |  
-Impact | Impact | ✅ Unchanged |  
-Inbox | Inbox | ✅ Unchanged |  
-Info | Info | ✅ Unchanged |  
-Inherit | Inherit | ✅ Unchanged |  
-InProgress | InProgress | ✅ Unchanged |  
-Insecure | Insecure | ✅ Unchanged |  
-Inspect | Inspect | ✅ Unchanged |  
-Install | Install | ✅ Unchanged |  
-Integration | Integration | ✅ Unchanged |  
-Iteration | Iteration | ✅ Unchanged |  
-Key | Key | ✅ Unchanged |  
-Keyboard | Keyboard | ✅ Unchanged |  
-Language | Language | ✅ Unchanged |  
-Layer | Layer | ✅ Unchanged |  
-Like | Like | ✅ Unchanged |  
-LikeFill | LikeFill | ✅ Unchanged |  
-Link | Link | ✅ Unchanged |  
-LinkBottom | LinkBottom | ✅ Unchanged |  
-LinkNext | LinkNext | ✅ Unchanged |  
-LinkTop | LinkTop | ✅ Unchanged |  
-List | List | ✅ Unchanged |  
-Local | Local | ✅ Unchanged |  
-Location | Location | ✅ Unchanged |  
-LocationPin | LocationPin | ✅ Unchanged |  
-Lock | Lock | ✅ Unchanged |  
-Login | Login | ✅ Unchanged |  
-Logout | Logout | ✅ Unchanged |  
-Lounge | Lounge | ✅ Unchanged |  
-Magic | Magic | ✅ Unchanged |  
-Mail | Mail | ✅ Unchanged |  
-Manual | Manual | ✅ Unchanged |  
-Map | Map | ✅ Unchanged |  
-Memory | Memory | ✅ Unchanged |  
-Menu | Menu | ✅ Unchanged |  
-Microphone | Microphone | ✅ Unchanged |  
-Money | Money | ✅ Unchanged |  
-Monitor | Monitor | ✅ Unchanged |  
-Moon | Moon | ✅ Unchanged |  
-More | More | ✅ Unchanged |  
-MoreVertical | MoreVertical | ✅ Unchanged |  
-Mouse | Mouse | ✅ Unchanged |  
-Multimedia | Multimedia | ✅ Unchanged |  
-Multiple | Multiple | ✅ Unchanged |  
-Music | Music | ✅ Unchanged |  
-Navigate | Navigate | ✅ Unchanged |  
-Network | Network | ✅ Unchanged |  
-NetworkDrive | NetworkDrive | ✅ Unchanged |  
-New | New | ✅ Unchanged |  
-NewWindow | NewWindow | ✅ Unchanged |  
-Nodes | Nodes | ✅ Unchanged |  
-Note | Note | ✅ Unchanged |  
-Notes | Notes | ✅ Unchanged |  
-Notification | Notification | ✅ Unchanged |   
-ObjectGroup | ObjectGroup | ✅ Unchanged |  
-ObjectUngroup | ObjectUngroup | ✅ Unchanged |  
-OfflineStorage | OfflineStorage | ✅ Unchanged |  
-Optimize | Optimize | ✅ Unchanged |  
-Organization | Organization | ✅ Unchanged |  
-Overview | Overview | ✅ Unchanged |  
-Package | Package | ✅ Unchanged |  
-Paint | Paint | ✅ Unchanged |  
-Pan | Pan | ✅ Unchanged |  
-Pause | Pause | ✅ Unchanged |  
-PauseFill | PauseFill | ✅ Unchanged |  
-Performance | Performance | ✅ Unchanged |  
-PersonalComputer | PersonalComputer | ✅ Unchanged |  
-Phone | Phone | ✅ Unchanged |  
-PhoneFlip | PhoneFlip | ✅ Unchanged |  
-PhoneHorizontal | PhoneHorizontal | ✅ Unchanged |  
-PhoneVertical | PhoneVertical | ✅ Unchanged |  
-Pin | Pin | ✅ Unchanged |  
-Play | Play | ✅ Unchanged |  
-PlayFill | PlayFill | ✅ Unchanged |  
-Power | Power | ✅ Unchanged |  
-PowerCycle | PowerCycle | ✅ Unchanged |  
-PowerForceShutdown | PowerForceShutdown | ✅ Unchanged |  
-PowerReset | PowerReset | ✅ Unchanged |  
-Print | Print | ✅ Unchanged |  
-Projects | Projects | ✅ Unchanged |  
-Qr | Qr | ✅ Unchanged |  
-Redo | Redo | ✅ Unchanged |  
-Refresh | Refresh | ✅ Unchanged |  
-Resources | Resources | ✅ Unchanged |  
-Restaurant | Restaurant | ✅ Unchanged |  
-Restroom | Restroom | ✅ Unchanged |  
-RestroomMen | RestroomMen | ✅ Unchanged |  
-RestroomWomen | RestroomWomen | ✅ Unchanged |  
-Resume | Resume | ✅ Unchanged |  
-Return | Return | ✅ Unchanged |  
-Revert | Revert | ✅ Unchanged |  
-Rewind | Rewind | ✅ Unchanged |  
-Risk | Risk | ✅ Unchanged |  
-Robot | Robot | ✅ Unchanged |  
-RotateLeft | RotateLeft | ✅ Unchanged |  
-RotateRight | RotateRight | ✅ Unchanged |  
-Rss | Rss | ✅ Unchanged |  
-Run | Run | ✅ Unchanged |  
-Sans | Sans | ✅ Unchanged |  
-Satellite | Satellite | ✅ Unchanged |  
-Save | Save | ✅ Unchanged |  
-Scan | Scan | ✅ Unchanged |  
-Scorecard | Scorecard | ✅ Unchanged |  
-Script | Script | ✅ Unchanged |  
-Sd | SD | ✅ Unchanged |  
-Search | Search | ✅ Unchanged |  
-SearchAdvanced | SearchAdvanced | ✅ Unchanged |  
-Secure | Secure | ✅ Unchanged |  
-Select | Select | ✅ Unchanged |  
-Selection | Selection | ✅ Unchanged |  
-Semantics | Semantics | ✅ Unchanged |  
-Send | Send | ✅ Unchanged |  
-Server | Server | ✅ Unchanged |  
-ServerCluster | ServerCluster | ✅ Unchanged |  
-Servers | Servers | ✅ Unchanged |  
-ServicePlay | ServicePlay | ✅ Unchanged |  
-Services | Services | ✅ Unchanged |  
-Share | Share | ✅ Unchanged | 
-Shield | Shield | ✅ Unchanged |  
-ShieldSecurity | ShieldSecurity | ✅ Unchanged |  
-Shift | Shift | ✅ Unchanged |  
-Shop | Shop | ✅ Unchanged |  
-Sidebar | Sidebar | ✅ Unchanged |  
-Sign | Sign | ✅ Unchanged |   
-Spa | Spa | ✅ Unchanged |  
-Split | Split | ✅ Unchanged |  
-Splits | Splits | ✅ Unchanged |
-Stakeholder | Stakeholder | ✅ Unchanged |  
-StarHalf | StarHalf | ✅ Unchanged |  
-StatusCritical | StatusCritical | ✅ Unchanged |  
-StatusDisabled | StatusDisabled | ✅ Unchanged |  
-StatusGood | StatusGood | ✅ Unchanged |  
-StatusInfo | StatusInfo | ✅ Unchanged |  
-StatusUnknown | StatusUnknown | ✅ Unchanged |  
-StatusWarning | StatusWarning | ✅ Unchanged |  
-Steps | Steps | ✅ Unchanged |  
-Stop | Stop | ✅ Unchanged |  
-StopFill | StopFill | ✅ Unchanged |  
-Storage | Storage | ✅ Unchanged |  
-StreetView | StreetView | ✅ Unchanged |  
-Subtract | Subtract | ✅ Unchanged |  
-Sun | Sun | ✅ Unchanged |  
-Support | Support | ✅ Unchanged |  
-Swim | Swim | ✅ Unchanged |  
-Switch | Switch | ✅ Unchanged |  
-Sync | Sync | ✅ Unchanged |  
-System | System | ✅ Unchanged |  
-Table | Table | ✅ Unchanged |  
-TableAdd | TableAdd | ✅ Unchanged |  
-Tag | Tag | ✅ Unchanged |  
-Tape | Tape | ✅ Unchanged |  
-Target | Target | ✅ Unchanged |  
-Task | Task | ✅ Unchanged |  
-Technology | Technology | ✅ Unchanged |  
-Template | Template | ✅ Unchanged |  
-Test | Test | ✅ Unchanged |  
-TestDesktop | TestDesktop | ✅ Unchanged |  
-TextWrap | TextWrap | ✅ Unchanged |  
-Threats | Threats | ✅ Unchanged |  
-ThreeD | ThreeD | ✅ Unchanged |  
-ThreeDffects | ThreeDffects | ✅ Unchanged |  
-Ticket | Ticket | ✅ Unchanged | 
-Time | Time | ✅ Unchanged |  
-Tools | Tools | ✅ Unchanged |  
-Tooltip | Tooltip | ✅ Unchanged |  
-Train | Train | ✅ Unchanged |  
-Transaction | Transaction | ✅ Unchanged |  
-Trash | Trash | ✅ Unchanged |  
-Trigger | Trigger | ✅ Unchanged |  
-Trophy | Trophy | ✅ Unchanged |  
-Tty | Tty | ✅ Unchanged |  
-Undo | Undo | ✅ Unchanged |  
-Unlink | Unlink | ✅ Unchanged |  
-Unlock | Unlock | ✅ Unchanged |  
-Unsorted | Unsorted | ✅ Unchanged |  
-Up | Up | ✅ Unchanged |  
-Update | Update | ✅ Unchanged |  
-Upgrade | Upgrade | ✅ Unchanged |  
-Upload | Upload | ✅ Unchanged |  
-UsbKey | UsbKey | ✅ Unchanged |  
-User | User | ✅ Unchanged |  
-UserAdd | UserAdd | ✅ Unchanged |  
-UserAdmin | UserAdmin | ✅ Unchanged |  
-UserExpert | UserExpert | ✅ Unchanged |  
-UserFemale | UserFemale | ✅ Unchanged |  
-UserManager | UserManager | ✅ Unchanged |  
-UserNew | UserNew | ✅ Unchanged |  
-UserPolice | UserPolice | ✅ Unchanged |  
-UserSettings | UserSettings | ✅ Unchanged |  
-UserWorker | UserWorker | ✅ Unchanged |  
-Validate | Validate | ✅ Unchanged |  
-Vend | Vend | ✅ Unchanged |   
-Video | Video | ✅ Unchanged |  
-View | View | ✅ Unchanged |  
-VirtualMachine | VirtualMachine | ✅ Unchanged |  
-VirtualStorage | VirtualStorage | ✅ Unchanged |  
-VmMaintenance | VMMaintenance | ✅ Unchanged |    
-Volume | Volume | ✅ Unchanged |  
-VolumeLow | VolumeLow | ✅ Unchanged |  
-VolumeMute | VolumeMute | ✅ Unchanged |  
-Vulnerability | Vulnerability | ✅ Unchanged |  
-Waypoint | Waypoint | ✅ Unchanged |  
-Webcam | Webcam | ✅ Unchanged |  
-Wheelchair | Wheelchair | ✅ Unchanged |  
-WheelchairActive | WheelchairActive | ✅ Unchanged |  
-Wifi | Wifi | ✅ Unchanged |  
-WifiLow | WifiLow | ✅ Unchanged |  
-WifiMedium | WifiMedium | ✅ Unchanged |  
-WifiNone | WifiNone | ✅ Unchanged |  
-Workshop | Workshop | ✅ Unchanged |  
-Yoga | Yoga | ✅ Unchanged |  
-ZoomIn | ZoomIn | ✅ Unchanged |  
-ZoomOut | ZoomOut | ✅ Unchanged |  
+Legacy name | New name 
+-- | -- 
+Accessibility | Accessibility 
+Achievement | Achievement 
+Actions | Actions 
+Ad | Ad 
+Add | Add 
+Aed | Aed 
+Aggregate | Aggregate 
+Aid | Aid 
+Alarm | Alarm 
+Alert | Alert 
+Analytics | Analytics 
+Anchor | Anchor 
+Announce | Announce 
+Apps | Apps 
+Archive | Archive 
+Article | Article 
+Ascend | Ascend 
+Ascending | Ascending 
+AssistListening | AssistListening 
+Atm | Atm 
+Attachment | Attachment 
+Attraction | Attraction 
+Baby | Baby 
+BackTen | BackTen 
+Bar | Bar 
+Beacon | Beacon 
+Bike | Bike 
+BladesHorizontal | BladesHorizontal 
+BladesVertical | BladesVertical 
+Blog | Blog 
+Bluetooth | Bluetooth 
+Book | Book 
+Bookmark | Bookmark 
+Braille | Braille 
+Briefcase | Briefcase 
+Brush | Brush 
+Bucket | Bucket 
+Bug | Bug 
+Bundle | Bundle 
+Bus | Bus 
+BusinessService | BusinessService 
+Cafeteria | Cafeteria 
+Calculator | Calculator 
+Calendar | Calendar 
+Camera | Camera 
+Car | Car 
+CaretDown | CaretDown 
+CaretUp | CaretUp 
+Cart | Cart 
+Catalog | Catalog 
+Certificate | Certificate 
+Channel | Channel 
+ChapterAdd | ChapterAdd 
+ChapterNext | ChapterNext 
+ChapterPrevious | ChapterPrevious 
+Chat | Chat 
+Checkmark | Checkmark 
+Clear | Clear 
+Clipboard | Clipboard 
+Clock | Clock 
+Clone | Clone 
+Close | Close 
+ClosedCaption | ClosedCaption 
+Cloud | Cloud 
+CloudComputer | CloudComputer 
+CloudDownload | CloudDownload 
+CloudSoftware | CloudSoftware 
+CloudUpload | CloudUpload 
+Cluster | Cluster 
+CoatCheck | CoatCheck 
+Code | Code 
+Coffee | Coffee 
+Columns | Columns 
+Command | Command 
+Compare | Compare 
+Compass | Compass 
+Compliance | Compliance 
+Configure | Configure 
+Connect | Connect 
+Connectivity | Connectivity 
+Console | Console 
+Contact | Contact 
+Contract | Contract 
+Copy | Copy 
+Cpu | Cpu 
+CreditCard | CreditCard 
+Cube | Cube 
+Cubes | Cubes 
+Currency | Currency 
+Cursor | Cursor 
+Cut | Cut 
+Cycle | Cycle 
+Dashboard | Dashboard 
+Database | Database 
+Deliver | Deliver 
+Deploy | Deploy 
+Descend | Descend 
+Descending | Descending 
+Desktop | Desktop 
+Detach | Detach 
+Device | Device 
+Diamond | Diamond 
+Directions | Directions 
+Disc | Disc 
+Dislike | Dislike 
+DislikeFill | DislikeFill 
+Document | Document 
+DocumentCloud | DocumentCloud 
+DocumentConfig | DocumentConfig 
+DocumentCsv | DocumentCsv 
+DocumentDownload | DocumentDownload 
+DocumentExcel | DocumentExcel 
+DocumentImage | DocumentImage 
+DocumentLocked | DocumentLocked 
+DocumentMissing | DocumentMissing 
+DocumentNotes | DocumentNotes 
+DocumentOutlook | DocumentOutlook 
+DocumentPdf | DocumentPdf 
+DocumentPerformance | DocumentPerformance 
+DocumentPpt | DocumentPpt 
+DocumentRtf | DocumentRtf 
+DocumentSound | DocumentSound 
+DocumentStore | DocumentStore 
+DocumentTest | DocumentTest 
+DocumentText | DocumentText 
+DocumentThreat | DocumentThreat 
+DocumentTime | DocumentTime 
+DocumentTransfer | DocumentTransfer 
+DocumentTxt | DocumentTxt 
+DocumentUpdate | DocumentUpdate 
+DocumentUpload | DocumentUpload 
+DocumentUser | DocumentUser 
+DocumentVerified | DocumentVerified 
+DocumentVideo | DocumentVideo 
+DocumentWindows | DocumentWindows 
+DocumentWord | DocumentWord 
+DocumentZip | DocumentZip 
+Domain | Domain 
+Down | Down 
+Download | Download 
+Drag | Drag 
+DriveCage | DriveCage 
+Duplicate | Duplicate 
+Edit | Edit 
+Eject | Eject 
+Elevator | Elevator 
+Emergency | Emergency 
+Erase | Erase 
+Escalator | Escalator 
+Expand | Expand 
+Fan | Fan 
+FastForward | FastForward 
+Favorite | Favorite 
+Filter | Filter 
+FingerPrint | FingerPrint 
+Firewall | Firewall 
+Flag | Flag 
+Flows | Flows 
+Folder | Folder 
+FolderCycle | FolderCycle 
+FolderOpen | FolderOpen 
+ForwardTen | ForwardTen 
+Gallery | Gallery 
+Gamepad | Gamepad 
+Gateway | Gateway 
+Gem | Gem 
+Gift | Gift 
+Globe | Globe 
+Grid | Grid 
+Group | Group 
+Grow | Grow 
+Halt | Halt 
+Help | Help 
+HelpBook | HelpBook 
+Hide | Hide 
+History | History 
+Home | Home 
+Host | Host 
+HostMaintenance | HostMaintenance 
+IceCream | IceCream 
+Image | Image 
+Impact | Impact 
+Inbox | Inbox 
+Info | Info 
+Inherit | Inherit 
+InProgress | InProgress 
+Insecure | Insecure 
+Inspect | Inspect 
+Install | Install 
+Integration | Integration 
+Iteration | Iteration 
+Key | Key 
+Keyboard | Keyboard 
+Language | Language 
+Layer | Layer 
+Like | Like 
+LikeFill | LikeFill 
+Link | Link 
+LinkBottom | LinkBottom 
+LinkNext | LinkNext 
+LinkTop | LinkTop 
+List | List 
+Local | Local 
+Location | Location 
+LocationPin | LocationPin 
+Lock | Lock 
+Login | Login 
+Logout | Logout 
+Lounge | Lounge 
+Magic | Magic 
+Mail | Mail 
+Manual | Manual 
+Map | Map 
+Memory | Memory 
+Menu | Menu 
+Microphone | Microphone  
+Money | Money 
+Monitor | Monitor 
+Moon | Moon 
+More | More 
+MoreVertical | MoreVertical  
+Mouse | Mouse 
+Multimedia | Multimedia 
+Multiple | Multiple 
+Music | Music 
+Navigate | Navigate 
+Network | Network 
+NetworkDrive | NetworkDrive 
+New | New 
+NewWindow | NewWindow 
+Nodes | Nodes 
+Note | Note 
+Notes | Notes 
+Notification | Notification  
+ObjectGroup | ObjectGroup 
+ObjectUngroup | ObjectUngroup 
+OfflineStorage | OfflineStorage 
+Optimize | Optimize 
+Organization | Organization 
+Overview | Overview 
+Package | Package 
+Paint | Paint 
+Pan | Pan 
+Pause | Pause 
+PauseFill | PauseFill 
+Performance | Performance 
+PersonalComputer | PersonalComputer 
+Phone | Phone 
+PhoneFlip | PhoneFlip 
+PhoneHorizontal | PhoneHorizontal 
+PhoneVertical | PhoneVertical 
+Pin | Pin 
+Play | Play 
+PlayFill | PlayFill 
+Power | Power 
+PowerCycle | PowerCycle 
+PowerForceShutdown | PowerForceShutdown 
+PowerReset | PowerReset 
+Print | Print 
+Projects | Projects 
+Qr | Qr 
+Redo | Redo 
+Refresh | Refresh 
+Resources | Resources 
+Restaurant | Restaurant 
+Restroom | Restroom 
+RestroomMen | RestroomMen 
+RestroomWomen | RestroomWomen 
+Resume | Resume 
+Return | Return 
+Revert | Revert 
+Rewind | Rewind 
+Risk | Risk 
+Robot | Robot 
+RotateLeft | RotateLeft 
+RotateRight | RotateRight 
+Rss | Rss 
+Run | Run 
+Sans | Sans 
+Satellite | Satellite 
+Save | Save 
+Scan | Scan 
+Scorecard | Scorecard 
+Script | Script 
+Sd | SD 
+Search | Search 
+SearchAdvanced | SearchAdvanced 
+Secure | Secure   
+Select | Select   
+Selection | Selection 
+Semantics | Semantics 
+Send | Send 
+Server | Server 
+ServerCluster | ServerCluster 
+Servers | Servers 
+ServicePlay | ServicePlay 
+Services | Services 
+Share | Share 
+Shield | Shield 
+ShieldSecurity | ShieldSecurity 
+Shift | Shift 
+Shop | Shop 
+Sidebar | Sidebar 
+Sign | Sign 
+Spa | Spa 
+Split | Split 
+Splits | Splits 
+Stakeholder | Stakeholder 
+StarHalf | StarHalf 
+StatusCritical | StatusCritical 
+StatusDisabled | StatusDisabled 
+StatusGood | StatusGood 
+StatusInfo | StatusInfo 
+StatusUnknown | StatusUnknown 
+StatusWarning | StatusWarning 
+Steps | Steps 
+Stop | Stop 
+StopFill | StopFill 
+Storage | Storage 
+StreetView | StreetView 
+Subtract | Subtract 
+Sun | Sun 
+Support | Support 
+Swim | Swim 
+Switch | Switch 
+Sync | Sync 
+System | System 
+Table | Table 
+TableAdd | TableAdd 
+Tag | Tag 
+Tape | Tape 
+Target | Target 
+Task | Task 
+Technology | Technology 
+Template | Template 
+Test | Test 
+TestDesktop | TestDesktop 
+TextWrap | TextWrap 
+Threats | Threats 
+ThreeD | ThreeD 
+ThreeDffects | ThreeDffects 
+Ticket | Ticket  
+Time | Time 
+Tools | Tools 
+Tooltip | Tooltip 
+Train | Train 
+Transaction | Transaction 
+Trash | Trash 
+Trigger | Trigger 
+Trophy | Trophy 
+Tty | Tty 
+Undo | Undo 
+Unlink | Unlink 
+Unlock | Unlock 
+Unsorted | Unsorted 
+Up | Up 
+Update | Update 
+Upgrade | Upgrade 
+Upload | Upload 
+UsbKey | UsbKey 
+User | User 
+UserAdd | UserAdd 
+UserAdmin | UserAdmin 
+UserExpert | UserExpert 
+UserFemale | UserFemale   
+UserManager | UserManager   
+UserNew | UserNew 
+UserPolice | UserPolice 
+UserSettings | UserSettings 
+UserWorker | UserWorker 
+Validate | Validate 
+Vend | Vend 
+Video | Video 
+View | View 
+VirtualMachine | VirtualMachine 
+VirtualStorage | VirtualStorage 
+VmMaintenance | VMMaintenance 
+Volume | Volume 
+VolumeLow | VolumeLow 
+VolumeMute | VolumeMute 
+Vulnerability | Vulnerability 
+Waypoint | Waypoint 
+Webcam | Webcam 
+Wheelchair | Wheelchair 
+WheelchairActive | WheelchairActive 
+Wifi | Wifi 
+WifiLow | WifiLow 
+WifiMedium | WifiMedium 
+WifiNone | WifiNone 
+Workshop | Workshop 
+Yoga | Yoga 
+ZoomIn | ZoomIn 
+ZoomOut | ZoomOut 
 
 
-Legacy Name | New Name | Status | Remap Name
--- | -- | -- | --
 
 
 
