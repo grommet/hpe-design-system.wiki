@@ -164,111 +164,112 @@ Legacy name | New name
 
 
 ### Remapped
-Legacy Name | New Name | Status | Remap Name
+🔁
+Legacy name | New name | Status | Remap Name
 -- | -- | -- | --
-Action |   | 🔁 Remapped | Connect
-AddCircle |   | 🔁 Remapped | Add
-AidOption |   | 🔁 Remapped | Aid
-AppsRounded |   | 🔁 Remapped | Apps
-BarChart |   | 🔁 Remapped | ChartBar
-Basket |   | 🔁 Remapped | Cart
-CaretDownFill |   | 🔁 Remapped | CaretDown
-CaretLeftFill |   | 🔁 Remapped | CaretLeft
-CaretNext |   | 🔁 Remapped | CaretRight
-CaretPrevious |   | 🔁 Remapped | CaretLeft
-CaretRightFill |   | 🔁 Remapped | CaretRight
-CaretUpFill |   | 🔁 Remapped | CaretUp
-CatalogOption |   | 🔁 Remapped | Catalog
-ChatOption |   | 🔁 Remapped | ChatConversation
-CircleAlert |   | 🔁 Remapped | Alert
-CircleInformation |   | 🔁 Remapped | Info
-CirclePlay |   | 🔁 Remapped | Play
-CircleQuestion |   | 🔁 Remapped | Help
-ClearOption |   | 🔁 Remapped | Erase
-Cli |   | 🔁 Remapped | Console
-ContactInfo |   | 🔁 Remapped | Contact
-ContextualHelp |   | 🔁 Remapped | Help
-DisabledOutline |   | 🔁 Remapped | StatusDisabled
-DownloadOption |   | 🔁 Remapped | Download
-Drawer |   | 🔁 Remapped | Inbox
-EmptyCircle |   | 🔁 Remapped | CircleEmpty
-FanOption |   | 🔁 Remapped | Fan
-FlagFill |   | 🔁 Remapped | Flag
-FormAdd |   | 🔁 Remapped | Add
-FormAttachment |   | 🔁 Remapped | Attachment
-FormCalendar |   | 🔁 Remapped | Calendar
-FormCheckmark |   | 🔁 Remapped | Checkmark
-FormClock |   | 🔁 Remapped | Clock
-FormClose |   | 🔁 Remapped | Close
-FormCut |   | 🔁 Remapped | Cut
-FormDown |   | 🔁 Remapped | Down
-FormEdit |   | 🔁 Remapped | Edit
-FormFilter |   | 🔁 Remapped | Filter
-FormFolder |   | 🔁 Remapped | Folder
-FormLocation |   | 🔁 Remapped | Location
-FormLock |   | 🔁 Remapped | Lock
-FormNext |   | 🔁 Remapped | Right
-FormNextLink |   | 🔁 Remapped | LinkNext
-FormPin |   | 🔁 Remapped | Pin
-FormPrevious |   | 🔁 Remapped | Left
-FormPreviousLink |   | 🔁 Remapped | LinkPrev
-FormRefresh |   | 🔁 Remapped | Refresh
-FormSchedule |   | 🔁 Remapped | Calendar
-FormSearch |   | 🔁 Remapped | Search
-FormSubtract |   | 🔁 Remapped | Subtract
-FormTrash |   | 🔁 Remapped | Trash
-FormUp |   | 🔁 Remapped | Up
-FormUpload |   | 🔁 Remapped | Upload
-FormView |   | 🔁 Remapped | View
-FormViewHide |   | 🔁 Remapped | Hide
-GenAI |   | 🔁 Remapped | AIGen
-GenAIFill |   | 🔁 Remapped | AIGenFill
-HelpOption |   | 🔁 Remapped | Help
-HomeOption |   | 🔁 Remapped | Home
-HomeRounded |   | 🔁 Remapped | Home
-Indicator |   | 🔁 Remapped | Location
-InstallOption |   | 🔁 Remapped | Install
-Launch |   | 🔁 Remapped | Deploy
-License |   | 🔁 Remapped | Certificate
-LineChart |   | 🔁 Remapped | ChartLine
-LinkDown |   | 🔁 Remapped | LinkBottom
-LinkPrevious |   | 🔁 Remapped | LinkPrev
-LinkUp |   | 🔁 Remapped | LinkTop
-MailOption |   | 🔁 Remapped | Mail
-MapLocation |   | 🔁 Remapped | Map
-Next |   | 🔁 Remapped | Right  
-OrderedList |   | 🔁 Remapped | ListOrdered
-PieChart |   | 🔁 Remapped | ChartPie
-Plan |   | 🔁 Remapped | Calendar
-Plug |   | 🔁 Remapped | Connect
-PowerShutdown |   | 🔁 Remapped | Power
-Previous |   | 🔁 Remapped | Left
-Radial |   | 🔁 Remapped | CircleEmpty
-RadialSelected |   | 🔁 Remapped | CircleFill
-Schedule |   | 🔁 Remapped | Calendar
-SettingsOption |   | 🔁 Remapped | Settings 
-ShareOption |   | 🔁 Remapped | Share
-ShareRounded |   | 🔁 Remapped | Share
-Star | Star | 🔁 Remapped | StarFill
-StarOutline |   | 🔁 Remapped | Star
-StatusCriticalSmall |   | 🔁 Remapped | StatusCritical
-StatusDisabledSmall |   | 🔁 Remapped | StatusDisabled
-StatusGoodSmall |   | 🔁 Remapped | StatusGood
-StatusInfoSmall |   | 🔁 Remapped | StatusInfo
-StatusUnknownSmall |   | 🔁 Remapped | StatusUnknown
-StatusWarningSmall |   | 🔁 Remapped | StatusWarning
-StepsOption |   | 🔁 Remapped | Steps
-SubtractCircle |   | 🔁 Remapped | Subtract
-TapeOption |   | 🔁 Remapped | Tape
-Tasks |   | 🔁 Remapped | Progress
-Terminal |   | 🔁 Remapped | Console
-Tip |   | 🔁 Remapped | ToolTip
-Tree | Tree | 🔁 Remapped | TreeNode
-TreeOption |   | 🔁 Remapped | Tree
-Troubleshoot |   | 🔁 Remapped | Tools
-UnorderedList |   | 🔁 Remapped | ListUnordered
-UploadOption |   | 🔁 Remapped | Upload
-VolumeControl |   | 🔁 Remapped | Dial
+Action | Connect
+AddCircle | Add
+AidOption | Aid
+AppsRounded | Apps
+BarChart | ChartBar
+Basket | Cart
+CaretDownFill | CaretDown
+CaretLeftFill | CaretLeft
+CaretNext | CaretRight
+CaretPrevious | CaretLeft
+CaretRightFill | CaretRight
+CaretUpFill | CaretUp
+CatalogOption | Catalog
+ChatOption | ChatConversation
+CircleAlert | Alert
+CircleInformation | Info
+CirclePlay | Play
+CircleQuestion | Help
+ClearOption | Erase
+Cli | Console
+ContactInfo | Contact
+ContextualHelp | Help
+DisabledOutline | StatusDisabled
+DownloadOption | Download
+Drawer | Inbox
+EmptyCircle | CircleEmpty
+FanOption | Fan
+FlagFill | Flag
+FormAdd | Add
+FormAttachment | Attachment
+FormCalendar | Calendar
+FormCheckmark | Checkmark
+FormClock | Clock
+FormClose | Close
+FormCut | Cut
+FormDown | Down
+FormEdit | Edit
+FormFilter | Filter
+FormFolder | Folder
+FormLocation | Location
+FormLock | Lock
+FormNext | Right
+FormNextLink | LinkNext
+FormPin | Pin
+FormPrevious | Left
+FormPreviousLink | LinkPrev
+FormRefresh | Refresh
+FormSchedule | Calendar
+FormSearch | Search
+FormSubtract | Subtract
+FormTrash | Trash
+FormUp | Up
+FormUpload | Upload
+FormView | View
+FormViewHide | Hide
+GenAI | AIGen
+GenAIFill | AIGenFill
+HelpOption | Help
+HomeOption | Home
+HomeRounded | Home
+Indicator | Location
+InstallOption | Install
+Launch | Deploy
+License | Certificate
+LineChart | ChartLine
+LinkDown | LinkBottom
+LinkPrevious | LinkPrev
+LinkUp | LinkTop
+MailOption | Mail
+MapLocation | Map
+Next | Right  
+OrderedList | ListOrdered
+PieChart | ChartPie
+Plan | Calendar
+Plug | Connect
+PowerShutdown | Power
+Previous | Left
+Radial | CircleEmpty
+RadialSelected | CircleFill
+Schedule | Calendar
+SettingsOption | Settings 
+ShareOption | Share
+ShareRounded | Share
+Star | StarFill
+StarOutline | Star
+StatusCriticalSmall | StatusCritical
+StatusDisabledSmall | StatusDisabled
+StatusGoodSmall | StatusGood
+StatusInfoSmall | StatusInfo
+StatusUnknownSmall | StatusUnknown
+StatusWarningSmall | StatusWarning
+StepsOption | Steps
+SubtractCircle | Subtract
+TapeOption | Tape
+Tasks | Progress
+Terminal | Console
+Tip | ToolTip
+Tree | TreeNode
+TreeOption | Tree
+Troubleshoot | Tools
+UnorderedList | ListUnordered
+UploadOption | Upload
+VolumeControl | Dial
 
 
 
