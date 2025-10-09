@@ -43,7 +43,7 @@ Differences between `grommet-icons` and `@hpe-design/icons-grommet` include:
   - Consolidated status icons. 
   - safdasffds
 - **Removals**
-  - Brand, social, and product badges (e.g. Facebook, Figma, Ubuntu, etc.) [Deprecated badges](link to section)
+  - Brand, social, and product badges (e.g. Facebook, Figma, Ubuntu, etc.) [Deprecated badges](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-grommet%E2%80%90icons-to-@hpe%E2%80%90design%5Cicons%E2%80%90grommet#logos)
   - Icon glyphs sans known HPE use cases [Removals](link to section)
 
 ## Naming convention
