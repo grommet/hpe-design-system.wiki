@@ -165,8 +165,8 @@ Legacy name | New name
 
 ### Remapped
 🔁
-Legacy name | New name | Status | Remap Name
--- | -- | -- | --
+Legacy name | New name 
+-- | -- 
 Action | Connect
 AddCircle | Add
 AidOption | Aid
