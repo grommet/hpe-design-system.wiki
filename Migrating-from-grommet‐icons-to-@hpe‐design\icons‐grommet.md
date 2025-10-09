@@ -96,7 +96,7 @@ Replace `grommet-icons` with `@hpe-design/icons-grommet` for all imports.
 Use the mapping reference tables for suitable replacements.
 ```diff
 - import { StatusCriticalSmall } from 'grommet-icons';
-+ import { StatusCritical } from `@hpe-design/icons-gromme`;
++ import { StatusCritical } from `@hpe-design/icons-grommet`;
 ```
 
 ## Mapping reference
