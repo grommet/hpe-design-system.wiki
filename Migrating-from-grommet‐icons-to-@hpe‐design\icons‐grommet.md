@@ -278,7 +278,7 @@ VolumeControl | Dial
 #### Glyphs
 ⚠️ 
 
-Legacy Name | New Name 
+Legacy name | New name 
 -- | -- 
 BlockQuote | --
 Bold | --
@@ -318,117 +318,117 @@ Underline | --
 
 ⚠️
  
-Legacy Name | New Name | Status | Remap Name
--- | -- | -- | --
-AdobeCreativeCloud |   | ⚠️ Deprecated - Logo |  
-Amazon |   | ⚠️ Deprecated - Logo |  
-Amex |   | ⚠️ Deprecated - Logo |  
-Android |   | ⚠️ Deprecated - Logo |  
-Apple |   | ⚠️ Deprecated - Logo |  
-AppleAppStore |   | ⚠️ Deprecated - Logo |  
-AppleMusic |   | ⚠️ Deprecated - Logo |  
-ApplePodcasts |   | ⚠️ Deprecated - Logo |  
-Archlinux |   | ⚠️ Deprecated - Logo |  
-Aruba |   | ⚠️ Deprecated - Logo |  
-Bitcoin |   | ⚠️ Deprecated - Logo |  
-Chrome |   | ⚠️ Deprecated - Logo |  
-Cloudlinux |   | ⚠️ Deprecated - Logo |  
-Codepen |   | ⚠️ Deprecated - Logo |  
-CodeSandbox |   | ⚠️ Deprecated - Logo |  
-CreativeCommons |   | ⚠️ Deprecated - Logo |  
-Debian |   | ⚠️ Deprecated - Logo |  
-Docker |   | ⚠️ Deprecated - Logo |  
-Dos |   | ⚠️ Deprecated - Logo |  
-Dribbble |   | ⚠️ Deprecated - Logo |  
-Dropbox |   | ⚠️ Deprecated - Logo |  
-Dxc |   | ⚠️ Deprecated - Logo |  
-Ebay |   | ⚠️ Deprecated - Logo |  
-Edge |   | ⚠️ Deprecated - Logo |  
-Ezmeral |   | ⚠️ Deprecated - Logo |  
-Facebook |   | ⚠️ Deprecated - Logo |  
-FacebookOption |   | ⚠️ Deprecated - Logo |  
-Fedora |   | ⚠️ Deprecated - Logo |  
-Figma |   | ⚠️ Deprecated - Logo | 
-Firefox |   | ⚠️ Deprecated - Logo |  
-Freebsd |   | ⚠️ Deprecated - Logo |  
-Gatsbyjs |   | ⚠️ Deprecated - Logo |  
-Github |   | ⚠️ Deprecated - Logo |  
-Golang |   | ⚠️ Deprecated - Logo |  
-Google |   | ⚠️ Deprecated - Logo |  
-GooglePay |   | ⚠️ Deprecated - Logo |  
-GooglePlay |   | ⚠️ Deprecated - Logo |  
-GooglePlus |   | ⚠️ Deprecated - Logo |  
-GoogleWallet |   | ⚠️ Deprecated - Logo |  
-GraphQl |   | ⚠️ Deprecated - Logo |  
-Grommet |   | ⚠️ Deprecated - Logo |  
-Hadoop |   | ⚠️ Deprecated - Logo |  
-Heroku |   | ⚠️ Deprecated - Logo |  
-Horton |   | ⚠️ Deprecated - Logo |  
-Hp |   | ⚠️ Deprecated - Logo |  
-Hpe |   | ⚠️ Deprecated - Logo |  
-HpeLabs |   | ⚠️ Deprecated - Logo |  
-Hpi |   | ⚠️ Deprecated - Logo |  
-Instagram |   | ⚠️ Deprecated - Logo |  
-InternetExplorer |   | ⚠️ Deprecated - Logo |  
-Kubernetes |   | ⚠️ Deprecated - Logo |  
-Lastfm |   | ⚠️ Deprecated - Logo |  
-Linkedin |   | ⚠️ Deprecated - Logo |  
-LinkedinOption |   | ⚠️ Deprecated - Logo |  
-Mandriva |   | ⚠️ Deprecated - Logo |  
-Mastercard |   | ⚠️ Deprecated - Logo |  
-Medium |   | ⚠️ Deprecated - Logo |  
-Meta |   | ⚠️ Deprecated - Logo |  
-Microfocus |   | ⚠️ Deprecated - Logo |   
-Mysql |   | ⚠️ Deprecated - Logo |  
-Node |   | ⚠️ Deprecated - Logo |
-Norton |   | ⚠️ Deprecated - Logo |  
-Npm |   | ⚠️ Deprecated - Logo | 
-Onedrive |   | ⚠️ Deprecated - Logo |  
-Opera |   | ⚠️ Deprecated - Logo |  
-Oracle |   | ⚠️ Deprecated - Logo |  
-Paypal |   | ⚠️ Deprecated - Logo |  
-Skype |   | ⚠️ Deprecated - Logo |  
-Slack |   | ⚠️ Deprecated - Logo |  
-Snapchat |   | ⚠️ Deprecated - Logo |  
-Solaris |   | ⚠️ Deprecated - Logo |   
-Soundcloud |   | ⚠️ Deprecated - Logo | 
-Spectrum |   | ⚠️ Deprecated - Logo |    
-Spotify |   | ⚠️ Deprecated - Logo |  
-Square |   | ⚠️ Deprecated - Logo |  
-StackOverflow |   | ⚠️ Deprecated - Logo |  
-PiedPiper |   | ⚠️ Deprecated - Logo |  
-Pinterest |   | ⚠️ Deprecated - Logo |  
-Pocket |   | ⚠️ Deprecated - Logo |  
-ProductHunt |   | ⚠️ Deprecated - Logo |  
-Raspberry |   | ⚠️ Deprecated - Logo |  
-Reactjs |   | ⚠️ Deprecated - Logo |  
-Reddit |   | ⚠️ Deprecated - Logo |  
-Redhat |   | ⚠️ Deprecated - Logo |  
-SafariOption |   | ⚠️ Deprecated - Logo |  
-SamsungPay |   | ⚠️ Deprecated - Logo |  
-Sco |   | ⚠️ Deprecated - Logo |  
-Suse |   | ⚠️ Deprecated - Logo |  
-Swift |   | ⚠️ Deprecated - Logo |
-Threads |   | ⚠️ Deprecated - Logo |  
-Tiktok |   | ⚠️ Deprecated - Logo |   
-Tumblr |   | ⚠️ Deprecated - Logo |  
-Turbolinux |   | ⚠️ Deprecated - Logo |  
-Twitch |   | ⚠️ Deprecated - Logo |  
-Twitter |   | ⚠️ Deprecated - Logo |  
-Ubuntu |   | ⚠️ Deprecated - Logo |  
-Venmo |   | ⚠️ Deprecated - Logo |  
-Vimeo |   | ⚠️ Deprecated - Logo |  
-Visa |   | ⚠️ Deprecated - Logo |  
-Vmware |   | ⚠️ Deprecated - Logo |
-WeChat |   | ⚠️ Deprecated - Logo |  
-WhatsApp |   | ⚠️ Deprecated - Logo |  
-Windows |   | ⚠️ Deprecated - Logo |  
-WindowsLegacy |   | ⚠️ Deprecated - Logo |  
-Wordpress |   | ⚠️ Deprecated - Logo |  
-X |   | ⚠️ Deprecated - Logo |  
-Xing |   | ⚠️ Deprecated - Logo |  
-Youtube |   | ⚠️ Deprecated - Logo |  
-Zoom |   | ⚠️ Deprecated - Logo |  
+Legacy name | New name 
+-- | -- 
+AdobeCreativeCloud | --
+Amazon | --
+Amex | --
+Android | --
+Apple | --
+AppleAppStore | --
+AppleMusic | --
+ApplePodcasts | --
+Archlinux | --
+Aruba | --
+Bitcoin | --
+Chrome | --
+Cloudlinux | --
+Codepen | --
+CodeSandbox | --
+CreativeCommons | --
+Debian | --
+Docker | --
+Dos | --
+Dribbble | --
+Dropbox | --
+Dxc | --
+Ebay | --
+Edge | --
+Ezmeral | --
+Facebook | --
+FacebookOption | --
+Fedora | --
+Figma | --
+Firefox | --
+Freebsd | --
+Gatsbyjs | --
+Github | --
+Golang | --
+Google | --
+GooglePay | --
+GooglePlay | --
+GooglePlus | --
+GoogleWallet | --
+GraphQl | --
+Grommet | --
+Hadoop | --
+Heroku | --
+Horton | --
+Hp | --
+Hpe | --
+HpeLabs | --
+Hpi | --
+Instagram | --
+InternetExplorer | --
+Kubernetes | --
+Lastfm | --
+Linkedin | --
+LinkedinOption | --
+Mandriva | --
+Mastercard | --
+Medium | --
+Meta | --
+Microfocus | --
+Mysql | --
+Node | --
+Norton | --
+Npm | --
+Onedrive | --
+Opera | --
+Oracle | --
+Paypal | --
+Skype | --
+Slack | --
+Snapchat | --
+Solaris | --
+Soundcloud | --
+Spectrum | --
+Spotify | --
+Square | --
+StackOverflow | --
+PiedPiper | --
+Pinterest | --
+Pocket | --
+ProductHunt | --
+Raspberry | --
+Reactjs | --
+Reddit | --
+Redhat | --
+SafariOption | --
+SamsungPay | --
+Sco | --
+Suse | --
+Swift | --
+Threads | --
+Tiktok | --
+Tumblr | --
+Turbolinux | --
+Twitch | --
+Twitter | --
+Ubuntu | --
+Venmo | --
+Vimeo | --
+Visa | --
+Vmware | --
+WeChat | --
+WhatsApp | --
+Windows | --
+WindowsLegacy | --
+Wordpress | --
+X | --
+Xing | --
+Youtube | --
+Zoom | --
 
 
 
