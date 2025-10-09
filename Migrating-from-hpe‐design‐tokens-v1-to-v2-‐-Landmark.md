@@ -17,7 +17,7 @@
 
 ## Key benefits 
 
-Complimenting HPE’s updated brand expression, HPE Designs Tokens v2 - Landmark delivers a refined set of design tokens aligned with the new base color palette, typography, and updated design language.
+Complimenting HPE’s updated brand expression, **HPE Designs Tokens v2 - Landmark** delivers a refined set of design tokens aligned with the new base color palette, typography, and updated design language.
 
 This release ensures that our foundational styles - such as color, spacing, typography, and elevation—are consistent across all digital products and experiences. Tokens v2 replaces the previous set of primitives and semantic values, bringing them in line with the new theme and enabling a more scalable, maintainable, and unified design system.
 
@@ -27,9 +27,10 @@ In line with updated brand guidelines, the primary color palette for both intera
 
 <img width="600" height="80" alt="Colors" src="https://github.com/user-attachments/assets/f6bd0aa9-79e2-45c7-9a92-ad93fa86fc04" />
 
+
 &nbsp;
 
-<img width="868" height="892" alt="image 7" src="https://github.com/user-attachments/assets/98530348-87ef-4e03-ab63-6f9244a772d7" />
+<img width="1214" height="954" alt="Dashboard hub with representative key metrics and quick access links." src="https://github.com/user-attachments/assets/a1c55c24-c6a1-4db2-ad20-674ce74feb3c" />
 
 ### Text, surfaces and borders
 Text, icons and borders are using the new cooler greys.
