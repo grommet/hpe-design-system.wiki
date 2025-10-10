@@ -69,7 +69,7 @@ Status colors remain an essential part of the design token system, used to help 
 
 #### Status backgrounds
 
-<img width="502" height="101" alt="Frame 2131328685" src="https://github.com/user-attachments/assets/25db24da-f137-4a60-969e-eda6e028592e" />
+<img width="300" height="60" alt="Frame 2131328685" src="https://github.com/user-attachments/assets/25db24da-f137-4a60-969e-eda6e028592e" />
 
 &nbsp;
 
