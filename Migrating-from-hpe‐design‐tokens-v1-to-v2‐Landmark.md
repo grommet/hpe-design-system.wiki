@@ -22,7 +22,9 @@ In line with updated brand guidelines, the primary color palette for both intera
 
 <img width="450" height="60" alt="Colors" src="https://github.com/user-attachments/assets/f6bd0aa9-79e2-45c7-9a92-ad93fa86fc04" />
 
-&nbsp;
+<br />
+<br />
+
 **Example user interface with v2-Landmark theme applied**
 <img width="900" height="707" alt="Dashboard hub with representative key metrics and quick access links." src="https://github.com/user-attachments/assets/a1c55c24-c6a1-4db2-ad20-674ce74feb3c" />
 
