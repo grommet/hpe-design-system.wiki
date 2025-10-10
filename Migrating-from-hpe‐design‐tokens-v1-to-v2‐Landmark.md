@@ -57,11 +57,11 @@ We’ve introduced an improved data visualization palette, developed in collabor
 
 The new palette is designed to reduce visual conflict with status colors, making it easier to distinguish between data and system feedback. Overall, it brings a more cohesive and accessible visual experience to our products.
 
-<img width="808" height="80" alt="Frame 2131328911" src="https://github.com/user-attachments/assets/b6d02d09-4334-417d-94cb-fe317f062293" />
+<img width="404" height="40" alt="Data visualization colors" src="https://github.com/user-attachments/assets/b6d02d09-4334-417d-94cb-fe317f062293" />
 
 &nbsp;
 
-<img width="387" height="172" alt="Frame 1087793" src="https://github.com/user-attachments/assets/d1c14deb-5a06-4d49-a8b4-468429181ea6" />
+<img width="387" height="172" alt="Example meter chart with data visualization colors applied" src="https://github.com/user-attachments/assets/d1c14deb-5a06-4d49-a8b4-468429181ea6" />
 
 #### Status color update
 
