@@ -6,8 +6,12 @@
 * [Notable changes](#notable-changes)
   * [New primitive colors](#new-primitive-colors)
   * [New semantic colors](#new-semantic-color)
-  * [Typography update: Introducing Graphik](#typography-update-introducing-graphik)
-  * [HPE icons](#hpe-icons)
+    * [Data visualisations colors](#data-visualisations-colors)
+    * [Status color update](#status-color-update)
+    * [New semantic color](#new-semantic-color)
+    * [New primary button treatment](#new-primary-button-treatment)
+  * [New font face: Introducing Graphik](#new-font-face-introducing-graphik)
+  * [New HPE icons](#hpe-icons)
   * [Removed colors](#removed-colors)
 
 
@@ -67,7 +71,7 @@ The new palette is designed to reduce visual conflict with status colors, making
 
 Status colors remain an essential part of the design token system, used to help communicate key states such as success, warning, error, and information. The most notable change is the info status color, which now uses the new brand blue, ensuring consistency with the refreshed visual identity.
 
-#### Status backgrounds
+##### Status backgrounds
 
 <img width="300" height="60" alt="Critical, warning, okay, and okay status color backgrounds" src="https://github.com/user-attachments/assets/25db24da-f137-4a60-969e-eda6e028592e" />
 
@@ -85,19 +89,19 @@ The primary button now features dark tones from the updated neutral palette.
 
 <img width="354" height="350" alt="Primary buttons showing all interactive states in light and dark modes" src="https://github.com/user-attachments/assets/c3e3b6eb-dfd2-49f0-9f5b-7a7702a9876b" />
 
-### Typography Update: Introducing Graphik
+### New font face: Introducing Graphik
 
-One of the most significant changes in the Landmark update is the introduction of a new typeface: Graphik, which replaces HPE Metric as the primary font across the design system.
+One of the most significant changes in the Landmark update is the introduction of a new typeface: Graphik, which replaces MetricHPE as the primary font across the design system.
 
 All design tokens and styles, headings and paragraph text, have been updated to include the new font, and are immediately available for use. The component library is also using these styles. This change ensures visual consistency and alignment with the refreshed brand identity.
 
-<img width="316" height="239" alt="Headings" src="https://github.com/user-attachments/assets/38adb5ea-e433-42bd-82de-138e0849fc64" />
+<img width="316" height="239" alt="Headings using Graphik font face at various sizings" src="https://github.com/user-attachments/assets/38adb5ea-e433-42bd-82de-138e0849fc64" />
 
 &nbsp;
 
-<img width="880" height="130" alt="Frame 2131328943" src="https://github.com/user-attachments/assets/524d7821-93f0-48de-93b0-0e6a2b447a4f" />
+<img width="880" height="130" alt="Paragraph using Graphik font face" src="https://github.com/user-attachments/assets/524d7821-93f0-48de-93b0-0e6a2b447a4f" />
 
-### HPE icons
+#### HPE icons
 The updated theme now features the newly introduced set of rounded HPE icons, enhancing visual consistency and modern appeal. To achieve landmark styling, in addition to upgrading to tokens v2, users of grommet-icons should migrate to @hpe-design/icons-grommet.
 
 <img width="224" height="33" alt="HPE Icons" src="https://github.com/user-attachments/assets/28da983b-e2be-454e-9dc9-b93ede87fff3" />
