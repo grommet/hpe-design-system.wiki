@@ -73,7 +73,7 @@ Status colors remain an essential part of the design token system, used to help 
 
 &nbsp;
 
-<img width="502" height="261" alt="Frame 2131328910" src="https://github.com/user-attachments/assets/ff51ea95-fbf8-4e1f-835e-6387152e4a94" />
+<img width="400" height="209" alt="Frame 2131328910" src="https://github.com/user-attachments/assets/ff51ea95-fbf8-4e1f-835e-6387152e4a94" />
 
 #### New semantic color
 A new color `color.background.neutral.xstrong.hover` has been added. This is for use in our new Primary buttons’ hover state.
