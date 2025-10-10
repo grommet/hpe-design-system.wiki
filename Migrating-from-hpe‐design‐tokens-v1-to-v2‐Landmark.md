@@ -26,7 +26,7 @@ In line with updated brand guidelines, the primary color palette for both intera
 <br />
 
 **Example user interface with v2-Landmark theme applied**
-<img width="900" height="707" alt="Dashboard hub with representative key metrics and quick access links." src="https://github.com/user-attachments/assets/a1c55c24-c6a1-4db2-ad20-674ce74feb3c" />
+<img width="675" height="530" alt="Dashboard hub with representative key metrics and quick access links." src="https://github.com/user-attachments/assets/a1c55c24-c6a1-4db2-ad20-674ce74feb3c" />
 
 ### Text, surfaces and borders
 Text, icons and borders are use new cooler greys from the primary palette.
