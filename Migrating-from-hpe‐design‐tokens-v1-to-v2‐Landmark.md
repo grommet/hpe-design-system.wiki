@@ -26,14 +26,15 @@ In line with updated brand guidelines, the primary color palette for both intera
 <br />
 
 **Example user interface with v2-Landmark theme applied**
+
 <img width="675" height="530" alt="Dashboard hub with representative key metrics and quick access links." src="https://github.com/user-attachments/assets/a1c55c24-c6a1-4db2-ad20-674ce74feb3c" />
 
 ### Text, surfaces and borders
 Text, icons and borders are use new cooler greys from the primary palette.
 
-<img width="569" height="584" alt="Example text rendered with cool greys" src="https://github.com/user-attachments/assets/bb7e66d8-364a-410c-8852-0554fcc9168c" />
-
-<img width="758" height="778" alt="Frame 2131328943" src="https://github.com/user-attachments/assets/8bab4467-e278-4334-a908-467697d7ac75" />
+| Light mode | Dark mode |
+| -- | -- |
+|<img width="569" height="584" alt="Example assets rendered with cool greys on light background" src="https://github.com/user-attachments/assets/bb7e66d8-364a-410c-8852-0554fcc9168c" />|<img width="569" height="584" alt="Example assets rendered with cool greys on dark background" src="https://github.com/user-attachments/assets/8bab4467-e278-4334-a908-467697d7ac75" />|
 
 
 
