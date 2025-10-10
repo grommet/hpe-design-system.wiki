@@ -132,7 +132,7 @@ While likely less utilized by product designers, the new Landmark theme introduc
 `color.background.critical`
 `color.foreground.critical`
 
-<img width="321" height="497" alt="Colors" src="https://github.com/user-attachments/assets/27e9ef9e-272d-4692-93eb-7199e148e007" />
+<img width="215" height="332" alt="Colors" src="https://github.com/user-attachments/assets/27e9ef9e-272d-4692-93eb-7199e148e007" />
 
 
 ### Substituting yellow & orange
