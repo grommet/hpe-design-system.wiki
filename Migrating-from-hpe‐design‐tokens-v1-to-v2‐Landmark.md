@@ -13,7 +13,7 @@
   * [New font face: Introducing Graphik](#new-font-face-introducing-graphik)
   * [New HPE icons](#hpe-icons)
   * [Removed colors](#removed-colors)
-* [Migration](need link)
+* [Migration](#migration)
 
 
 ## Key benefits 
@@ -151,4 +151,6 @@ If you used decorative yellow or orange as a warning color you can use these col
 For all other colors, please make sure to substitute the removed colors with another appropriate color from the decorative set that suits the use case.
 
 <img width="205" height="333" alt="Frame 2131328794" src="https://github.com/user-attachments/assets/09849541-64a4-4985-9c03-eab7b2093623" />
+
+## Migration
 
