@@ -83,7 +83,7 @@ A new color `color.background.neutral.xstrong.hover` has been added. This is use
 #### New primary button treatment
 The primary button now features dark tones from the updated neutral palette.
 
-<img width="512" height="505" alt="Button - primary" src="https://github.com/user-attachments/assets/c3e3b6eb-dfd2-49f0-9f5b-7a7702a9876b" />
+<img width="354" height="350" alt="Primary buttons showing all interactive states in light and dark modes" src="https://github.com/user-attachments/assets/c3e3b6eb-dfd2-49f0-9f5b-7a7702a9876b" />
 
 ### Typography Update: Introducing Graphik
 
