@@ -2,12 +2,13 @@
 
 ## Contents
 
-* [Key benefits](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#key-benefits)
-* [New primitive colors](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#new-primitive-colors)
-* [New Semantic color](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#new-semantic-color)
-* [Typography Update: Introducing Graphik](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#typography-update-introducing-graphik)
-* [HPE icons](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#hpe-icons)
-* [Removed colors](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#removed-colors)
+* [Key benefits](#key-benefits)
+* [Notable changes](#notable-changes)
+  * [New primitive colors](#new-primitive-colors)
+  * [New semantic colors](#new-semantic-color)
+  * [Typography update: Introducing Graphik](#typography-update-introducing-graphik)
+  * [HPE icons](#hpe-icons)
+  * [Removed colors](#removed-colors)
 
 
 ## Key benefits 
@@ -36,9 +37,9 @@ Text, icons and borders are use new cooler greys from the primary palette.
 | -- | -- |
 |<img width="569" height="584" alt="Example assets rendered with cool greys on light background" src="https://github.com/user-attachments/assets/bb7e66d8-364a-410c-8852-0554fcc9168c" />|<img width="569" height="584" alt="Example assets rendered with cool greys on dark background" src="https://github.com/user-attachments/assets/8bab4467-e278-4334-a908-467697d7ac75" />|
 
+## Notable changes
 
-
-## New primitive colors
+### New primitive colors
 As part of HPE’s new identity, we’ve introduced a new set of base (primitive) colors - the foundational values behind our Design System. These updated colors replace the previous primitives and are now aligned with the refreshed visual theme, ensuring consistency across all digital experiences.
 
 While “primitive colors” may be a technical term, their impact is broad: they drive our semantic tokens, which define how color appears across components and interfaces. In practice, this means applications and websites will begin to reflect the new palette, with refined background, text, and accent colors that feel more modern and aligned with HPE’s updated brand.
@@ -47,11 +48,11 @@ The new palette reflects a more intentional approach to color - prioritizing cla
 
 You may also notice a cooler tone throughout the palette, particularly in the greys. This shift supports the overall visual direction of the theme, contributing to a cleaner and more contemporary feel.
 
-
 <img width="880" height="1416" alt="All Colors" src="https://github.com/user-attachments/assets/15cbbcba-9537-4e0a-ad4e-4d9c1a147d15" />
 
+### New semantic colors
 
-### Data visualisations colors
+#### Data visualisations colors
 We’ve introduced an improved data visualization palette, developed in collaboration with our brand and product design teams. This updated set features more vibrant, brand-aligned colors that enhance clarity and usability across charts and visual components.
 
 The new palette is designed to reduce visual conflict with status colors, making it easier to distinguish between data and system feedback. Overall, it brings a more cohesive and accessible visual experience to our products.
@@ -62,11 +63,11 @@ The new palette is designed to reduce visual conflict with status colors, making
 
 <img width="387" height="172" alt="Frame 1087793" src="https://github.com/user-attachments/assets/d1c14deb-5a06-4d49-a8b4-468429181ea6" />
 
-### Status color update
+#### Status color update
 
 Status colors remain an essential part of the design token system, used to help communicate key states such as success, warning, error, and information. The most notable change is the info status color, which now uses the new brand blue, ensuring consistency with the refreshed visual identity.
 
-### Status backgrounds
+#### Status backgrounds
 
 <img width="502" height="101" alt="Frame 2131328685" src="https://github.com/user-attachments/assets/25db24da-f137-4a60-969e-eda6e028592e" />
 
@@ -74,17 +75,17 @@ Status colors remain an essential part of the design token system, used to help 
 
 <img width="502" height="261" alt="Frame 2131328910" src="https://github.com/user-attachments/assets/ff51ea95-fbf8-4e1f-835e-6387152e4a94" />
 
-## New semantic color
+#### New semantic color
 A new color `color.background.neutral.xstrong.hover` has been added. This is for use in our new Primary buttons’ hover state.
 
 <img width="304" height="85" alt="Frame 2131328942" src="https://github.com/user-attachments/assets/e2c8f468-9097-4eab-8a06-660b2a362d5c" />
 
-### New primary button treatment
+#### New primary button treatment
 The primary button now features dark tones from the updated neutral palette.
 
 <img width="512" height="505" alt="Button - primary" src="https://github.com/user-attachments/assets/c3e3b6eb-dfd2-49f0-9f5b-7a7702a9876b" />
 
-## Typography Update: Introducing Graphik
+### Typography Update: Introducing Graphik
 
 One of the most significant changes in the Landmark update is the introduction of a new typeface: Graphik, which replaces HPE Metric as the primary font across the design system.
 
@@ -96,7 +97,7 @@ All design tokens and styles, headings and paragraph text, have been updated to 
 
 <img width="880" height="130" alt="Frame 2131328943" src="https://github.com/user-attachments/assets/524d7821-93f0-48de-93b0-0e6a2b447a4f" />
 
-## HPE icons
+### HPE icons
 The updated theme now features the newly introduced set of rounded HPE icons, enhancing visual consistency and modern appeal. To achieve landmark styling, in addition to upgrading to tokens v2, users of grommet-icons should migrate to @hpe-design/icons-grommet.
 
 <img width="224" height="33" alt="HPE Icons" src="https://github.com/user-attachments/assets/28da983b-e2be-454e-9dc9-b93ede87fff3" />
