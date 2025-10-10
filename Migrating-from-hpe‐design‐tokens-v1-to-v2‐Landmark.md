@@ -154,7 +154,7 @@ For all other colors, please make sure to substitute the removed colors with ano
 
 ## Upgrading to v2.x
 
-**Upgrade dependency**
+**Upgrade `hpe-design-tokens`**
 ```bash
 # NPM
 npm install hpe-design-tokens@2 --save
@@ -165,3 +165,6 @@ yarn upgrade hpe-design-tokens@2
 # Pnpm
 pnpm update hpe-design-tokens@2
 ```
+
+
+
