@@ -160,7 +160,7 @@ For all other colors, please make sure to substitute the removed colors with ano
 npm install hpe-design-tokens@2 --save
 
 # Yarn
-yarn upgrade hpe-design-tokens@2 --latest
+yarn upgrade hpe-design-tokens@2
 
 # Pnpm
 pnpm update hpe-design-tokens@2
