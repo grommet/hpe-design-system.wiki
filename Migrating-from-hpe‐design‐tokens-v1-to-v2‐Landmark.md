@@ -166,5 +166,100 @@ yarn upgrade hpe-design-tokens@2
 pnpm update hpe-design-tokens@2
 ```
 
-
+**Update font face**
+```diff
+-@font-face {
+-            font-family: "Metric";
+-            src: url("https://www.hpe.com/content/dam/hpe/fonts/metric-hpe-web/MetricHPE-Web-Regular.woff2") format('woff2'),
+-                 url("https://www.hpe.com/content/dam/hpe/fonts/metric-hpe-web/MetricHPE-Web-Regular.woff") format('woff');
+-          }
+-          @font-face {
+-            font-family: "Metric";
+-            src: url("https://www.hpe.com/content/dam/hpe/fonts/metric-hpe-web/MetricHPE-Web-Regular.woff2") format('woff2'),
+-                 url("https://www.hpe.com/content/dam/hpe/fonts/metric-hpe-web/MetricHPE-Web-Regular.woff") format('woff');
+-            font-weight: 400;
+-          }
+-          @font-face {
+-            font-family: "Metric";
+-            src: url("https://www.hpe.com/content/dam/hpe/fonts/metric-hpe-web/MetricHPE-Web-Bold.woff2") format('woff2'),
+-                 url("https://www.hpe.com/content/dam/hpe/fonts/metric-hpe-web/MetricHPE-Web-Bold.woff") format('woff');
+-            font-weight: 700;
+-          }
+-          @font-face {
+-            font-family: "Metric";
+-            src: url("https://www.hpe.com/content/dam/hpe/fonts/metric-hpe-web/MetricHPE-Web-Semibold.woff2") format('woff2'),
+-                 url("https://www.hpe.com/content/dam/hpe/fonts/metric-hpe-web/MetricHPE-Web-Semibold.woff") format('woff');
+-            font-weight: 600;
+-          }
+-          @font-face {
+-            font-family: "Metric";
+-            src: url("https://www.hpe.com/content/dam/hpe/fonts/metric-hpe-web/MetricHPE-Web-Medium.woff2") format('woff2'),
+-                 url("https://www.hpe.com/content/dam/hpe/fonts/metric-hpe-web/MetricHPE-Web-Medium.woff") format('woff');
+-            font-weight: 500;
+-          }
+-          @font-face {
+-            font-family: "Metric";
+-            src: url("https://www.hpe.com/content/dam/hpe/fonts/metric-hpe-web/MetricHPE-Web-Light.woff2") format('woff2'),
+-                 url("https://www.hpe.com/content/dam/hpe/fonts/metric-hpe-web/MetricHPE-Web-Light.woff") format('woff');
+-            font-weight: 100;
+-          }
++@font-face {
++            font-family: "Graphik";
++            src: url("https://www.hpe.com/content/dam/hpe/fonts/graphik/HPEGraphik-Regular-Web.woff2") format('woff2');
++          }
++          @font-face {
++            font-family: "Graphik";
++            src: url("https://www.hpe.com/content/dam/hpe/fonts/graphik/HPEGraphik-Regular-Web.woff2") format('woff2');
++            font-weight: 400;
++          }
++          @font-face {
++            font-family: "Graphik";
++            src: url("https://www.hpe.com/content/dam/hpe/fonts/graphik/HPEGraphik-Bold-Web.woff2") format('woff2');
++            font-weight: 700;
++          }
++          @font-face {
++            font-family: "Graphik";
++            src: url("https://www.hpe.com/content/dam/hpe/fonts/graphik/HPEGraphik-Semibold-Web.woff2") format('woff2');
++            font-weight: 600;
++          }
++          @font-face {
++            font-family: "Graphik";
++            src: url("https://www.hpe.com/content/dam/hpe/fonts/graphik/HPEGraphik-Medium-Web.woff2") format('woff2');
++            font-weight: 500;
++          }
++          @font-face {
++            font-family: "Graphik";
++            src: url("https://www.hpe.com/content/dam/hpe/fonts/graphik/HPEGraphik-Extralight-Web.woff2") format('woff2');
++            font-weight: 100;
++          }
++          @font-face {
++            font-family: "GraphikXXCondensed";
++            src: url("https://www.hpe.com/content/dam/hpe/fonts/graphik/HPEGraphikXXCondensed-Regular-Web.woff2") format('woff2');
++          }
++          @font-face {
++            font-family: "GraphikXXCondensed";
++            src: url("https://www.hpe.com/content/dam/hpe/fonts/graphik/HPEGraphikXXCondensed-Regular-Web.woff2") format('woff2');
++            font-weight: 400;
++          }
++          @font-face {
++            font-family: "GraphikXXCondensed";
++            src: url("https://www.hpe.com/content/dam/hpe/fonts/graphik/HPEGraphikXXCondensed-Bold-Web.woff2") format('woff2');
++            font-weight: 700;
++          }
++          @font-face {
++            font-family: "GraphikXXCondensed";
++            src: url("https://www.hpe.com/content/dam/hpe/fonts/graphik/HPEGraphikXXCondensed-Semibold-Web.woff2") format('woff2');
++            font-weight: 600;
++          }
++          @font-face {
++            font-family: "GraphikXXCondensed";
++            src: url("https://www.hpe.com/content/dam/hpe/fonts/graphik/HPEGraphikXXCondensed-Medium-Web.woff2") format('woff2');
++            font-weight: 500;
++          }
++          @font-face {
++            font-family: "GraphikXXCondensed";
++            src: url("https://www.hpe.com/content/dam/hpe/fonts/graphik/HPEGraphikXXCondensed-Extralight-Web.woff2") format('woff2');
++            font-weight: 100;
++          }
+```
 
