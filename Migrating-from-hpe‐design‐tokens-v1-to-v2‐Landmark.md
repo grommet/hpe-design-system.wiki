@@ -20,7 +20,7 @@ This release ensures foundational styles - such as color, spacing, typography, a
 
 In line with updated brand guidelines, the primary color palette for both interactive and non-interactive elements is composed of greys and greens. These colors make up the majority of the interface, supporting a crisp, minimal aesthetic reinforcing clarity, consistency, and a modern visual identity across the design system.
 
-<img width="300" height="40" alt="Colors" src="https://github.com/user-attachments/assets/f6bd0aa9-79e2-45c7-9a92-ad93fa86fc04" />
+<img width="450" height="60" alt="Colors" src="https://github.com/user-attachments/assets/f6bd0aa9-79e2-45c7-9a92-ad93fa86fc04" />
 
 
 &nbsp;
