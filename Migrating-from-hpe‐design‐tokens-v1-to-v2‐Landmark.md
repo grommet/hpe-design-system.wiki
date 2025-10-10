@@ -48,7 +48,7 @@ The new palette reflects a more intentional approach to color - prioritizing cla
 
 You may also notice a cooler tone throughout the palette, particularly in the greys. This shift supports the overall visual direction of the theme, contributing to a cleaner and more contemporary feel.
 
-<img width="880" height="1416" alt="All Colors" src="https://github.com/user-attachments/assets/15cbbcba-9537-4e0a-ad4e-4d9c1a147d15" />
+<img width="440" height="708" alt="All Colors" src="https://github.com/user-attachments/assets/15cbbcba-9537-4e0a-ad4e-4d9c1a147d15" />
 
 ### New semantic colors
 
