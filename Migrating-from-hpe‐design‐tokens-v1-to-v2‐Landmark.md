@@ -1,31 +1,26 @@
-`hpe-design-tokens` v2 - Landmark provides designers and developers greater alignment with HPE’s refreshed visual identity by introducing an updated set of design tokens that reflect the new base color palette and design language.
+`hpe-design-tokens` v2-Landmark provides designers and developers greater alignment with HPE’s refreshed visual identity by introducing an updated set of design tokens that reflect the new base color palette and design language.
 
 ## Contents
 
 * [Key benefits](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#key-benefits)
-
 * [New primitive colors](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#new-primitive-colors)
-
 * [New Semantic color](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#new-semantic-color)
-
 * [Typography Update: Introducing Graphik](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#typography-update-introducing-graphik)
-
 * [HPE icons](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#hpe-icons)
-
 * [Removed colors](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-tokens-v1-to-v2-%28landmark%29/_edit#removed-colors)
 
 
 ## Key benefits 
 
-Complimenting HPE’s updated brand expression, **HPE Designs Tokens v2 - Landmark** delivers a refined set of design tokens aligned with the new base color palette, typography, and updated design language.
+Complimenting HPE’s updated brand expression, **HPE Designs Tokens v2-Landmark** delivers a refined set of design tokens aligned with the new base color palette, typography, and updated design language.
 
-This release ensures that our foundational styles - such as color, spacing, typography, and elevation—are consistent across all digital products and experiences. Tokens v2 replaces the previous set of primitives and semantic values, bringing them in line with the new theme and enabling a more scalable, maintainable, and unified design system.
+This release ensures foundational styles - such as color, spacing, typography, and elevation - are consistent across all digital products and experiences. `hpe-design-tokens` v2-Landmark updates the previous set of primitives and semantic values to align with HPE brand.
 
-### Brand-Aligned Color Strategy
+### Brand-aligned color strategy
 
-In line with updated brand guidelines, the primary color palette for both interactive and non-interactive elements is composed of greys and greens. These colors make up the majority of the interface, supporting a crisp, minimal aesthetic that reinforces clarity, consistency, and a modern visual identity across the design system.
+In line with updated brand guidelines, the primary color palette for both interactive and non-interactive elements is composed of greys and greens. These colors make up the majority of the interface, supporting a crisp, minimal aesthetic reinforcing clarity, consistency, and a modern visual identity across the design system.
 
-<img width="600" height="80" alt="Colors" src="https://github.com/user-attachments/assets/f6bd0aa9-79e2-45c7-9a92-ad93fa86fc04" />
+<img width="300" height="40" alt="Colors" src="https://github.com/user-attachments/assets/f6bd0aa9-79e2-45c7-9a92-ad93fa86fc04" />
 
 
 &nbsp;
