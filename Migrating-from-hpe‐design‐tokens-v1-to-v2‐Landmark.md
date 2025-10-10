@@ -263,3 +263,11 @@ pnpm update hpe-design-tokens@2
 +          }
 ```
 
+**Component tokens**
+
+No changes required. 🎉 
+
+**Audit any use of deprecated colors**
+
+[Removed colors](#removed-colors)
+
