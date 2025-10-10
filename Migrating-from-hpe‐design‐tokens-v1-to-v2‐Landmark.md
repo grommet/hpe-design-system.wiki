@@ -13,6 +13,7 @@
   * [New font face: Introducing Graphik](#new-font-face-introducing-graphik)
   * [New HPE icons](#hpe-icons)
   * [Removed colors](#removed-colors)
+* [Migration](need link)
 
 
 ## Key benefits 
@@ -136,18 +137,18 @@ While likely less utilized by product designers, the new Landmark theme introduc
 
 
 ### Substituting yellow & orange
-If you used decorative yellow or orange as a warning color you can use these color tokens instead:**
+If you used decorative yellow or orange as a warning color you can use these color tokens instead:
 
 `color.border.warning`
 `color.icon.warning`
 `color.background.warning`
 `color.foreground.warning`
 
-<img width="331" height="289" alt="Colors2" src="https://github.com/user-attachments/assets/939e4c3d-ba52-4fd6-a72a-4da04a8bb1b7" />
+<img width="221" height="194" alt="Colors2" src="https://github.com/user-attachments/assets/939e4c3d-ba52-4fd6-a72a-4da04a8bb1b7" />
 
 
 ### All other colors
 For all other colors, please make sure to substitute the removed colors with another appropriate color from the decorative set that suits the use case.
 
-<img width="306" height="497" alt="Frame 2131328794" src="https://github.com/user-attachments/assets/09849541-64a4-4985-9c03-eab7b2093623" />
+<img width="205" height="333" alt="Frame 2131328794" src="https://github.com/user-attachments/assets/09849541-64a4-4985-9c03-eab7b2093623" />
 
