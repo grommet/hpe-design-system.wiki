@@ -69,16 +69,16 @@ Status colors remain an essential part of the design token system, used to help 
 
 #### Status backgrounds
 
-<img width="300" height="60" alt="Frame 2131328685" src="https://github.com/user-attachments/assets/25db24da-f137-4a60-969e-eda6e028592e" />
+<img width="300" height="60" alt="Critical, warning, okay, and okay status color backgrounds" src="https://github.com/user-attachments/assets/25db24da-f137-4a60-969e-eda6e028592e" />
 
 &nbsp;
 
-<img width="400" height="209" alt="Frame 2131328910" src="https://github.com/user-attachments/assets/ff51ea95-fbf8-4e1f-835e-6387152e4a94" />
+<img width="400" height="209" alt="notification messages with status colors applied" src="https://github.com/user-attachments/assets/ff51ea95-fbf8-4e1f-835e-6387152e4a94" />
 
 #### New semantic color
-A new color `color.background.neutral.xstrong.hover` has been added. This is for use in our new Primary buttons’ hover state.
+A new color `color.background.neutral.xstrong.hover` has been added. This is used for the new Primary button's hover state.
 
-<img width="304" height="85" alt="Frame 2131328942" src="https://github.com/user-attachments/assets/e2c8f468-9097-4eab-8a06-660b2a362d5c" />
+<img width="243" height="68" alt="Dark grey color swatch" src="https://github.com/user-attachments/assets/e2c8f468-9097-4eab-8a06-660b2a362d5c" />
 
 #### New primary button treatment
 The primary button now features dark tones from the updated neutral palette.
