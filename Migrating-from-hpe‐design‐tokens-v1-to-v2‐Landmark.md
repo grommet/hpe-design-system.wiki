@@ -13,7 +13,7 @@
   * [New font face: Introducing Graphik](#new-font-face-introducing-graphik)
   * [New HPE icons](#hpe-icons)
   * [Removed colors](#removed-colors)
-* [Migration](#migration)
+* [Upgrading to v2.x](#upgrading-to-v2.x)
 
 
 ## Key benefits 
@@ -152,5 +152,16 @@ For all other colors, please make sure to substitute the removed colors with ano
 
 <img width="205" height="333" alt="Frame 2131328794" src="https://github.com/user-attachments/assets/09849541-64a4-4985-9c03-eab7b2093623" />
 
-## Migration
+## Upgrading to v2.x
 
+**Upgrade dependency**
+```bash
+# NPM
+npm install hpe-design-tokens@2 --save
+
+# Yarn
+yarn upgrade hpe-design-tokens@2 --latest
+
+# Pnpm
+pnpm update hpe-design-tokens@2
+```
