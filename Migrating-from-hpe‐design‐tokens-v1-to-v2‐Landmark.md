@@ -54,6 +54,8 @@ You may also notice a cooler tone throughout the palette, particularly in the gr
 
 <img width="440" height="708" alt="All Colors" src="https://github.com/user-attachments/assets/15cbbcba-9537-4e0a-ad4e-4d9c1a147d15" />
 
+----------------------------------------------------
+
 ### New semantic colors
 
 #### Data visualisations colors
@@ -89,6 +91,8 @@ The primary button now features dark tones from the updated neutral palette.
 
 <img width="354" height="350" alt="Primary buttons showing all interactive states in light and dark modes" src="https://github.com/user-attachments/assets/c3e3b6eb-dfd2-49f0-9f5b-7a7702a9876b" />
 
+-----------------------------------------
+
 ### New font face: Introducing Graphik
 
 One of the most significant changes in the Landmark update is the introduction of a new typeface: Graphik, which replaces MetricHPE as the primary font across the design system.
@@ -101,8 +105,10 @@ All design tokens and styles, headings and paragraph text, have been updated to 
 
 <img width="880" height="130" alt="Paragraph using Graphik font face" src="https://github.com/user-attachments/assets/524d7821-93f0-48de-93b0-0e6a2b447a4f" />
 
-#### HPE icons
-The updated theme now features the newly introduced set of rounded HPE icons, enhancing visual consistency and modern appeal. To achieve landmark styling, in addition to upgrading to tokens v2, users of grommet-icons should migrate to @hpe-design/icons-grommet.
+------------------------------------------
+
+### HPE icons
+The v2-Landmark theme now features the newly introduced set of rounded HPE icons, enhancing visual consistency and modern appeal. To achieve landmark styling, in addition to upgrading to `hpe-design-tokens` v2-Landmark, users of `grommet-icons` should migrate to `@hpe-design/icons-grommet`. [Icon migration guide](need link)
 
 <img width="224" height="33" alt="HPE Icons" src="https://github.com/user-attachments/assets/28da983b-e2be-454e-9dc9-b93ede87fff3" />
 
