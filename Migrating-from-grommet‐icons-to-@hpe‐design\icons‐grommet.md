@@ -20,6 +20,7 @@ Some icons remain unchanged, others are deprecated, and several have been remapp
   * [Update libraries](#update-libraries)
   * [Update library imports](#update-library-imports)
   * [Update remapped icon names](#update-remapped-icon-names)
+* [Codemod](#codemod)
 * [Mapping reference](#mapping-reference)
   * [New](#new)
   * [Remapped](#remapped)
@@ -51,6 +52,8 @@ Differences between `grommet-icons` and `@hpe-design/icons-grommet` include:
 Icon naming convention follows `[entity | concept] - [action | context] - [style | variant] - [modifier]`.
 
 ## Migration
+
+Note, a [codemod migration assist](#codemod) is available providing automated import replacement and icon name remapping.
 
 ### Change types
 
@@ -98,6 +101,10 @@ Use the mapping reference tables for suitable replacements.
 - import { StatusCriticalSmall } from 'grommet-icons';
 + import { StatusCritical } from `@hpe-design/icons-grommet`;
 ```
+
+## Codemod
+
+Codemod migration assist: [Script available](https://github.com/grommet/hpe-design-system/tree/master/packages/codemods#migrate-grommet-icons-to-hpe) providing automated import replacements and icon name remapping.
 
 ## Mapping reference
 
