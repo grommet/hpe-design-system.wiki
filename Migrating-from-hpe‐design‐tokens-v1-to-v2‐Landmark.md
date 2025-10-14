@@ -109,7 +109,7 @@ All design tokens and styles, headings and paragraph text, have been updated to 
 ------------------------------------------
 
 ### HPE icons
-The v2-Landmark theme now features the newly introduced set of rounded HPE icons, enhancing visual consistency and modern appeal. To achieve landmark styling, in addition to upgrading to `hpe-design-tokens` v2-Landmark, users of `grommet-icons` should migrate to `@hpe-design/icons-grommet`. [Icon migration guide](need link)
+The v2-Landmark theme now features the newly introduced set of rounded HPE icons, enhancing visual consistency and modern appeal. To achieve landmark styling, in addition to upgrading to `hpe-design-tokens` v2-Landmark, users of `grommet-icons` should migrate to `@hpe-design/icons-grommet`. [Icon migration guide](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-grommet%E2%80%90icons-to-@hpe%E2%80%90design%5Cicons%E2%80%90grommet)
 
 <img width="224" height="33" alt="HPE Icons" src="https://github.com/user-attachments/assets/28da983b-e2be-454e-9dc9-b93ede87fff3" />
 
