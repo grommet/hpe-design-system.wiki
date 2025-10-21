@@ -1,4 +1,4 @@
-`hpe-design-tokens` v2-Landmark provides designers and developers greater alignment with HPE’s refreshed visual identity by introducing an updated set of design tokens that reflect the new base color palette and design language.
+`hpe-design-tokens` v2-Landmark provides designers and developers greater alignment with HPE’s refreshed visual identity by introducing an updated set of design tokens that reflect the new base color palette and design language. For a complete list of updates and details, review the [changelog](https://github.com/grommet/hpe-design-system/blob/master/design-tokens/CHANGELOG.md).
 
 ## Contents
 
@@ -43,19 +43,6 @@ Text, icons and borders are use new cooler greys from the primary palette.
 |<img width="461" height="473" alt="Example assets rendered with cool greys on light background" src="https://github.com/user-attachments/assets/bb7e66d8-364a-410c-8852-0554fcc9168c" />|<img width="461" height="473" alt="Example assets rendered with cool greys on dark background" src="https://github.com/user-attachments/assets/8bab4467-e278-4334-a908-467697d7ac75" />|
 
 ## Notable changes
-
-### New primitive colors
-As part of HPE’s new identity, we’ve introduced a new set of base (primitive) colors - the foundational values behind our Design System. These updated colors replace the previous primitives and are now aligned with the refreshed visual theme, ensuring consistency across all digital experiences.
-
-While “primitive colors” may be a technical term, their impact is broad: they drive our semantic tokens, which define how color appears across components and interfaces. In practice, this means applications and websites will begin to reflect the new palette, with refined background, text, and accent colors that feel more modern and aligned with HPE’s updated brand.
-
-The new palette reflects a more intentional approach to color - prioritizing clarity, contrast, and harmony across interfaces. While the changes may appear subtle, they bring a noticeable refinement to backgrounds, text, and accents, helping create a more consistent and polished experience.
-
-You may also notice a cooler tone throughout the palette, particularly in the greys. This shift supports the overall visual direction of the theme, contributing to a cleaner and more contemporary feel.
-
-<img width="440" height="708" alt="All Colors" src="https://github.com/user-attachments/assets/15cbbcba-9537-4e0a-ad4e-4d9c1a147d15" />
-
-----------------------------------------------------
 
 ### New semantic colors
 
