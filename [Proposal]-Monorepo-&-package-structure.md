@@ -19,7 +19,7 @@ hpe-design-system/
 |   |-- tokens-manager/   (design tokens admin)
 |-- core/
 |   |-- aries-core/       (Internal UI library. Code examples which can be consumed across repo's projects, especially from /apps dir)
-|-- packages/
+|-- packages/             (packages published to NPM)
 |   |-- codemods/         (code transforms to assist migrations)
 |   |   |-- __tests__
 |   |   |-- bin/
