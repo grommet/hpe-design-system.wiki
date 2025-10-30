@@ -10,7 +10,7 @@ The following proposes a future state for the hpe-design-system monorepo.
 hpe-design-system/
 |-- apps/
 |   |-- copilot/          (chat interface for AI assistant)
-|   |-- docs/             (documentation, guidance, and examples)
+|   |-- docs/             (documentation, guidance, and examples -- called aries-site as of Oct 2025)
 |   |-- mcp-client/       (MCP client agent)
 |   |-- mcp-server/       (MCP server with tools to interact with DS)
 |   |-- pocketbase-app/   (realtime database server, schema builder, validations, subscriptions, REST API, JavaScript SDK, admin app, auth-n, auth-z, )
