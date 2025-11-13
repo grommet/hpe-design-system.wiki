@@ -11,6 +11,7 @@ hpe-design-system/
 |-- apps/
 |   |-- copilot/          (chat interface for AI assistant)
 |   |-- docs/             (documentation, guidance, and examples -- called aries-site as of Oct 2025)
+|   |-- examples/         (storybook of the docs examples -- used to be in aries-core)
 |   |-- mcp-client/       (MCP client agent)
 |   |-- mcp-server/       (MCP server with tools to interact with DS)
 |   |-- pocketbase-app/   (realtime database server, schema builder, validations, subscriptions, REST API, JavaScript SDK, admin app, auth-n, auth-z, )
