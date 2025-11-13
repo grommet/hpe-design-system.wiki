@@ -17,8 +17,6 @@ hpe-design-system/
 |   |-- storybook/        (public storybook)
 |   |-- system-manager/   (asset manager, workflows, dashboards, adoption tracker)
 |   |-- tokens-manager/   (design tokens admin)
-|-- core/
-|   |-- aries-core/       (Internal UI library. Code examples which can be consumed across repo's projects, especially from /apps dir)
 |-- packages/             (packages published to NPM)
 |   |-- codemods/         (code transforms to assist migrations)
 |   |   |-- __tests__
@@ -31,13 +29,12 @@ hpe-design-system/
 |   |   |-- tokens/
 |   |   |-- package.json
 |   |   |-- ...
-|   |-- icons/            (HPE icons)
-|   |   |-- core/         (svg files)
-|   |   |-- font/         (web fonts .woff, .ttf, .eot, + CSS)
+|   |-- icons-svg/        (svg files)
+|   |-- icons-font/         (web fonts .woff, .ttf, .eot, + CSS)
 |   |   |   |-- src/
 |   |   |   |-- package.json
 |   |   |   |-- ...
-|   |   |-- grommet/      (HPE icons for Grommet)
+|   |-- icons-grommet/      (HPE icons for Grommet)
 |   |   |   |-- src/
 |   |   |   |   |-- icons/
 |   |   |   |   |   |-- ...
@@ -59,6 +56,7 @@ hpe-design-system/
 |   |-- proto-manage-saved-views/
 |   |-- ...
 |-- shared/               (utilities to share across local projects)
+|   |-- aries-core/       (Internal UI library. Code examples which can be consumed across repo's projects, especially from /apps dir)
 |   |-- hooks/
 |   |   |-- __tests__/
 |   |   |-- src/
