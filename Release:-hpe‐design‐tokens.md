@@ -4,18 +4,19 @@ This release flow largely follows the usual [release steps for grommet](https://
 
 1. Open your local clone of hpe-design-system - make sure it is all cleaned up without any local changes on your master branch.
 1. `git pull` - make sure you are up to date with the master branch.
-1. `cd aries-site && yarn start` - make sure the expected design token changes are coming through on the HPE Design System docs.
+1. `pnpm install`
+1. `pnpm build`
+1. `pnpm docs:start` - make sure the expected design token changes are coming through on the HPE Design System docs.
    - If you want to test the CSS output you can test locally in `sandbox/native-web`:
-      - First, run `yarn build` in `design-tokens/`.
-      - Then, run `yarn dev` in `sandbox/native-web`.
-1. `yarn changeset version` - This takes any [changesets](https://github.com/changesets/changesets) and:
+      - run `pnpm dev` in `sandbox/native-web`.
+1. `pnpm exec changeset version` - This takes any [changesets](https://github.com/changesets/changesets) and:
    - Consolidates the changes into CHANGELOG.md
    - Bumps the hpe-design-tokens `package.json` version to the appropriate value based on the changesets.
 1. `git checkout -b update-version` - Switch to a branch (e.g. update-version).
 1. `git add . && git commit -m "Update version"` - Commit the changes.
 1. `git push --set-upstream origin update-version` - Push the changes.
 1. Create a PR and have one other developer review the CHANGELOG and version number change.
-   - PR description: `yarn changeset version`
+   - PR description: `pnpm exec changeset version`
 1. Merge the PR and :warning: check that ["Update design-tokens-stable" Github action](https://github.com/grommet/hpe-design-system/actions/workflows/update-design-tokens-stable.yml) passes before continuing.
 
 ## Github release
